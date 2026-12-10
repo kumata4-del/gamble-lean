@@ -1,0 +1,7 @@
+/.lake
+__pycache__/
+*.pyc
+/logs/*
+!/logs/swarm_*_summary.json
+/output/*.npz
+/output/*.csv.gz

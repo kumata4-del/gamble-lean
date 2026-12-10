@@ -1,0 +1,56 @@
+{
+  "worker": "c_gbf_sekai",
+  "titles": [
+    {
+      "id": "pjsekai",
+      "title": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
+      "publisher": "セガ / Colorful Palette",
+      "banner": "期間限定ガチャ（ピックアップ★4）",
+      "facts": [
+        {
+          "key": "pickup_rate",
+          "value": 0.004,
+          "unit": "ratio",
+          "source_url": "https://pjsekai.sega.jp/master-data/json/news/c00ed5749eb00c75cbfc704d915a4cba96528204.json",
+          "excerpt": "次回予定しているガチャでは、3人の新しいメンバーの追加を検討しており、その場合のピックアップ出現率は合計して1.2％となる予定です。",
+          "source_type": "official",
+          "note": "公式プロジェクトメッセージvol.6。ピックアップ3人の合計1.2%÷3人=1人あたり0.4%（導出値）"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 10000,
+          "unit": "yen",
+          "source_url": "https://pjsekai.sega.jp/api/v1/shopItems/2012",
+          "excerpt": "\"name\":\"クリスタルG\",\"price\":10000",
+          "source_type": "official",
+          "note": "公式ストア商品API（クリスタルG, shopItemId=2012）の価格"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 10500,
+          "unit": "currency",
+          "source_url": "https://pjsekai.sega.jp/api/v1/shopItems/2012",
+          "excerpt": "\"name\":\"クリスタル（有償）\",\"quantity\":10500",
+          "source_type": "official",
+          "note": "公式ストア商品API。クリスタルGの有償クリスタル付与量10500個（初回増量の無償2100個は含まない）"
+        }
+      ],
+      "model": {
+        "top_rate": 0.03,
+        "pickup_share": 0.133333,
+        "pickup_rate": 0.004,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": 300,
+        "currency_per_pull": null,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": 10500,
+        "yen_per_pull": null,
+        "copies_for_max": null,
+        "note": "pickup_rateは合計1.2%÷3人の導出。top_rate/exchangeは前回調査で既知（★4 3%、ガチャシール300回）。pack_currency_amountは公式ストアAPIの有償クリスタル10500個。currency_per_pullは調査中（300個/回が判明すればyen_per_pull=10000÷10500×300≒285.71円）。"
+      },
+      "excluded": []
+    }
+  ],
+  "excluded": []
+}

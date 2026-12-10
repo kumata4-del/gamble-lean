@@ -1,0 +1,97 @@
+{
+  "wave": "wave1b",
+  "started": "2026-12-10T18:27:46",
+  "wall_seconds": 1803.5,
+  "parallel": 5,
+  "sum_worker_seconds": 3806.4,
+  "results": [
+    {
+      "id": "fill_fgo_ba",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 475.1,
+          "validation": "pass",
+          "log": "logs/fill_fgo_ba.attempt0.log"
+        }
+      ],
+      "seconds_total": 475.1
+    },
+    {
+      "id": "fill_hoyo",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 171.4,
+          "validation": "pass",
+          "log": "logs/fill_hoyo.attempt0.log"
+        }
+      ],
+      "seconds_total": 171.4
+    },
+    {
+      "id": "fill_misc",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "timeout",
+          "returncode": null,
+          "seconds": 900.8,
+          "validation": "missing output data/fill_misc.json",
+          "log": "logs/fill_misc.attempt0.log"
+        },
+        {
+          "attempt": 1,
+          "status": "timeout",
+          "returncode": null,
+          "seconds": 902.7,
+          "validation": "pass",
+          "log": "logs/fill_misc.attempt1.log"
+        }
+      ],
+      "seconds_total": 1803.5
+    },
+    {
+      "id": "fill_sekai_gm",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 552.2,
+          "validation": "pass",
+          "log": "logs/fill_sekai_gm.attempt0.log"
+        }
+      ],
+      "seconds_total": 552.2
+    },
+    {
+      "id": "fill_uma_gbf",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 804.2,
+          "validation": "pass",
+          "log": "logs/fill_uma_gbf.attempt0.log"
+        }
+      ],
+      "seconds_total": 804.2
+    }
+  ]
+}

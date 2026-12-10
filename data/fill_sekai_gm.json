@@ -1,0 +1,150 @@
+{
+  "worker": "fill_sekai_gm",
+  "titles": [
+    {
+      "id": "pjsekai",
+      "title": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
+      "publisher": "セガ / Colorful Palette",
+      "banner": "期間限定ガチャ（通常の★4提供割合3%）",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.03,
+          "unit": "ratio",
+          "source_url": "https://prtimes.jp/main/html/rd/p/000006832.000005397.html",
+          "excerpt": "本ガチャでは、★4メンバーのレアリティ別の提供割合が通常3%の2倍の6%となります。",
+          "source_type": "official",
+          "note": "セガ公式プレスリリース（PR TIMES）。通常ガチャの★4提供割合は3%と明記（ブルームフェスティバルの6%に対する通常値）"
+        },
+        {
+          "key": "pickup_rate",
+          "value": 0.004,
+          "unit": "ratio",
+          "source_url": "https://pjsekai.sega.jp/master-data/json/news/c00ed5749eb00c75cbfc704d915a4cba96528204.json",
+          "excerpt": "次回予定しているガチャでは、3人の新しいメンバーの追加を検討しており、その場合のピックアップ出現率は合計して1.2％となる予定です。",
+          "source_type": "official",
+          "note": "公式プロジェクトメッセージvol.6。3人のピックアップ合計1.2%÷3人=1体あたり0.4%（導出値）"
+        },
+        {
+          "key": "exchange_pulls",
+          "value": 300,
+          "unit": "pulls",
+          "source_url": "https://pjsekai.sega.jp/master-data/json/news/8d99898dc6bf6baf636b0d91069083c771090aad.json",
+          "excerpt": "ガチャシール交換所」で特定のメンバーと交換できるラインをガチャ300回からガチャ200回＋ガチャシール券10枚でも交換可能になるよう緩和し",
+          "source_type": "official",
+          "note": "公式プロジェクトメッセージvol.12。ガチャシール300回（券10枚併用で200回）で交換可能と明記"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 10000,
+          "unit": "yen",
+          "source_url": "https://pjsekai.sega.jp/webstore",
+          "excerpt": "￥10,000",
+          "source_type": "official",
+          "note": "公式ストアのクリスタルGの価格（個数は画像表示のみでテキストに無く未取得）"
+        }
+      ],
+      "model": {
+        "top_rate": 0.03,
+        "pickup_share": 0.133333,
+        "pickup_rate": 0.004,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": 300,
+        "currency_per_pull": null,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null,
+        "note": "pickup_rateは合計1.2%÷3人の導出。currency_per_pullとpack_currency_amountは公式テキスト根拠が無いため未算出（yen_per_pullも算出不可）。exchangeはガチャシール300回方式でありhard_pityは別概念のためnull。"
+      },
+      "excluded": [
+        {
+          "item": "currency_per_pull",
+          "reason": "公式FAQ（master-data/json/faq）・公式お知らせJSON・セガ公式プレスリリースに通常ガチャ1回のクリスタル消費量（300個）の明記がなく、ゲーム内ガチャ詳細表示のみのため除外。PR TIMESのメモリアルセレクトガチャ「有償クリスタル3,000個」表記は特別ガチャの料金であり1回あたり300個への導出根拠（10連扱い）が公式テキストに無いため採用せず"
+        },
+        {
+          "item": "pack_currency_amount",
+          "reason": "公式ストア（pjsekai.sega.jp/webstore）ではクリスタルGの個数は商品画像内のみで抽出テキストに個数の記載が無く、App Store公式掲載（apps.apple.com/jp/app/id1489932710）にも個数の記載が無い（価格￥10,000のみ）ため除外"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "マスターランク最大値（★4は5段階等）の公式Web根拠を取得できなかったため除外"
+        }
+      ]
+    },
+    {
+      "id": "gakuen_idolmaster",
+      "title": "学園アイドルマスター",
+      "publisher": "バンダイナムコエンターテインメント",
+      "banner": "SSR1.5倍 サポートカードセレクトピックアップガシャ（200連限定）",
+      "facts": [
+        {
+          "key": "currency_per_pull",
+          "value": 250,
+          "unit": "currency",
+          "source_url": "https://idolmaster-official.jp/news/01_11529.html",
+          "excerpt": "10連分のガシャが回せるジュエル・2500個をプレゼント！",
+          "source_type": "official",
+          "note": "公式ポータル。2500個÷10連＝1連250個と導出"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 9800,
+          "unit": "yen",
+          "source_url": "https://idolmaster-official.jp/news/01_20075",
+          "excerpt": "ジュエル 12,300個 を9,800円で販売！（1人1回まで）",
+          "source_type": "official",
+          "note": "公式ポータルのジュエルセール（1人1回まで）"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 12300,
+          "unit": "currency",
+          "source_url": "https://idolmaster-official.jp/news/01_20075",
+          "excerpt": "ジュエル 12,300個 を9,800円で販売！（1人1回まで）",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "exchange_pulls",
+          "value": 200,
+          "unit": "pulls",
+          "source_url": "https://idolmaster-official.jp/news/01_18708",
+          "excerpt": "SSR1.5倍！200連限定サポートカードセレクトピックアップガシャ",
+          "source_type": "official",
+          "note": "公式ポータルの生配信告知まとめ。同ガシャが「200連限定」と明記されており、交換上限200連（200Pt）の根拠として採用。なお標ガシャは特例で交換Pt100が公式Xに明記されている別仕様"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": 200,
+        "currency_per_pull": 250,
+        "pack_price_yen": 9800,
+        "pack_currency_amount": 12300,
+        "yen_per_pull": 199.19,
+        "copies_for_max": null,
+        "note": "yen_per_pull = 9800円 ÷ 12300ジュエル × 250ジュエル/回 = 199.19円（セールパック基準の導出値）。top_rate/pickup_rateは公式資料に基礎確率の明記が無いため未算出。exchangeは交換Pt方式でありhard_pityは別概念のためnull。"
+      },
+      "excluded": [
+        {
+          "item": "top_rarity_rate",
+          "reason": "公式ポータル・PR TIMESには「SSRの出現率が1.5倍」「SSR Pアイドルの確率が1.5倍」等の相対表記のみで、通常時SSRの基礎確率（%）の公式数値が無く、詳細はゲーム内提供割合表示のみのため除外"
+        },
+        {
+          "item": "pickup_rate",
+          "reason": "公式ポータルには「ピックアップ確率が普段の2倍」等の相対表記のみで、ピックアップ1体の基礎確率（%）の公式数値が無く、ゲーム内提供割合表示のみのため除外"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "才能開花に必要な同一アイドルのピース・枚数やサポートカード上限解放の最大回数の公式根拠を取得できなかったため除外"
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}

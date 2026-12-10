@@ -1,0 +1,511 @@
+{
+  "worker": "gacha_b",
+  "titles": [
+    {
+      "id": "pjsekai",
+      "title": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
+      "publisher": "セガ / Colorful Palette",
+      "banner": "[5周年記念]ブルームフェスティバルガチャ ドリームピック",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.06,
+          "unit": "ratio",
+          "source_url": "https://prtimes.jp/main/html/rd/p/000006832.000005397.html",
+          "excerpt": "★4メンバーのレアリティ別の提供割合が通常3%の2倍の6%となります",
+          "source_type": "official",
+          "note": "当該ブルームフェスティバルガチャの★4提供割合。通常は3%と明記",
+          "verified": true,
+          "sha256": "55b78f3976186cfc18bc3ddeda3599f0aca96a4bb85f5ff951a3e199457f5510",
+          "local_path": "raw/fill_sekai_gm/sekai_prtimes6832.html",
+          "fetched_at": "2026-12-10T18:29:03+09:00"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 10000,
+          "unit": "yen",
+          "source_url": "https://pjsekai.sega.jp/webstore",
+          "excerpt": "￥10,000",
+          "source_type": "official",
+          "note": "公式ストアのクリスタルGの価格（個数は画像表示で抽出テキストに無く未取得）",
+          "verified": true,
+          "sha256": "d9bfb27fefb54107d2e449939954e55e0fe3aeebecd80995a8fd272358a2aa28",
+          "local_path": "raw/c_gbf_sekai/pjsekai_webstore.html",
+          "fetched_at": "2026-12-10T18:44:58+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.06,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null
+      },
+      "excluded": [
+        {
+          "item": "pickup_rate/pickup_share",
+          "reason": "公式プレスリリース/FAQに数値の記載が無く、ゲーム内提供割合のみのため未取得"
+        },
+        {
+          "item": "hard_pity_pulls/exchange_pulls",
+          "reason": "公式FAQにガチャシール1回1枚とガチャボーナスの存在はあるが交換に必要な枚数・ボーナス最大値の数値が無く未取得"
+        },
+        {
+          "item": "currency_per_pull",
+          "reason": "公式FAQ/プレスリリース抽出テキストに1回消費量の記載が無く未取得"
+        },
+        {
+          "item": "pack_currency_amount",
+          "reason": "公式ストアでクリスタルGの価格は確認したが個数は画像表示のため抽出テキストに無く未取得"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "公式FAQにマスターランク最大値の記載が無く未取得"
+        }
+      ]
+    },
+    {
+      "id": "monster_strike",
+      "title": "モンスターストライク",
+      "publisher": "MIXI",
+      "banner": "モンストジェネレーション 2013＆2014＆2017",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.12,
+          "unit": "ratio",
+          "source_url": "https://www.monster-strike.com/news/20240929_8.html",
+          "excerpt": "＜★5-6:12.0%＞",
+          "source_type": "official",
+          "note": "",
+          "verified": true,
+          "sha256": "ef19940e964780b41fc5072d3f90b6b117b7e61d291837826db0200184cd6546",
+          "local_path": "raw/gacha_b/monster_gen20240929.html",
+          "fetched_at": "2026-12-10T18:13:04+09:00"
+        },
+        {
+          "key": "pickup_rate",
+          "value": 0.006,
+          "unit": "ratio",
+          "source_url": "https://www.monster-strike.com/news/20240929_8.html",
+          "excerpt": "ウリエル:0.6 %",
+          "source_type": "official",
+          "note": "ピックアップされたウリエル1体の提供割合",
+          "verified": true,
+          "sha256": "ef19940e964780b41fc5072d3f90b6b117b7e61d291837826db0200184cd6546",
+          "local_path": "raw/gacha_b/monster_gen20240929.html",
+          "fetched_at": "2026-12-10T18:13:04+09:00"
+        },
+        {
+          "key": "currency_per_pull",
+          "value": 5,
+          "unit": "currency",
+          "source_url": "https://support.monster-strike.com/hc/ja/articles/40959199772057-%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+          "excerpt": "合計でオーブを180個（ガチャ36連分）獲得することができます",
+          "source_type": "official",
+          "note": "180個÷36連＝1連5個と導出",
+          "verify_note": "derived ratio: 180/36",
+          "verified": true,
+          "sha256": "08c10258f9395ed02a52d831c62c7f3f10f7357087655cd5c7ca7edeb33bda66",
+          "local_path": "raw/gacha_b/monster_support_orb.html",
+          "fetched_at": "2026-12-10T18:22:41+09:00"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 10000,
+          "unit": "yen",
+          "source_url": "https://support.monster-strike.com/hc/ja/articles/38309292618649--%E6%9C%88%E3%82%A4%E3%83%81%E3%81%8A%E5%BE%97%E3%82%AA%E3%83%BC%E3%83%96-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+          "excerpt": "アプリ内（10,000円で180個）",
+          "source_type": "official",
+          "note": "アプリ内最大パックとして明記",
+          "verified": true,
+          "sha256": "65e75052e02aa62c0586d109fced49091e50d1ef439e37bf2bfe037a0d1f6a64",
+          "local_path": "raw/fill_misc/monster_monthly.html",
+          "fetched_at": "2026-12-10T18:53:15+09:00"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 180,
+          "unit": "currency",
+          "source_url": "https://support.monster-strike.com/hc/ja/articles/38309292618649--%E6%9C%88%E3%82%A4%E3%83%81%E3%81%8A%E5%BE%97%E3%82%AA%E3%83%BC%E3%83%96-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+          "excerpt": "アプリ内（10,000円で180個）",
+          "source_type": "official",
+          "note": "",
+          "verified": true,
+          "sha256": "65e75052e02aa62c0586d109fced49091e50d1ef439e37bf2bfe037a0d1f6a64",
+          "local_path": "raw/fill_misc/monster_monthly.html",
+          "fetched_at": "2026-12-10T18:53:15+09:00"
+        },
+        {
+          "key": "yen_per_pull",
+          "value": 277.78,
+          "unit": "yen",
+          "source_url": "https://support.monster-strike.com/hc/ja/articles/38309292618649--%E6%9C%88%E3%82%A4%E3%83%81%E3%81%8A%E5%BE%97%E3%82%AA%E3%83%BC%E3%83%96-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+          "excerpt": "アプリ内（10,000円で180個）",
+          "source_type": "official",
+          "note": "10000÷180×5＝277.78円（導出値）",
+          "verified": false,
+          "verify_note": "value 277.78 not visible in excerpt"
+        }
+      ],
+      "model": {
+        "top_rate": 0.12,
+        "pickup_share": null,
+        "pickup_rate": 0.006,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": null,
+        "currency_per_pull": 5,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": 180,
+        "yen_per_pull": 277.78,
+        "copies_for_max": null
+      },
+      "excluded": [
+        {
+          "item": "hard_pity_pulls/exchange_pulls/guarantee_after_lost",
+          "reason": "当該公式ニュースに天井・交換の記載が無いため未取得"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "公式資料で同一キャラの上限解放枚数の根拠が無いため未取得"
+        }
+      ]
+    },
+    {
+      "id": "arknights",
+      "title": "アークナイツ",
+      "publisher": "Yostar",
+      "banner": "期間限定【スタンダードスカウト】（ピックアップ指名召集）",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.02,
+          "unit": "ratio",
+          "source_url": "https://www.arknights.jp/api/resource/news/detail?id=360",
+          "excerpt": "「★6オペレーター」の提供割合が2%から4%まで上昇します",
+          "source_type": "official",
+          "note": "51回目の提供割合が2%から4%へ上昇と記載され基礎は2%",
+          "verified": true,
+          "sha256": "25dcc941745e0e76e09ad32b0a9d4c84f7e05b81d1802c88c3c51a5dcd2bbaed",
+          "local_path": "raw/c_misc2/arknights_news360.json",
+          "fetched_at": "2026-12-10T18:45:58+09:00"
+        },
+        {
+          "key": "hard_pity_pulls",
+          "value": 99,
+          "unit": "pulls",
+          "source_url": "https://www.arknights.jp/api/resource/news/detail?id=360",
+          "excerpt": "99回目で100%となり「★6オペレーター」を確実にスカウトできます",
+          "source_type": "official",
+          "note": "50回連続★6なし以降1回毎に2%上昇し99回目で100%",
+          "verified": true,
+          "sha256": "25dcc941745e0e76e09ad32b0a9d4c84f7e05b81d1802c88c3c51a5dcd2bbaed",
+          "local_path": "raw/c_misc2/arknights_news360.json",
+          "fetched_at": "2026-12-10T18:45:58+09:00"
+        },
+        {
+          "key": "currency_per_pull",
+          "value": 600,
+          "unit": "currency",
+          "source_url": "https://www.arknights.jp/api/resource/news/detail?id=360",
+          "excerpt": "合成玉 × 600、またはスカウト券 × 1、もしくは中堅スカウト券 × 1を消費して1回スカウトできます",
+          "source_type": "official",
+          "note": "中堅スカウトの消費量として明記。スタンダードも同仕様だが本資料では中堅で確認",
+          "verified": true,
+          "sha256": "25dcc941745e0e76e09ad32b0a9d4c84f7e05b81d1802c88c3c51a5dcd2bbaed",
+          "local_path": "raw/c_misc2/arknights_news360.json",
+          "fetched_at": "2026-12-10T18:45:58+09:00"
+        },
+        {
+          "key": "guarantee_after_lost",
+          "value": true,
+          "unit": "bool",
+          "source_url": "https://www.arknights.jp/api/resource/news/detail?id=360",
+          "excerpt": "次に「★6オペレーター」をスカウトした際は必ずピックアップ中の「★6オペレーター」になります",
+          "source_type": "official",
+          "note": "期間中150回連続でピックアップ★6を引けなかった場合、次回★6はピックアップ確定（ピックアップ指名召集、当期一度のみ）",
+          "verified": true,
+          "sha256": "25dcc941745e0e76e09ad32b0a9d4c84f7e05b81d1802c88c3c51a5dcd2bbaed",
+          "local_path": "raw/c_misc2/arknights_news360.json",
+          "fetched_at": "2026-12-10T18:45:58+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.02,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": 99,
+        "guarantee_after_lost": true,
+        "exchange_pulls": null,
+        "currency_per_pull": 600,
+        "pack_price_yen": null,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null
+      },
+      "excluded": [
+        {
+          "item": "pickup_rate/pickup_share",
+          "reason": "公式お知らせにピックアップ★6の提供割合・割合の数値が無くゲーム内提供割合のみのため未取得"
+        },
+        {
+          "item": "pack_price_yen/pack_currency_amount/yen_per_pull",
+          "reason": "App Store掲載で純正源石採掘プランVIが10,000円と確認したが、通常時（初回ボーナス除く）の源石個数の公式テキスト根拠が無く、合成玉換算も含め円換算が一意に導けないため未取得"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "潜在能力最大に必要な同一オペレーター枚数の公式根拠を未取得"
+        }
+      ]
+    },
+    {
+      "id": "gakuen_idolmaster",
+      "title": "学園アイドルマスター",
+      "publisher": "バンダイナムコエンターテインメント",
+      "banner": "理論武装してガシャ",
+      "facts": [
+        {
+          "key": "currency_per_pull",
+          "value": 250,
+          "unit": "currency",
+          "source_url": "https://prtimes.jp/main/html/rd/p/000001257.000051316.html",
+          "excerpt": "10連分のガシャが回せるジュエル・2500個をプレゼント！",
+          "source_type": "official",
+          "note": "2500個÷10連＝1連250個と導出",
+          "verify_note": "derived ratio: 2500/10",
+          "verified": true,
+          "sha256": "c46ad68e18973dbdbde1c1de2f37e0711e92d1fddebd5edc2383fdf05ff94fcf",
+          "local_path": "raw/gacha_b/gakumas_prtimes1257.html",
+          "fetched_at": "2026-12-10T18:20:07+09:00"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 9800,
+          "unit": "yen",
+          "source_url": "https://idolmaster-official.jp/news/01_20075",
+          "excerpt": "ジュエル 12,300個 を9,800円で販売！（1人1回まで）",
+          "source_type": "official",
+          "note": "公式ポータルのジュエルセール（1人1回まで）",
+          "verified": true,
+          "sha256": "1b7c439dd41f40699093d8ac1e21dd86b584ca9b74c42579943e08e565a5f537",
+          "local_path": "raw/fill_sekai_gm/gakumas_portal20075.html",
+          "fetched_at": "2026-12-10T18:34:46+09:00"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 12300,
+          "unit": "currency",
+          "source_url": "https://idolmaster-official.jp/news/01_20075",
+          "excerpt": "ジュエル 12,300個 を9,800円で販売！（1人1回まで）",
+          "source_type": "official",
+          "note": "",
+          "verified": true,
+          "sha256": "1b7c439dd41f40699093d8ac1e21dd86b584ca9b74c42579943e08e565a5f537",
+          "local_path": "raw/fill_sekai_gm/gakumas_portal20075.html",
+          "fetched_at": "2026-12-10T18:34:46+09:00"
+        },
+        {
+          "key": "yen_per_pull",
+          "value": 199.19,
+          "unit": "yen",
+          "source_url": "https://idolmaster-official.jp/news/01_20075",
+          "excerpt": "ジュエル 12,300個 を9,800円で販売！（1人1回まで）",
+          "source_type": "official",
+          "note": "9800÷12300×250＝199.19円（導出値、セール価格基準）",
+          "verified": false,
+          "verify_note": "value 199.19 not visible in excerpt"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": null,
+        "currency_per_pull": 250,
+        "pack_price_yen": 9800,
+        "pack_currency_amount": 12300,
+        "yen_per_pull": 199.19,
+        "copies_for_max": null
+      },
+      "excluded": [
+        {
+          "item": "top_rarity_rate/pickup_rate",
+          "reason": "公式ポータルは『SSRの出現率が1.5倍』等の相対表記のみで基礎確率の公式数値が無く、詳細はゲーム内表示のため未取得"
+        },
+        {
+          "item": "hard_pity_pulls/exchange_pulls/guarantee_after_lost",
+          "reason": "公式プレスリリース/ポータルに交換Ptの数値の記載が無く未取得"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "才能開花に必要な同一アイドルの枚数の公式根拠を未取得"
+        }
+      ]
+    },
+    {
+      "id": "puzzle_and_dragons",
+      "title": "パズル＆ドラゴンズ",
+      "publisher": "ガンホー・オンライン・エンターテイメント",
+      "banner": "ゴッドフェス",
+      "facts": [
+        {
+          "key": "currency_per_pull",
+          "value": 5,
+          "unit": "currency",
+          "source_url": "https://pad.gungho.jp/member/raregacha/godfes/2604/",
+          "excerpt": "魔法石5個で1回まわすことができる「ゴッドフェス」が開催！",
+          "source_type": "official",
+          "note": "",
+          "verified": true,
+          "sha256": "a408ffbdcf1f6eb914d4c5fb017e2b05802f4be14ae30f596afecc58b3aa0fde",
+          "local_path": "raw/gacha_b/pad_godfes2604.html",
+          "fetched_at": "2026-12-10T18:20:36+09:00"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 5000,
+          "unit": "yen",
+          "source_url": "https://apps.apple.com/jp/app/%E3%83%91%E3%82%BA%E3%83%AB-%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%BA/id493470467",
+          "excerpt": "魔法石 85個 ¥5,000",
+          "source_type": "store_listing",
+          "note": "App Store掲載のアプリ内購入（最大価格帯）",
+          "verified": true,
+          "sha256": "79fb13f6291a6b967d34b609cf1ff3e7b845c434eb3ee9461f0158238de1a7ea",
+          "local_path": "raw/fill_misc/pad_appstore.html",
+          "fetched_at": "2026-12-10T18:53:14+09:00"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 85,
+          "unit": "currency",
+          "source_url": "https://apps.apple.com/jp/app/%E3%83%91%E3%82%BA%E3%83%AB-%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%BA/id493470467",
+          "excerpt": "魔法石 85個 ¥5,000",
+          "source_type": "store_listing",
+          "note": "",
+          "verified": true,
+          "sha256": "79fb13f6291a6b967d34b609cf1ff3e7b845c434eb3ee9461f0158238de1a7ea",
+          "local_path": "raw/fill_misc/pad_appstore.html",
+          "fetched_at": "2026-12-10T18:53:14+09:00"
+        },
+        {
+          "key": "yen_per_pull",
+          "value": 294.12,
+          "unit": "yen",
+          "source_url": "https://apps.apple.com/jp/app/%E3%83%91%E3%82%BA%E3%83%AB-%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%BA/id493470467",
+          "excerpt": "魔法石 85個 ¥5,000",
+          "source_type": "store_listing",
+          "note": "5000÷85×5＝294.12円（導出値）",
+          "verified": false,
+          "verify_note": "value 294.12 not visible in excerpt"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": null,
+        "currency_per_pull": 5,
+        "pack_price_yen": 5000,
+        "pack_currency_amount": 85,
+        "yen_per_pull": 294.12,
+        "copies_for_max": null
+      },
+      "excluded": [
+        {
+          "item": "top_rarity_rate/pickup_rate/hard_pity_pulls/exchange_pulls",
+          "reason": "公式サイトのガチャに関するご注意で全ラインナップはゲーム内表示から確認とされ、公式ページに提供割合・天井の数値が無いため未取得"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "同一モンスターの上限解放枚数という概念の公式根拠が無く未取得"
+        }
+      ]
+    },
+    {
+      "id": "pokemon_tcg_pocket",
+      "title": "Pokémon Trading Card Game Pocket（ポケポケ）",
+      "publisher": "ポケモン / クリーチャーズ / DeNA",
+      "banner": "拡張パック「銀海の伝説」",
+      "facts": [
+        {
+          "key": "pack_price_yen",
+          "value": 14000,
+          "unit": "yen",
+          "source_url": "https://apps.apple.com/jp/app/pok%C3%A9mon-tcg-pocket/id6479970832",
+          "excerpt": "ポケゴールド(有償)×500 ¥14,000",
+          "source_type": "store_listing",
+          "note": "App Store掲載のアプリ内購入（最大価格帯）。画面表記は有償分×500",
+          "verified": true,
+          "sha256": "776ab597ad65d3893c73ab1297847017c236917ee21c55f8c77b6526ec462e8e",
+          "local_path": "raw/gacha_b/pokepoke_appstore.html",
+          "fetched_at": "2026-12-10T18:21:16+09:00"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 500,
+          "unit": "currency",
+          "source_url": "https://apps.apple.com/jp/app/pok%C3%A9mon-tcg-pocket/id6479970832",
+          "excerpt": "ポケゴールド(有償)×500 ¥14,000",
+          "source_type": "store_listing",
+          "note": "",
+          "verified": true,
+          "sha256": "776ab597ad65d3893c73ab1297847017c236917ee21c55f8c77b6526ec462e8e",
+          "local_path": "raw/gacha_b/pokepoke_appstore.html",
+          "fetched_at": "2026-12-10T18:21:16+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": 14000,
+        "pack_currency_amount": 500,
+        "yen_per_pull": null,
+        "copies_for_max": null
+      },
+      "excluded": [
+        {
+          "item": "top_rarity_rate/pickup_rate",
+          "reason": "公式サポートに提供割合表が無くゲーム内表示のみで、拡張パックごとに封入枠で確率が異なるため未取得"
+        },
+        {
+          "item": "currency_per_pull",
+          "reason": "通常開封は時間制で、ポケゴールドは待ち時間短縮用（1日720個まで）のため通常ガチャの1回消費として定義できず未取得"
+        },
+        {
+          "item": "hard_pity_pulls/exchange_pulls",
+          "reason": "公式サポートにパック開封ポイントの交換対象がエキスパンション別である旨はあるが、必要ポイント数・付与数の数値が無く未取得"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "同一カードの上限解放という概念が無く公式根拠も無いため未取得"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item": "勝利の女神：NIKKE",
+      "reason": "公式サイトはJS/CMS API描画で指定スクリプトの抽出テキストに提供割合・マイレージ・消費量の数値が無く、公式プレスリリースにも数値が無いため未取得（ゲーム内表示のみ）"
+    },
+    {
+      "item": "ドラゴンボールZ ドッカンバトル",
+      "reason": "任意タイトル。公式サイトはJS描画で抽出テキストに数値が無く未取得"
+    }
+  ]
+}

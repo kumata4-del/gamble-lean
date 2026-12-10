@@ -1,0 +1,57 @@
+{
+  "wave": "wave1d",
+  "started": "2026-12-10T18:54:46",
+  "wall_seconds": 600.7,
+  "parallel": 3,
+  "sum_worker_seconds": 1072.2,
+  "results": [
+    {
+      "id": "d_ba",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 185.2,
+          "validation": "pass",
+          "log": "logs/d_ba.attempt0.log"
+        }
+      ],
+      "seconds_total": 185.2
+    },
+    {
+      "id": "d_fgo",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "timeout",
+          "returncode": null,
+          "seconds": 600.7,
+          "validation": "pass",
+          "log": "logs/d_fgo.attempt0.log"
+        }
+      ],
+      "seconds_total": 600.7
+    },
+    {
+      "id": "d_uma",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 286.3,
+          "validation": "pass",
+          "log": "logs/d_uma.attempt0.log"
+        }
+      ],
+      "seconds_total": 286.3
+    }
+  ]
+}

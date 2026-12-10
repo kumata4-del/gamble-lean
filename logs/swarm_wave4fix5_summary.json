@@ -1,0 +1,25 @@
+{
+  "wave": "wave4fix5",
+  "started": "2026-12-10T20:43:30",
+  "wall_seconds": 123.3,
+  "parallel": 1,
+  "sum_worker_seconds": 123.3,
+  "results": [
+    {
+      "id": "fix5_g2",
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 123.3,
+          "validation": "pass",
+          "log": "logs/fix5_g2.attempt0.log"
+        }
+      ],
+      "seconds_total": 123.3
+    }
+  ]
+}

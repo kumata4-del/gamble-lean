@@ -1,0 +1,41 @@
+{
+  "wave": "wave2b",
+  "started": "2026-12-10T18:46:23",
+  "wall_seconds": 694.0,
+  "parallel": 2,
+  "sum_worker_seconds": 971.6,
+  "results": [
+    {
+      "id": "sim_b_fix",
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 694.0,
+          "validation": "pass",
+          "log": "logs/sim_b_fix.attempt0.log"
+        }
+      ],
+      "seconds_total": 694.0
+    },
+    {
+      "id": "sim_c_fix",
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 277.6,
+          "validation": "pass",
+          "log": "logs/sim_c_fix.attempt0.log"
+        }
+      ],
+      "seconds_total": 277.6
+    }
+  ]
+}

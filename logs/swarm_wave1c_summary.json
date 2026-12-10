@@ -1,0 +1,73 @@
+{
+  "wave": "wave1c",
+  "started": "2026-12-10T18:44:15",
+  "wall_seconds": 901.6,
+  "parallel": 4,
+  "sum_worker_seconds": 2631.7,
+  "results": [
+    {
+      "id": "c_ba_genshin",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 668.9,
+          "validation": "pass",
+          "log": "logs/c_ba_genshin.attempt0.log"
+        }
+      ],
+      "seconds_total": 668.9
+    },
+    {
+      "id": "c_fgo_uma",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 556.1,
+          "validation": "pass",
+          "log": "logs/c_fgo_uma.attempt0.log"
+        }
+      ],
+      "seconds_total": 556.1
+    },
+    {
+      "id": "c_gbf_sekai",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "timeout",
+          "returncode": null,
+          "seconds": 901.6,
+          "validation": "pass",
+          "log": "logs/c_gbf_sekai.attempt0.log"
+        }
+      ],
+      "seconds_total": 901.6
+    },
+    {
+      "id": "c_misc2",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 505.1,
+          "validation": "pass",
+          "log": "logs/c_misc2.attempt0.log"
+        }
+      ],
+      "seconds_total": 505.1
+    }
+  ]
+}

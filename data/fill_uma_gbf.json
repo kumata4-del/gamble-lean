@@ -1,0 +1,155 @@
+{
+  "worker": "fill_uma_gbf",
+  "titles": [
+    {
+      "id": "umamusume",
+      "title": "ウマ娘 プリティーダービー",
+      "publisher": "Cygames",
+      "banner": "ピックアップ プリティーダービーガチャ／ピックアップ サポートカードガチャ",
+      "facts": [
+        {
+          "key": "currency_per_pull",
+          "value": 150,
+          "unit": "currency",
+          "source_url": "https://umamusume.jp/api/ajax/pr_info_detail?format=json&announce_id=3066",
+          "excerpt": "\\u306f\\u7121\\u511f\\u30b8\\u30e5\\u30a8\\u30eb150\\u500b\\u307e\\u305f\\u306f\\u30b5\\u30dd\\u30fc\\u30c8\\u30ab\\u30fc\\u30c9\\u30ac\\u30c1\\u30e3\\u30c1\\u30b1\\u30c3\\u30c8\\u3092\\u4f7f\\u7528\\u30",
+          "source_type": "official",
+          "note": "公式お知らせAPI本文（ユニコードエスケープJSON内の抜粋）。有償もしくは無償ジュエル150個で『1回引く!』と明記（10連は1500個）"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 10000,
+          "unit": "yen",
+          "source_url": "https://apps.apple.com/jp/app/%E3%82%A6%E3%83%9E%E5%A8%98-%E3%83%97%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%83%BC%E3%83%93%E3%83%BC/id1325457827",
+          "excerpt": "ジュエル 5000個 ¥10,000 ",
+          "source_type": "store_listing",
+          "note": "App Store掲載のアプリ内購入（最高額帯¥10,000の常設ジュエルパック）"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 5000,
+          "unit": "currency",
+          "source_url": "https://apps.apple.com/jp/app/%E3%82%A6%E3%83%9E%E5%A8%98-%E3%83%97%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%83%BC%E3%83%93%E3%83%BC/id1325457827",
+          "excerpt": "ジュエル 5000個 ¥10,000 ",
+          "source_type": "store_listing",
+          "note": "同パックのジュエル個数（5000個）"
+        },
+        {
+          "key": "exchange_pulls",
+          "value": 200,
+          "unit": "pulls",
+          "source_url": "https://umamusume.jp/api/ajax/pr_info_detail?format=json&announce_id=3567",
+          "excerpt": "3\\u4e2d\\u306b\\u4f7f\\u7528\\u3057\\u306a\\u304b\\u3063\\u305f200Pt\\u672a\\u6e80\\u306e\\u300c\\u80b2\\u6210\\u30a6\\u30de\\u5a18\\u4ea4\\u63dbPt\\u",
+          "source_type": "official",
+          "note": "公式お知らせAPI本文。200Pt未満はクローバー変換とされ、200Ptでピックアップ対象と交換できる仕様（前回調査で既知の値の再確認）"
+        },
+        {
+          "key": "guarantee_after_lost",
+          "value": false,
+          "unit": "bool",
+          "source_url": "https://support.umamusume.jp/faq/",
+          "excerpt": "ガチャを特定回数引くことで必ずご希望の育成ウマ娘やサポートカードがガチャから出現する仕組みではございません",
+          "source_type": "official",
+          "note": "公式サポートFAQ。特定回数で必ず出現する仕組みではない（交換Pt方式）"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": false,
+        "exchange_pulls": 200,
+        "currency_per_pull": 150,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": 5000,
+        "yen_per_pull": 300,
+        "copies_for_max": null,
+        "note": "yen_per_pull = 10000円 ÷ 5000個 × 150個/回 = 300円/回（計算値。ファクトには含めない）。top_rate/pickup_rateは公式Web資料に数値がなくゲーム内「ガチャ詳細＞提供割合」表示のみのためnull。"
+      },
+      "excluded": [
+        {
+          "item": "top_rarity_rate / pickup_rate / pickup_share",
+          "reason": "公式お知らせ（announce_id=3567/3066等）は提供割合をガチャ画面の「ガチャ詳細」参照としており、公式サポートFAQも「提供割合」タブでの確認を案内するのみでWeb上に数値表がないため除外（★3 3%・ピックアップ0.75%はゲーム内表示のみ）"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "サポートカードの性能解放（旧：上限解放）の最大段階数（本体+4枚で完凸）を公式Web資料（お知らせ・FAQ）のテキストで確認できず、段階数はゲーム内表示のみのため除外"
+        },
+        {
+          "item": "hard_pity_pulls",
+          "reason": "確定排出ではなく交換Pt200での交換方式のためnull"
+        }
+      ]
+    },
+    {
+      "id": "granblue",
+      "title": "グランブルーファンタジー",
+      "publisher": "Cygames",
+      "banner": "レジェンドガチャ（レジェンドフェス開催時SSR6%）",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.03,
+          "unit": "ratio",
+          "source_url": "https://granbluefantasy.com/rcms-api/1/news/details/9796?_lang=ja",
+          "excerpt": "レジェンドガチャでSSレア装備の出現する確率が、通常3%のところ6%にアップします！",
+          "source_type": "official",
+          "note": "公式サイト（RCMS API）レジェンドフェス告知。通常時SSレア3%のところフェス時6%と明記"
+        },
+        {
+          "key": "exchange_pulls",
+          "value": 300,
+          "unit": "pulls",
+          "source_url": "https://granbluefantasy.com/rcms-api/1/wp_news/details/p6690?_lang=ja",
+          "excerpt": "ご利用回数が300回に到達した際、提供期間中に運営が定める対象装備品の中から好きな装備品を1つ獲得できるようになります",
+          "source_type": "official",
+          "note": "公式サイト「今後の方針について」（2016-02-25）。利用回数300回到達で対象装備品から1つ獲得できる機能（蒼光の御印方式の前身。現行も300回交換）"
+        },
+        {
+          "key": "currency_per_pull",
+          "value": 300,
+          "unit": "currency",
+          "source_url": "https://granbluefantasy.com/rcms-api/1/news/details/9778?_lang=ja",
+          "excerpt": "「レジェンド10連ガチャチケット」1枚と「スペシャル交換チケット」1枚のセットを、3,000モバコイン、3,000グラブルコイン、",
+          "source_type": "official",
+          "note": "導出値：レジェンド10連ガチャチケット1枚（10連分）を3,000グラブルコインで購入できる旨の公式告知 ÷10回 = 300コイン/回。宝晶石でも同額で引けるが公式Web資料に宝晶石価格の明記がなくコイン換算で採用"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 15800,
+          "unit": "yen",
+          "source_url": "https://apps.apple.com/jp/app/id852882903",
+          "excerpt": "グラブルコイン ¥15,800",
+          "source_type": "store_listing",
+          "note": "App Store掲載のアプリ内購入（最高額帯¥15,800のグラブルコインパック。掲載品名は個数なしの「グラブルコイン」）"
+        }
+      ],
+      "model": {
+        "top_rate": 0.03,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": 300,
+        "currency_per_pull": 300,
+        "pack_price_yen": 15800,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null,
+        "note": "top_rateは通常時SSレア3%（フェス時6%）。currency_per_pullは3,000コイン/10連からの導出（300コイン/回）。pack_currency_amountはApp Store掲載に個数の記載がなく公式Web資料にもコインパック個数の明記がないためnullとし、yen_per_pullも一意に導けないためnull。"
+      },
+      "excluded": [
+        {
+          "item": "pickup_rate / pickup_share",
+          "reason": "公式お知らせは「出現率アップ対象装備」を列挙するのみで個別の提供割合（%）をWeb上に示しておらず、数値はゲーム内「提供割合」表示のみのため除外"
+        },
+        {
+          "item": "pack_currency_amount / yen_per_pull",
+          "reason": "App Store掲載は品名「グラブルコイン」と価格（最高額¥15,800）のみで個数の記載がなく、公式Web資料にもグラブルコインパックの個数（円換算レート）の明記がないため除外。宝晶石は直接購入できない通貨である"
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}

@@ -1,0 +1,64 @@
+{
+  "worker": "d_ba",
+  "titles": [
+    {
+      "id": "bluearchive",
+      "title": "ブルーアーカイブ",
+      "publisher": "Yostar",
+      "banner": "ピックアップ募集",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.03,
+          "unit": "ratio",
+          "source_url": "https://api-web.bluearchive.jp/api/news/detail?id=228",
+          "excerpt": "★3生徒の排出率が従来の2.5％から3％に引き上げます",
+          "source_type": "official",
+          "note": "2022年7月20日メンテナンス後の★3排出率変更に関する公式ニュースAPI記事。通常時の★3生徒排出率3％",
+          "verified": true,
+          "sha256": "e083c349028c01f290adecad8e3d0edb1aeda1e50ff399dda233473980dd20b8",
+          "local_path": "raw/d_ba/ba228_api.json",
+          "fetched_at": "2026-12-10T18:56:21+09:00"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 10000,
+          "unit": "yen",
+          "source_url": "https://apps.apple.com/jp/app/id1515877221",
+          "excerpt": "青輝石Ⅶ（premium） ¥10,000",
+          "source_type": "store_listing",
+          "note": "App Store日本版公式掲載のアプリ内購入一覧「青輝石Ⅶ（premium） ¥10,000」。最高額パック（monthly/limited含め¥10,000が最高価格帯）",
+          "verified": true,
+          "sha256": "84825e7197f11954c242411b8b0752ec0102c0551873113d70312f836041b58f",
+          "local_path": "raw/d_ba/ba_appstore.html",
+          "fetched_at": "2026-12-10T18:56:22+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.03,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null,
+        "note": "top_rateは日本版公式ニュース（id=228）の★3通常排出率3％。pack_price_yenは¥10,000最高額パック「青輝石Ⅶ（premium）」。pickup_rate（ピックアップ★3生徒1人の排出率）とpack_currency_amount（¥10,000パックの青輝石個数）は日本版公式一次資料で数値を保存できなかったため除外（下記参照）"
+      },
+      "excluded": [
+        {
+          "item": "pickup_rate",
+          "reason": "日本版（Yostar）公式一次資料では、ピックアップ募集のお知らせ（例: https://api-web.bluearchive.jp/api/news/detail?id=628）は★3全体の排出率（通常3％、期間中6％）のみを記載し、ピックアップ対象生徒1人の個別排出率は「ゲーム内募集画面」を参照として数値表を掲載しない。公式FAQ検索（排出率、青輝石、青輝石Ⅶ、パッケージ等）にも個別排出率の記載はなかった。韓国版・グローバル版（Nexon）の確率開示ページは対象外のため使用せず除外"
+        },
+        {
+          "item": "pack_currency_amount",
+          "reason": "最高額パック「青輝石Ⅶ（premium）」¥10,000の価格はApp Store日本版掲載で確認できたが個数は記載がない。日本版公式ニュース（https://api-web.bluearchive.jp/api/news/detail?id=344）は同パックの追加のみを告知し個数を記載せず、公式FAQ検索（青輝石、青輝石Ⅶ等）にも個数の記載はなく、Yostar Gamesチャージセンター（payment.yostar.co.jp）はログイン必須のPOST APIであり公開公式テキストで個数を取得できなかったため除外。Google Play日本版掲載にもパック個数の記載はなかった"
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}

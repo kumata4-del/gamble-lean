@@ -1,0 +1,507 @@
+{
+  "worker": "gacha_a",
+  "titles": [
+    {
+      "id": "genshin",
+      "title": "原神",
+      "publisher": "HoYoverse",
+      "banner": "イベント祈願・キャラクター",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.006,
+          "unit": "ratio",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hk4e/os_asia/63b9ded06306324b49d66968ca2f4b17d87f9b6a/ja-jp.json",
+          "excerpt": "今期のイベント祈願・「豊穣の要」において、★5キャラクターの基礎出現確率は0.600%です。総合出現確率（天井を含めて）は1.600%です。最大90連祈願で必ず★5キャラクターを獲得できます。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "consolidated_top_rate",
+          "value": 0.016,
+          "unit": "ratio",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hk4e/os_asia/63b9ded06306324b49d66968ca2f4b17d87f9b6a/ja-jp.json",
+          "excerpt": "期のイベント祈願・「豊穣の要」において、★5キャラクターの基礎出現確率は0.600%です。総合出現確率（天井を含めて）は1.600%です。最大90連祈願で必ず★5キャラクターを獲得できます。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "pickup_share",
+          "value": 0.55,
+          "unit": "ratio",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hk4e/os_asia/63b9ded06306324b49d66968ca2f4b17d87f9b6a/ja-jp.json",
+          "excerpt": "る際に、今期のピックアップ★5キャラクター「隙を過ぐ仙駒、幽隠の泉·兹白(岩)」が出現する総合確率は55.000%となります。\\nまた、★5キャラクターを獲得した時に、ピックアップ★5キャラクターを獲得できず、次の規定回数内でピックアップ★5キャラクターを獲得するということ",
+          "source_type": "official",
+          "note": "掴みし明光を含む総合値。基礎確率は50.000%（同資料に明記）"
+        },
+        {
+          "key": "hard_pity_pulls",
+          "value": 90,
+          "unit": "pulls",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hk4e/os_asia/63b9ded06306324b49d66968ca2f4b17d87f9b6a/ja-jp.json",
+          "excerpt": "ラクターの基礎出現確率は0.600%です。総合出現確率（天井を含めて）は1.600%です。最大90連祈願で必ず★5キャラクターを獲得できます。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "guarantee_after_lost",
+          "value": true,
+          "unit": "bool",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hk4e/os_asia/63b9ded06306324b49d66968ca2f4b17d87f9b6a/ja-jp.json",
+          "excerpt": "今回の祈願で獲得した★5キャラクターが今期のピックアップキャラクターではなかった場合、次に当祈願で★5キャラクターを獲得した時に必ず今期のピックアップ★5キャラクターを獲得できます。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 12000,
+          "unit": "yen",
+          "source_url": "https://sdk.hoyoverse.com/payment/genshin/ja",
+          "excerpt": "JP¥12,000",
+          "source_type": "official",
+          "note": "HoYoverse公式チャージセンター（日本円表示）の創世結晶6480個パック。1行のみの表記"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 6480,
+          "unit": "count",
+          "source_url": "https://sdk.hoyoverse.com/payment/genshin/ja",
+          "excerpt": "6480 創世結晶",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "copies_for_max",
+          "value": 7,
+          "unit": "copies",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hk4e/os_asia/63b9ded06306324b49d66968ca2f4b17d87f9b6a/ja-jp.json",
+          "excerpt": "★5キャラクターについて、そのキャラクターの星屑を6個獲得していない場合、いずれかの入手方法（祈願、ショップでの交換、システムからの配布など）で、同じ★5キャラクターを獲得すると、該当キャラクターの星屑1個と無主のスターラ",
+          "source_type": "official",
+          "note": "本体1体＋命ノ星座6個分＝7体（6個獲得していない間は重複が星屑1個に変換）"
+        }
+      ],
+      "model": {
+        "top_rate": 0.006,
+        "pickup_share": 0.55,
+        "pickup_rate": null,
+        "hard_pity": 90,
+        "guarantee_after_lost": true,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": 12000,
+        "pack_currency_amount": 6480,
+        "yen_per_pull": null,
+        "copies_for_max": 7
+      },
+      "excluded": [
+        {
+          "item": "exchange_pulls",
+          "reason": "イベント祈願・キャラクターに交換ポイント方式の天井はない（公式確率JSONに交換仕様の記載なし）"
+        },
+        {
+          "item": "currency_per_pull",
+          "reason": "公式Web資料（確率JSON・公式チャージセンター）に原石160個/回の明記がなく、ゲーム内「詳細」表示のみのため除外"
+        }
+      ]
+    },
+    {
+      "id": "starrail",
+      "title": "崩壊：スターレイル",
+      "publisher": "HoYoverse",
+      "banner": "イベント跳躍・キャラクター",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.006,
+          "unit": "ratio",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hkrpg/prod_official_asia/92d9ade0ec396252823b0ac911fd9e583ec162d0/ja-jp.json",
+          "excerpt": "●イベント期間中、★5キャラクターの基礎出現確率は0.600%、総合出現確率（獲得確定を含む）は1.600%、最大90回跳躍すると確定で★5キャラクターを獲得できます。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "consolidated_top_rate",
+          "value": 0.016,
+          "unit": "ratio",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hkrpg/prod_official_asia/92d9ade0ec396252823b0ac911fd9e583ec162d0/ja-jp.json",
+          "excerpt": "●イベント期間中、★5キャラクターの基礎出現確率は0.600%、総合出現確率（獲得確定を含む）は1.600%、最大90回跳躍すると確定で★5キャラクターを獲得できます。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "pickup_share",
+          "value": 0.5,
+          "unit": "ratio",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hkrpg/prod_official_asia/92d9ade0ec396252823b0ac911fd9e583ec162d0/ja-jp.json",
+          "excerpt": "●跳躍で★5キャラクターが出現した時、50%の確率で今期のピックアップ★5キャラクター「星神★アッハ（愉悦・量子）」を獲得できます。また、50%の確率で、今期の跳躍で獲得可能な★5キャラクターを獲得できます（獲得可能な★5キャラクターご",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "hard_pity_pulls",
+          "value": 90,
+          "unit": "pulls",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hkrpg/prod_official_asia/92d9ade0ec396252823b0ac911fd9e583ec162d0/ja-jp.json",
+          "excerpt": "5キャラクターの基礎出現確率は0.600%、総合出現確率（獲得確定を含む）は1.600%、最大90回跳躍すると確定で★5キャラクターを獲得できます。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "guarantee_after_lost",
+          "value": true,
+          "unit": "bool",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hkrpg/prod_official_asia/92d9ade0ec396252823b0ac911fd9e583ec162d0/ja-jp.json",
+          "excerpt": "ターごとの出現確率は均等です）。獲得した★5キャラクターが今期のピックアップではない場合、次に★5キャラクターが出現する時には必ずピックアップを獲得できます。今期のピックアップ★5キャラクターの総合出現確率（獲得確定を含む）は1.113%です。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 12068,
+          "unit": "yen",
+          "source_url": "https://store.playstation.com/ja-jp/product/EP7476-PPSA08458_00-HSRPSVC6THTIER60",
+          "excerpt": "¥12,068",
+          "source_type": "store_listing",
+          "note": "PlayStation Store公式掲載（往日の夢華×6480）。1行のみの表記"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 6480,
+          "unit": "count",
+          "source_url": "https://store.playstation.com/ja-jp/product/EP7476-PPSA08458_00-HSRPSVC6THTIER60",
+          "excerpt": "『崩壊：スターレイル』でこのアイテムを購入して「往日の夢華」×6480を獲得できます。",
+          "source_type": "store_listing",
+          "note": "商品説明に初回以降+1600の追加獲得あり（6480+1600=8080）。初回2倍ボーナスは含めず基本量6480を採用"
+        },
+        {
+          "key": "copies_for_max",
+          "value": 7,
+          "unit": "copies",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hkrpg/prod_official_asia/92d9ade0ec396252823b0ac911fd9e583ec162d0/ja-jp.json",
+          "excerpt": "●開拓者様が★5キャラクターを2～7回重複して獲得した時、該当キャラクターの「星魂」×1と、「消えない星芒」×40に変換されます。8回目以降の獲得では、「銀の伴星」×1および「消えない星芒」×100に変換さ",
+          "source_type": "official",
+          "note": "本体1体＋星魂6＝7体（2回目〜7回目の獲得が星魂×1に変換）"
+        }
+      ],
+      "model": {
+        "top_rate": 0.006,
+        "pickup_share": 0.5,
+        "pickup_rate": null,
+        "hard_pity": 90,
+        "guarantee_after_lost": true,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": 12068,
+        "pack_currency_amount": 6480,
+        "yen_per_pull": null,
+        "copies_for_max": 7
+      },
+      "excluded": [
+        {
+          "item": "exchange_pulls",
+          "reason": "イベント跳躍・キャラクターに交換ポイント方式はない。公式SDKチャージセンターは403で取得不可、PlayStation Store公式掲載から価格・個数を採用"
+        },
+        {
+          "item": "currency_per_pull",
+          "reason": "公式Web資料（確率JSON・PS Store商品説明）に星玉160個/回の明記なし（ゲーム内表示のみ）のため除外"
+        }
+      ]
+    },
+    {
+      "id": "zenless",
+      "title": "ゼンレスゾーンゼロ",
+      "publisher": "HoYoverse",
+      "banner": "独占チャンネル",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.006,
+          "unit": "ratio",
+          "source_url": "https://operation-webstatic.mihoyo.com/gacha_info/nap/prod_gf_cn/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/ja-jp.json",
+          "excerpt": "今期の独占チャンネルにおいて、変調によるS級エージェントの基礎受信確率は0.600%、最大90回の変調で確定排出が発動し、必ずS級エージェントを招集できます。S級エージェントの総合受信確率（確定排出を含む）は1.600%です。今期の限",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "consolidated_top_rate",
+          "value": 0.016,
+          "unit": "ratio",
+          "source_url": "https://operation-webstatic.mihoyo.com/gacha_info/nap/prod_gf_cn/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/ja-jp.json",
+          "excerpt": "最大90回の変調で確定排出が発動し、必ずS級エージェントを招集できます。S級エージェントの総合受信確率（確定排出を含む）は1.600%です。今期の限定S級エージェントの総合受信確率（確定排出を含む）は1.067%です。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "pickup_share",
+          "value": 0.5,
+          "unit": "ratio",
+          "source_url": "https://operation-webstatic.mihoyo.com/gacha_info/nap/prod_gf_cn/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/ja-jp.json",
+          "excerpt": "変調でS級エージェントを招集した場合、50.000%の確率で今期の期間限定S級エージェントを招集できます。変調で招集したS級エージェントが今期の期間限定S級エージェントではない場合、変調で次にS級エージェントを招集した時、必ず今期の期間限定S級エージェン",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "hard_pity_pulls",
+          "value": 90,
+          "unit": "pulls",
+          "source_url": "https://operation-webstatic.mihoyo.com/gacha_info/nap/prod_gf_cn/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/ja-jp.json",
+          "excerpt": "独占チャンネルにおいて、変調によるS級エージェントの基礎受信確率は0.600%、最大90回の変調で確定排出が発動し、必ずS級エージェントを招集できます。S級エージェントの総合受信確率（確定排出を含む）は1.600%です。今期の限定S級エージェントの総合受信確率（確定排出を含む）は1.067%です。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "guarantee_after_lost",
+          "value": true,
+          "unit": "bool",
+          "source_url": "https://operation-webstatic.mihoyo.com/gacha_info/nap/prod_gf_cn/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/ja-jp.json",
+          "excerpt": "ントが今期の期間限定S級エージェントではない場合、変調で次にS級エージェントを招集した時、必ず今期の期間限定S級エージェント[サンブリンガー]を招集できます。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 12068,
+          "unit": "yen",
+          "source_url": "https://store.playstation.com/ja-jp/product/EP7711-PPSA20599_00-NAPPS5VC1USD9999",
+          "excerpt": "¥12,068",
+          "source_type": "store_listing",
+          "note": "PlayStation Store公式掲載（モノクローム6480枚）。1行のみの表記"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 6480,
+          "unit": "count",
+          "source_url": "https://store.playstation.com/ja-jp/product/EP7711-PPSA20599_00-NAPPS5VC1USD9999",
+          "excerpt": "『ゼンレスゾーンゼロ』• モノクローム6480枚",
+          "source_type": "store_listing",
+          "note": "PlayStation Store商品タイトル表記。初回2倍ボーナスは含めない"
+        },
+        {
+          "key": "copies_for_max",
+          "value": 7,
+          "unit": "copies",
+          "source_url": "https://operation-webstatic.mihoyo.com/gacha_info/nap/prod_gf_cn/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/ja-jp.json",
+          "excerpt": "• 同じS級エージェントを2～7回重複して招集した時、該当エージェントの[クローズアップ]×1と[余波シグナル]×40に変換されます。8回目以降の招集では、[特別招待状]×1と[余波シグナル]×100に",
+          "source_type": "official",
+          "note": "本体1体＋クローズアップ6＝7体（2回目〜7回目の獲得がクローズアップ×1に変換）"
+        }
+      ],
+      "model": {
+        "top_rate": 0.006,
+        "pickup_share": 0.5,
+        "pickup_rate": null,
+        "hard_pity": 90,
+        "guarantee_after_lost": true,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": 12068,
+        "pack_currency_amount": 6480,
+        "yen_per_pull": null,
+        "copies_for_max": 7
+      },
+      "excluded": [
+        {
+          "item": "exchange_pulls",
+          "reason": "独占チャンネルに交換ポイント方式はない（常設チャンネルの300回選択は対象外）"
+        },
+        {
+          "item": "currency_per_pull",
+          "reason": "公式Web資料（確率JSON・PS Store商品説明）にポリクローム160個/回の明記なし（ゲーム内表示のみ）のため除外"
+        }
+      ]
+    },
+    {
+      "id": "fategrandorder",
+      "title": "Fate/Grand Order",
+      "publisher": "Aniplex / TYPE-MOON",
+      "banner": "期間限定ピックアップ召喚（確定召喚）",
+      "facts": [
+        {
+          "key": "hard_pity_pulls",
+          "value": 330,
+          "unit": "pulls",
+          "source_url": "https://news.fate-go.jp/2026/10/grand_substitute_pu",
+          "excerpt": "おいて、329回以内にピックアップ対象の★5(SSR)サーヴァントが召喚されなかった場合、330回目の召喚をおこなった際にピックアップ対象の★5(SSR)サーヴァントを必ず1騎「確定召喚」できます。",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "guarantee_after_lost",
+          "value": false,
+          "unit": "bool",
+          "source_url": "https://news.fate-go.jp/2026/10/grand_substitute_pu",
+          "excerpt": "・期間限定ピックアップ召喚において、329回以内にピックアップ対象の★5(SSR)サーヴァントが召喚されなかった場合、330回目の召喚をおこなった際にピックアップ対象の★5(SSR)サーヴァントを必ず1騎「確定召喚」できます。",
+          "source_type": "official",
+          "note": "330回カウント方式であり、すり抜け後の次回★5確定仕様ではないためfalse"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": 330,
+        "guarantee_after_lost": false,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": null,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null
+      },
+      "excluded": [
+        {
+          "item": "top_rarity_rate / consolidated_top_rate / pickup_rate",
+          "reason": "公式ニュースは提供割合をゲーム内「召喚詳細」参照としており、Web上の公式資料に数値表なしのため除外"
+        },
+        {
+          "item": "currency_per_pull",
+          "reason": "公式ニュースに聖晶石3個/回（単発）の明記がなく、ゲーム内表示のみのため除外"
+        },
+        {
+          "item": "pack_price_yen / pack_currency_amount",
+          "reason": "アニプレックス オンライン公式ストアの商品一覧は画像表示中心で取得テキストに個数・価格の対応がなく除外（App Storeは429で取得不可）"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "宝具上限（5体）の公式Web根拠を取得できなかったため除外"
+        },
+        {
+          "item": "exchange_pulls",
+          "reason": "確定召喚は330回確定排出方式であり交換ポイント方式ではないためnull"
+        }
+      ]
+    },
+    {
+      "id": "bluearchive",
+      "title": "ブルーアーカイブ",
+      "publisher": "Yostar",
+      "banner": "ピックアップ募集",
+      "facts": [
+        {
+          "key": "hard_pity_pulls",
+          "value": 200,
+          "unit": "pulls",
+          "source_url": "https://api-web.bluearchive.jp/api/news/detail?id=679",
+          "excerpt": "、50%の確率でピックアップ生徒をお迎えできます。また、「呼び出しチャージ」のカウント数が「200」に達する募集の際には、必ずピックアップ対象の生徒がお迎えできます。",
+          "source_type": "official",
+          "note": "2026-07-29導入の呼び出しチャージ（旧200pt交換方式は廃止）"
+        },
+        {
+          "key": "guarantee_after_lost",
+          "value": false,
+          "unit": "bool",
+          "source_url": "https://api-web.bluearchive.jp/api/news/detail?id=679",
+          "excerpt": "えできるまで、募集を行う毎にカウントされます。「呼び出しチャージ」のカウント数が「100」に達する募集を行った際、必ず★3生徒が登場し、50%の確率でピックアップ生徒をお迎えできます。また、「呼び出しチャージ」のカウント数が「200」に達する募集の際には、必ずピックアップ対象の生徒がお迎えできます。",
+          "source_type": "official",
+          "note": "100回到達時は50%で、200回到達で確定する仕様のためfalseとして記録"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": 200,
+        "guarantee_after_lost": false,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": null,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null
+      },
+      "excluded": [
+        {
+          "item": "top_rarity_rate / pickup_rate",
+          "reason": "公式お知らせ・公式FAQ・公式サイトAPIに提供割合の数値表がなく、ゲーム内「詳細」表示のみのため除外"
+        },
+        {
+          "item": "currency_per_pull",
+          "reason": "公式Web資料に青輝石120個/回の明記を取得できなかったため除外"
+        },
+        {
+          "item": "pack_price_yen / pack_currency_amount",
+          "reason": "Yostar Gamesチャージセンターはログイン必須のCSRで取得不可、App Storeは429で取得不可のため除外"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "星上げに必要な神名文字の総量について完凸に必要な同一キャラ枚数として公式根拠を取得できなかったため除外"
+        },
+        {
+          "item": "exchange_pulls",
+          "reason": "2026-07-29以降は呼び出しポイント交換方式が廃止され呼び出しチャージ方式（200回確定）に変更されたためnull"
+        }
+      ]
+    },
+    {
+      "id": "umamusume",
+      "title": "ウマ娘 プリティーダービー",
+      "publisher": "Cygames",
+      "banner": "ピックアップ プリティーダービーガチャ",
+      "facts": [
+        {
+          "key": "exchange_pulls",
+          "value": 200,
+          "unit": "pulls",
+          "source_url": "https://umamusume.jp/api/ajax/pr_info_detail?format=json&announce_id=3567",
+          "excerpt": "06b\\u4f7f\\u7528\\u3057\\u306a\\u304b\\u3063\\u305f200Pt\\u672a\\u6e80\\u306e\\u300c\\u80b2\\u6210\\u30a6\\u30de\\u5a18\\u4ea4\\u63dbPt\\u300d\\",
+          "source_type": "official",
+          "note": "公式お知らせAPI本文（ユニコードエスケープJSON内の抜粋）。200Pt未満はクローバー変換、200Ptで交換対象と交換できる仕様"
+        },
+        {
+          "key": "guarantee_after_lost",
+          "value": false,
+          "unit": "bool",
+          "source_url": "https://support.umamusume.jp/",
+          "excerpt": "そのため、ガチャを特定回数引くことで必ずご希望の育成ウマ娘やサポートカードがガチャから出現する仕組みではございません。",
+          "source_type": "official",
+          "note": "公式サポートFAQ。交換Pt方式であり抽選での確定排出ではない"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": false,
+        "exchange_pulls": 200,
+        "currency_per_pull": null,
+        "pack_price_yen": null,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null
+      },
+      "excluded": [
+        {
+          "item": "top_rarity_rate / pickup_rate / consolidated_top_rate",
+          "reason": "公式お知らせは提供割合をガチャ画面の「ガチャ詳細」参照としており、Web上の公式資料に数値表なしのため除外"
+        },
+        {
+          "item": "hard_pity_pulls",
+          "reason": "天井は確定排出ではなく交換Pt200での交換方式のためnull"
+        },
+        {
+          "item": "currency_per_pull",
+          "reason": "公式Web資料にジュエル150個/回の明記を取得できなかったため除外"
+        },
+        {
+          "item": "pack_price_yen / pack_currency_amount",
+          "reason": "Cygames WebStoreはCSRで商品価格を取得不可、App Storeは429で取得不可のため除外"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "サポートカード完凸に必要な枚数（5枚）の公式Web根拠を取得できなかったため除外"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item": "グランブルーファンタジー",
+      "reason": "公式サイト（granbluefantasy.com/jp）がCSR化されfetch_sourceで記事テキストを取得できず、公式一次資料として保存できる根拠が得られなかったためタイトルごと除外"
+    },
+    {
+      "item": "鳴潮",
+      "reason": "時間内にfetch_sourceで取得可能な公式テキスト（確率JSON・ニュース本文）が得られなかったため除外（任意タイトル）"
+    }
+  ]
+}

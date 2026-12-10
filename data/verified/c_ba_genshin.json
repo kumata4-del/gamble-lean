@@ -1,0 +1,128 @@
+{
+  "worker": "c_ba_genshin",
+  "titles": [
+    {
+      "id": "genshin",
+      "title": "原神",
+      "banner": "イベント祈願・キャラクター",
+      "facts": [
+        {
+          "key": "currency_per_pull",
+          "value": 160,
+          "unit": "count",
+          "source_url": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/a1b1f9d3315447cc/getContent?iAppId=32&iInfoId=104538&sLangKey=ja-jp&iAround=0",
+          "excerpt": "*【出会いの縁】はゲーム内の祈願を一回行うためのアイテムです。キャラクター/武器を引くことができます。原石\\u0026times;1600は祈願（祈願タイプを問わず）を十回行うことができます。",
+          "source_type": "official",
+          "note": "公式ニュースAPI（リリース記念報酬について）。出会いの縁1個＝祈願1回、原石1600で祈願を十回行えると明記。1600÷10=160原石/回。従来fill_hoyoの根拠（報酬列挙からの推論）を置き換える交換レート明示の根拠。",
+          "verified": false,
+          "verify_note": "value 160 not visible in excerpt"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": null,
+        "currency_per_pull": 160,
+        "pack_price_yen": null,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null,
+        "note": "currency_per_pull=160: 公式「原石×1600は祈願を十回行うことができる」より1600÷10。本ファイルは欠けているキーの補完のみが対象で、その他既知値（★5 0.6%・天井90・12000円=6480創世結晶・pickup等）はfill_hoyo/gacha_aに取得済みのため重複させない。"
+      },
+      "excluded": []
+    },
+    {
+      "id": "gakuen_idolmaster",
+      "title": "学園アイドルマスター",
+      "publisher": "バンダイナムコエンターテインメント",
+      "banner": "プラチナガシャ（通常）",
+      "facts": [
+        {
+          "key": "pack_price_yen",
+          "value": 29400,
+          "unit": "yen",
+          "source_url": "https://webstore.game-gakuen-idolmaster.jp/api/v1/shopItems",
+          "excerpt": "\"name\":\"ジュエル26,100個\",\"price\":29400",
+          "source_type": "official",
+          "note": "公式WEB SHOP（bnent.jp経由の公式ストア）の商品API。通常タブの最高額パック「ジュエル26,100個」は購入回数制限ラベル（残りN回）が無く期間限定でない通常パック",
+          "verified": true,
+          "sha256": "482349e6154adf1800ad7cf54a83a9c4758e7ee32323b39e512f489857362ede",
+          "local_path": "raw/c_ba_genshin/gakumas_webstore_items.json",
+          "fetched_at": "2026-12-10T18:53:42+09:00"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 26100,
+          "unit": "count",
+          "source_url": "https://webstore.game-gakuen-idolmaster.jp/api/v1/shopItems",
+          "excerpt": "\"name\":\"有償ジュエル\",\"quantityText\":\"26,100\"",
+          "source_type": "official",
+          "note": "同パックの付与リソース「有償ジュエル quantityText 26,100」。商品名「ジュエル26,100個」とも一致",
+          "verified": true,
+          "sha256": "482349e6154adf1800ad7cf54a83a9c4758e7ee32323b39e512f489857362ede",
+          "local_path": "raw/c_ba_genshin/gakumas_webstore_items.json",
+          "fetched_at": "2026-12-10T18:53:42+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": 29400,
+        "pack_currency_amount": 26100,
+        "yen_per_pull": 281.61,
+        "copies_for_max": null,
+        "note": "yen_per_pull = 29400円 ÷ 26100ジュエル × 250ジュエル/回 = 281.61円（公式WEB SHOP通常販売の最高額パック基準）。なおゲーム内App Store通常パックの最高額はジュエルG ¥9,800（同ストア掲載で確認）だが個数（8,200個）は公式テキストで取得できず、WEB SHOP通常・回数制限なし最高額パックを採用。currency_per_pull 250ジュエル/回・天井交換200連等はfill_sekai_gm/gacha_bに取得済み。"
+      },
+      "excluded": [
+        {
+          "item": "top_rarity_rate (SSR)",
+          "reason": "公式ポータル・公式ニュースでは「SSR出現率1.5倍」等の相対表記のみで基礎確率5%等の数値表はゲーム内「提供割合」Webビューのみにあり、公開公式URLでは取得できなかったため除外（前回gacha_b調査でも同理由で除外済み）"
+        },
+        {
+          "item": "pickup_rate",
+          "reason": "ピックアップPアイドル0.75%・サポートカード1.0%等の数値はゲーム内提供割合表示のみで公開公式テキストに無く、攻略サイト数値は一次資料でないため除外"
+        },
+        {
+          "item": "ゲーム内ジュエルGの個数 (8,200個)",
+          "reason": "App Store掲載はジュエルG ¥9,800の価格のみで個数記載が無く、ゲーム内通常パック個数の公式価格表テキストを取得できなかったため、個数と価格を同一公式資料で確認できるWEB SHOP通常最高額パックを採用"
+        }
+      ]
+    },
+    {
+      "id": "bluearchive",
+      "title": "ブルーアーカイブ",
+      "publisher": "Yostar",
+      "banner": "ピックアップ募集",
+      "facts": [],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": null,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null,
+        "note": "本ファイルは欠けているキーの補完のみ対象。その他既知値（★3 3%・ピックアップ0.7%・200交換・1回青輝石120・¥10,000青輝石Ⅶ premium価格）はfill_fgo_baに取得済みのため重複させない。"
+      },
+      "excluded": [
+        {
+          "item": "pack_currency_amount",
+          "reason": "App Store掲載は青輝石Ⅶ（premium）¥10,000の価格のみで個数記載なし。公式ニュース（2023年7月24日メンテナンス告知 api id=344）は「新規パッケージ青輝石Ⅶ(premium)追加」とするのみで個数を記載せず詳細はゲーム内ショップ画面参照。Yostarチャージセンターはログイン必須APIで商品情報を取得できず、公式FAQ検索（青輝石Ⅶ）も空のため、¥10,000パックの青輝石個数（8,000個等）を公式一次資料で確認できず除外"
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}

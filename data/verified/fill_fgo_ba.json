@@ -1,0 +1,241 @@
+{
+  "worker": "fill_fgo_ba",
+  "titles": [
+    {
+      "id": "fategrandorder",
+      "title": "Fate/Grand Order",
+      "publisher": "Aniplex / TYPE-MOON",
+      "banner": "期間限定ピックアップ召喚（確定召喚）",
+      "facts": [
+        {
+          "key": "hard_pity_pulls",
+          "value": 330,
+          "unit": "pulls",
+          "source_url": "https://news.fate-go.jp/2026/10/grand_substitute_pu",
+          "excerpt": "・期間限定ピックアップ召喚において、329回以内にピックアップ対象の★5(SSR)サーヴァントが召喚されなかった場合、330回目の召喚をおこなった際にピックアップ対象の★5(SSR)サーヴァントを必ず1騎「確定召喚」できます。",
+          "source_type": "official",
+          "note": "",
+          "verified": true,
+          "sha256": "fcb805c9962b4487fef7a87876fe7a9860829323da7e9042e360bd4bb1143986",
+          "local_path": "raw/fill_fgo_ba/fgo_pu.html",
+          "fetched_at": "2026-12-10T18:28:49+09:00"
+        },
+        {
+          "key": "guarantee_after_lost",
+          "value": false,
+          "unit": "bool",
+          "source_url": "https://news.fate-go.jp/2026/10/grand_substitute_pu",
+          "excerpt": "・期間限定ピックアップ召喚において、329回以内にピックアップ対象の★5(SSR)サーヴァントが召喚されなかった場合、330回目の召喚をおこなった際にピックアップ対象の★5(SSR)サーヴァントを必ず1騎「確定召喚」できます。",
+          "source_type": "official",
+          "note": "330回カウント方式であり、すり抜け後の次回★5確定仕様ではないためfalse",
+          "verified": true,
+          "sha256": "fcb805c9962b4487fef7a87876fe7a9860829323da7e9042e360bd4bb1143986",
+          "local_path": "raw/fill_fgo_ba/fgo_pu.html",
+          "fetched_at": "2026-12-10T18:28:49+09:00"
+        },
+        {
+          "key": "currency_per_pull",
+          "value": 3,
+          "unit": "count",
+          "source_url": "https://www.fate-go.jp/trajectory/update",
+          "excerpt": "聖晶石召喚に必要な聖晶石の数について、1回召喚を「4個→3個」10回召喚を「40個→30個」に変更",
+          "source_type": "official",
+          "note": "公式サイト「Fate/Grand Orderの世界」更新履歴（2016.7.30の変更）。現在の1回召喚は聖晶石3個",
+          "verified": true,
+          "sha256": "d3bc226fe9382bf74aa2fa4ef88b8c89ac523409c64686f53118bcb17cdd8d35",
+          "local_path": "raw/fill_fgo_ba/fgo_trajectory.html",
+          "fetched_at": "2026-12-10T18:29:23+09:00"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 10000,
+          "unit": "yen",
+          "source_url": "https://online.aniplex.co.jp/info/prepaidcards.html",
+          "excerpt": "アプリ内で10,000円で販売されている聖晶石セット(合計168個)が9,700円とお得にご購入いただけます。",
+          "source_type": "official",
+          "note": "アニプレックス オンライン公式のギフトカード案内。アプリ内価格10,000円の聖晶石セット（合計168個）",
+          "verified": true,
+          "sha256": "434bb1151189e3717b0a5b618feb6f197df5ef541ba2c25a48e8f6c6c3610c67",
+          "local_path": "raw/d_fgo/fgo_prepaid.html",
+          "fetched_at": "2026-12-10T19:02:42+09:00"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 168,
+          "unit": "count",
+          "source_url": "https://online.aniplex.co.jp/info/prepaidcards.html",
+          "excerpt": "アプリ内で10,000円で販売されている聖晶石セット(合計168個)が9,700円とお得にご購入いただけます。",
+          "source_type": "official",
+          "note": "有償86個＋おまけ82個の合計168個",
+          "verified": true,
+          "sha256": "434bb1151189e3717b0a5b618feb6f197df5ef541ba2c25a48e8f6c6c3610c67",
+          "local_path": "raw/d_fgo/fgo_prepaid.html",
+          "fetched_at": "2026-12-10T19:02:42+09:00"
+        },
+        {
+          "key": "copies_for_max",
+          "value": 5,
+          "unit": "copies",
+          "source_url": "https://www.fate-go.jp/manga_fgo/comic07.html",
+          "excerpt": "宝具の強化には強化したい英霊と同じ英霊の霊基（カード）が必要よ。宝具は最大でレベル5まであげられるの。",
+          "source_type": "official",
+          "note": "公式「マンガで分かる！Fate/Grand Order」第07話。宝具レベル5（本体込み5騎）が上限",
+          "verified": true,
+          "sha256": "aac6edcbaf10ad2fe0701eaa64d98b195550cb8261b5ae5dee70fa8959545c14",
+          "local_path": "raw/fill_fgo_ba/fgo_comic07.html",
+          "fetched_at": "2026-12-10T18:28:54+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": 330,
+        "guarantee_after_lost": false,
+        "exchange_pulls": null,
+        "currency_per_pull": 3,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": 168,
+        "yen_per_pull": 178.57,
+        "copies_for_max": 5,
+        "note": "yen_per_pull = 10000円 ÷ 168個 × 3個/回 = 178.57円"
+      },
+      "excluded": [
+        {
+          "item": "top_rarity_rate / pickup_rate / pickup_share",
+          "reason": "公式ニュース（2026年ピックアップ召喚告知）は提供割合をゲーム内「召喚詳細」参照とするのみで数値表を掲載せず、公式ガイドPDF・公式HowToにも確率表がなく、Web上の公式一次資料で数値を保存できる根拠が得られなかったため除外"
+        },
+        {
+          "item": "exchange_pulls",
+          "reason": "確定召喚は330回確定排出方式であり交換ポイント方式ではないためnull"
+        }
+      ]
+    },
+    {
+      "id": "bluearchive",
+      "title": "ブルーアーカイブ",
+      "publisher": "Yostar",
+      "banner": "ピックアップ募集",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.03,
+          "unit": "ratio",
+          "source_url": "https://api-web.bluearchive.jp/api/news/detail?id=628",
+          "excerpt": "・本募集期間中は、★3生徒さんの排出率が通常の3％から6％へと引き上げられます。",
+          "source_type": "official",
+          "note": "5周年記念期間限定募集記事。通常時の★3排出率は3％",
+          "verified": true,
+          "sha256": "ec1590758dc1a4045a027edcf92ec187591fa056d305d6a276da6289802369a4",
+          "local_path": "raw/d_ba/ba628_api.json",
+          "fetched_at": "2026-12-10T18:56:21+09:00"
+        },
+        {
+          "key": "pickup_rate",
+          "value": 0.007,
+          "unit": "ratio",
+          "value_str": "0.700000%",
+          "source_url": "https://m.nexon.com/probability/7987?client_id=MjcwOA&language=ko",
+          "excerpt": "코코로 | ★★★ | 0.700000%",
+          "source_type": "official",
+          "note": "Nexon公式（韓国版）確率情報ページ「코코로 픽업 모집」の確率表。ピックアップ対象★3生徒の確率0.700000%",
+          "verified": true,
+          "sha256": "426b013bcce5def4d2ab855b395e60fb46be524cd846310f10d031661f8d5472",
+          "local_path": "raw/fill_fgo_ba/ba_prob7987.html",
+          "fetched_at": "2026-12-10T18:33:11+09:00"
+        },
+        {
+          "key": "exchange_pulls",
+          "value": 200,
+          "unit": "pulls",
+          "source_url": "https://api-web.bluearchive.jp/api/news/detail?id=628",
+          "excerpt": "・生徒さん1名の「呼び出し」に必要な「呼び出しポイント」は「200」となっております。",
+          "source_type": "official",
+          "note": "2026年1月時点の呼び出しポイント方式（200回分で交換）。2026年7月29日以降は呼び出しチャージ方式に移行（下記hard_pity_pulls参照）",
+          "verified": true,
+          "sha256": "ec1590758dc1a4045a027edcf92ec187591fa056d305d6a276da6289802369a4",
+          "local_path": "raw/d_ba/ba628_api.json",
+          "fetched_at": "2026-12-10T18:56:21+09:00"
+        },
+        {
+          "key": "hard_pity_pulls",
+          "value": 200,
+          "unit": "pulls",
+          "source_url": "https://api-web.bluearchive.jp/api/news/detail?id=679",
+          "excerpt": "「呼び出しチャージ」のカウント数が「200」に達する募集の際には、必ずピックアップ対象の生徒がお迎えできます。",
+          "source_type": "official",
+          "note": "生徒募集システムのリニューアル（2026年7月29日導入）後の呼び出しチャージ方式",
+          "verified": true,
+          "sha256": "ffcd4a64744c03f8509ecf21d9c4390404edffd685fa232a64fa70a46f6c4e14",
+          "local_path": "raw/fill_fgo_ba/ba679_api.json",
+          "fetched_at": "2026-12-10T18:29:32+09:00"
+        },
+        {
+          "key": "guarantee_after_lost",
+          "value": false,
+          "unit": "bool",
+          "source_url": "https://api-web.bluearchive.jp/api/news/detail?id=679",
+          "excerpt": "「呼び出しチャージ」のカウント数が「100」に達する募集を行った際、必ず★3生徒が登場し、50%の確率でピックアップ生徒をお迎えできます。また、「呼び出しチャージ」のカウント数が「200」に達する募集の際には、必ずピックアップ対象の生徒がお迎えできます。",
+          "source_type": "official",
+          "note": "100回到達時は50%で、200回到達で確定する仕様のためfalseとして記録",
+          "verified": true,
+          "sha256": "ffcd4a64744c03f8509ecf21d9c4390404edffd685fa232a64fa70a46f6c4e14",
+          "local_path": "raw/fill_fgo_ba/ba679_api.json",
+          "fetched_at": "2026-12-10T18:29:32+09:00"
+        },
+        {
+          "key": "currency_per_pull",
+          "value": 120,
+          "unit": "count",
+          "source_url": "https://api-web.bluearchive.jp/api/news/detail?id=117",
+          "excerpt": "イベント期間中イベントアイテム「ゲーム雑誌」を集めることで、最大で「青輝石×1200(生徒募集10連分)」を獲得できる他、特別ミッションをクリアすることで、育成素材など様々な報酬を受け取ることができます。",
+          "source_type": "official",
+          "note": "10連分＝1200個より、1回あたり120個（1200÷10）",
+          "verify_note": "derived ratio: 1200/10",
+          "verified": true,
+          "sha256": "ba9ff3edbb39385f44f1ff59b359df0e7986696ac53a9148307c45b29b55231f",
+          "local_path": "raw/fill_fgo_ba/ba117_api.json",
+          "fetched_at": "2026-12-10T18:29:46+09:00"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 10000,
+          "unit": "yen",
+          "source_url": "https://apps.apple.com/jp/app/id1515877221",
+          "excerpt": "青輝石Ⅶ（premium） ¥10,000",
+          "source_type": "store_listing",
+          "note": "App Store公式掲載「アプリ内購入」一覧の青輝石Ⅶ（premium）",
+          "verified": true,
+          "sha256": "84825e7197f11954c242411b8b0752ec0102c0551873113d70312f836041b58f",
+          "local_path": "raw/d_ba/ba_appstore.html",
+          "fetched_at": "2026-12-10T18:56:22+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.03,
+        "pickup_share": null,
+        "pickup_rate": 0.007,
+        "hard_pity": 200,
+        "guarantee_after_lost": false,
+        "exchange_pulls": 200,
+        "currency_per_pull": 120,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null,
+        "note": "exchange_pullsは2026年7月29日以前の呼び出しポイント方式（200ポイント）。現行は呼び出しチャージ200回で確定（hard_pity）。pickup_rateは韓国版Nexon公式確率開示ページの値"
+      },
+      "excluded": [
+        {
+          "item": "pack_currency_amount",
+          "reason": "App Store掲載は青輝石Ⅶ（premium）¥10,000の価格のみで個数の記載がなく、Yostar Gamesチャージセンターはログイン必須のPOST APIで個数を取得できず、公式FAQにもパック個数の記載がなかったため除外（価格のみ採用）"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "星上げに必要な神名文字の総量について完凸に必要な同一キャラ枚数として公式根拠を取得できなかったため除外"
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}

@@ -1,0 +1,167 @@
+{
+  "worker": "c_misc2",
+  "titles": [
+    {
+      "id": "arknights",
+      "title": "アークナイツ",
+      "publisher": "Yostar",
+      "banner": "期間限定【スタンダードスカウト】（ピックアップ指名召集）",
+      "facts": [
+        {
+          "key": "soft_pity_start",
+          "value": 51,
+          "unit": "pulls",
+          "source_url": "https://www.arknights.jp/api/resource/news/detail?id=360",
+          "excerpt": "50回連続で「★6オペレーター」をスカウトできなかった場合、51回目の【中堅スカウト】では「★6オペレーター」の提供割合が2%から4%まで上昇します",
+          "source_type": "official",
+          "note": "51回目から★6提供割合が上昇するソフト天井開始回（中堅スカウト公式明記）",
+          "verified": true,
+          "sha256": "25dcc941745e0e76e09ad32b0a9d4c84f7e05b81d1802c88c3c51a5dcd2bbaed",
+          "local_path": "raw/c_misc2/arknights_news360.json",
+          "fetched_at": "2026-12-10T18:45:58+09:00"
+        },
+        {
+          "key": "soft_pity_step",
+          "value": 0.02,
+          "unit": "ratio",
+          "source_url": "https://www.arknights.jp/api/resource/news/detail?id=360",
+          "excerpt": "52回目では提供割合が6%となり、以後「★6オペレーター」が提供されるまで1回毎に提供割合が2%ずつ上昇していき、99回目で100%となり",
+          "source_type": "official",
+          "note": "1回毎に2%ずつ上昇（0.02）",
+          "verified": true,
+          "sha256": "25dcc941745e0e76e09ad32b0a9d4c84f7e05b81d1802c88c3c51a5dcd2bbaed",
+          "local_path": "raw/c_misc2/arknights_news360.json",
+          "fetched_at": "2026-12-10T18:45:58+09:00"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 10000,
+          "unit": "yen",
+          "source_url": "https://apps.apple.com/jp/app/%E3%82%A2%E3%83%BC%E3%82%AF%E3%83%8A%E3%82%A4%E3%83%84/id1478990007",
+          "excerpt": "純正源石採掘プランⅥ ¥10,000",
+          "source_type": "store_listing",
+          "note": "App Store掲載のアプリ内購入の最高額帯",
+          "verified": true,
+          "sha256": "75ff3395eb61af90b988027ced139f8bfc5f668497ba7c3b7f288bd68f2ee008",
+          "local_path": "raw/c_misc2/arknights_appstore.html",
+          "fetched_at": "2026-12-10T18:48:05+09:00"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 84,
+          "unit": "currency",
+          "source_url": "https://www.arknights.jp/api/resource/news/detail?id=274",
+          "excerpt": "純正源石採掘プランⅥ：純正源石250個（有償分84個＋無償分166個）",
+          "source_type": "official",
+          "note": "初回購入時の総量250個のうち有償分84個を通常パックの純正源石量として採用（無償分166個は初回特典）",
+          "verified": true,
+          "sha256": "ff7324326535eb73765b2b8fdbd96c02ba74c2c8036cc510534d9ac530d15b69",
+          "local_path": "raw/c_misc2/arknights_news274.json",
+          "fetched_at": "2026-12-10T18:45:59+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.02,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": 99,
+        "guarantee_after_lost": true,
+        "exchange_pulls": null,
+        "currency_per_pull": 600,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": 84,
+        "yen_per_pull": 396.83,
+        "copies_for_max": null,
+        "soft_pity_start": 51,
+        "soft_pity_step": 0.02,
+        "note": "yen_per_pull=10000÷84×(600÷180)=396.83円（純正源石1個=合成玉180個換算を使用。公式Web本文での換算明記は取得できず除外欄参照）。top_rate/hard_pity/currency_per_pullは既取得値（data/fill_misc.json）を維持"
+      },
+      "excluded": [
+        {
+          "item": "pickup_share",
+          "reason": "公式お知らせAPI本文に★6排出時のピックアップ割合の数値明記がなく、ゲーム内提供割合表示のみのため未取得"
+        },
+        {
+          "item": "conversion_note",
+          "reason": "公式お知らせ・App Store掲載の取得テキストに純正源石1個=合成玉180個の換算記述を取得できなかったため未取得（180は指示で与えられた換算値としてmodel計算にのみ使用）"
+        }
+      ]
+    },
+    {
+      "id": "nikke",
+      "title": "勝利の女神：NIKKE",
+      "publisher": "Level Infinite",
+      "banner": "特殊募集（SSRニケ「プリカ」）",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.04,
+          "unit": "ratio",
+          "source_url": "https://na-community.playerinfinite.com/api/gpts.information_feeds_svr.InformationFeedsSvr/GetContentInfoById?content_id=3ef6b96ba70c5a495ea82f7a0f0384d07f7c",
+          "excerpt": "特殊募集のSSRニケの排出率は4％であり、そのうちSSRニケ「プリカ」の排出率は2％です",
+          "source_type": "official",
+          "note": "",
+          "verified": true,
+          "sha256": "ace65728a58a73077c33144e650f57d867e1ffe68f94eafc05db063c36b408f2",
+          "local_path": "raw/c_misc2/nikke_news_prika.json",
+          "fetched_at": "2026-12-10T18:48:06+09:00"
+        },
+        {
+          "key": "pickup_rate",
+          "value": 0.02,
+          "unit": "ratio",
+          "source_url": "https://na-community.playerinfinite.com/api/gpts.information_feeds_svr.InformationFeedsSvr/GetContentInfoById?content_id=3ef6b96ba70c5a495ea82f7a0f0384d07f7c",
+          "excerpt": "特殊募集のSSRニケの排出率は4％であり、そのうちSSRニケ「プリカ」の排出率は2％です",
+          "source_type": "official",
+          "note": "ピックアップ対象プリカ1体の排出率",
+          "verified": true,
+          "sha256": "ace65728a58a73077c33144e650f57d867e1ffe68f94eafc05db063c36b408f2",
+          "local_path": "raw/c_misc2/nikke_news_prika.json",
+          "fetched_at": "2026-12-10T18:48:06+09:00"
+        },
+        {
+          "key": "exchange_pulls",
+          "value": 200,
+          "unit": "pulls",
+          "source_url": "https://na-community.playerinfinite.com/api/gpts.information_feeds_svr.InformationFeedsSvr/GetContentInfoById?content_id=3ef6b96ba70c5a495ea82f7a0f0384d07f7c",
+          "excerpt": "ゴールドマイレージチケットを200枚集めると、マイレージショップで「プリカ」と交換できます",
+          "source_type": "official",
+          "note": "",
+          "verified": true,
+          "sha256": "ace65728a58a73077c33144e650f57d867e1ffe68f94eafc05db063c36b408f2",
+          "local_path": "raw/c_misc2/nikke_news_prika.json",
+          "fetched_at": "2026-12-10T18:48:06+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.04,
+        "pickup_share": 0.5,
+        "pickup_rate": 0.02,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": 200,
+        "currency_per_pull": null,
+        "pack_price_yen": null,
+        "pack_currency_amount": null,
+        "yen_per_pull": null,
+        "copies_for_max": null,
+        "note": "pickup_share=0.02÷0.04=0.5（導出値・モデル専用）。currency_per_pull/pack/copies_for_maxは公式Web本文の数値明記を取得できず除外欄参照"
+      },
+      "excluded": [
+        {
+          "item": "currency_per_pull",
+          "reason": "公式お知らせAPI本文にジュエル1回消費量（300個）の数値明記を取得できなかったため未取得"
+        },
+        {
+          "item": "pack_price_yen/pack_currency_amount",
+          "reason": "App Store掲載は特殊募集パックI ¥3,200等の価格のみでジュエル個数との対応がなく、公式ショップ（Midasbuy/Level Infinite Pass）はJS描画で個数を取得できなかったため未取得"
+        },
+        {
+          "item": "copies_for_max",
+          "reason": "同一ニケの上限突破・コア強化の最大回数（本体含む必要枚数）の公式根拠を取得できなかったため未取得"
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}

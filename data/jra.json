@@ -1,0 +1,750 @@
+{
+  "worker": "jra",
+  "bet_types": [
+    {
+      "id": "tansho",
+      "name_ja": "単勝",
+      "facts": [
+        {
+          "key": "payout_rate",
+          "value": 0.8,
+          "unit": "ratio",
+          "source_url": "https://www.jra.go.jp/kouza/baken/index.html",
+          "excerpt": " | 単勝 | 複勝 | 枠連 | 馬連 | ワイド | 馬単 | 3連複 | 3連単 | WIN5 | 設定払戻率 | 80.00％",
+          "source_type": "official",
+          "note": "投票法列の順序（単勝・複勝・枠連・馬連・ワイド・馬単・3連複・3連単・WIN5）に対する設定払戻率の同順1番目の値（80.00％）"
+        }
+      ]
+    },
+    {
+      "id": "fukusho",
+      "name_ja": "複勝",
+      "facts": [
+        {
+          "key": "payout_rate",
+          "value": 0.8,
+          "unit": "ratio",
+          "source_url": "https://www.jra.go.jp/kouza/baken/index.html",
+          "excerpt": " | 複勝 | 枠連 | 馬連 | ワイド | 馬単 | 3連複 | 3連単 | WIN5 | 設定払戻率 | 80.00％ | 80.00％",
+          "source_type": "official",
+          "note": "投票法列の順序（単勝・複勝・枠連・馬連・ワイド・馬単・3連複・3連単・WIN5）に対する設定払戻率の同順2番目の値（80.00％）"
+        }
+      ]
+    },
+    {
+      "id": "wakuren",
+      "name_ja": "枠連",
+      "facts": [
+        {
+          "key": "payout_rate",
+          "value": 0.775,
+          "unit": "ratio",
+          "source_url": "https://www.jra.go.jp/kouza/baken/index.html",
+          "excerpt": " | 枠連 | 馬連 | ワイド | 馬単 | 3連複 | 3連単 | WIN5 | 設定払戻率 | 80.00％ | 80.00％ | 77.50％",
+          "source_type": "official",
+          "note": "投票法列の順序（単勝・複勝・枠連・馬連・ワイド・馬単・3連複・3連単・WIN5）に対する設定払戻率の同順3番目の値（77.50％）"
+        }
+      ]
+    },
+    {
+      "id": "umaren",
+      "name_ja": "馬連",
+      "facts": [
+        {
+          "key": "payout_rate",
+          "value": 0.775,
+          "unit": "ratio",
+          "source_url": "https://www.jra.go.jp/kouza/baken/index.html",
+          "excerpt": " | 馬連 | ワイド | 馬単 | 3連複 | 3連単 | WIN5 | 設定払戻率 | 80.00％ | 80.00％ | 77.50％ | 77.50％",
+          "source_type": "official",
+          "note": "投票法列の順序（単勝・複勝・枠連・馬連・ワイド・馬単・3連複・3連単・WIN5）に対する設定払戻率の同順4番目の値（77.50％）"
+        }
+      ]
+    },
+    {
+      "id": "wide",
+      "name_ja": "ワイド",
+      "facts": [
+        {
+          "key": "payout_rate",
+          "value": 0.775,
+          "unit": "ratio",
+          "source_url": "https://www.jra.go.jp/kouza/baken/index.html",
+          "excerpt": " | ワイド | 馬単 | 3連複 | 3連単 | WIN5 | 設定払戻率 | 80.00％ | 80.00％ | 77.50％ | 77.50％ | 77.50％",
+          "source_type": "official",
+          "note": "投票法列の順序（単勝・複勝・枠連・馬連・ワイド・馬単・3連複・3連単・WIN5）に対する設定払戻率の同順5番目の値（77.50％）"
+        }
+      ]
+    },
+    {
+      "id": "umatan",
+      "name_ja": "馬単",
+      "facts": [
+        {
+          "key": "payout_rate",
+          "value": 0.75,
+          "unit": "ratio",
+          "source_url": "https://www.jra.go.jp/kouza/baken/index.html",
+          "excerpt": " | 馬単 | 3連複 | 3連単 | WIN5 | 設定払戻率 | 80.00％ | 80.00％ | 77.50％ | 77.50％ | 77.50％ | 75.00％",
+          "source_type": "official",
+          "note": "投票法列の順序（単勝・複勝・枠連・馬連・ワイド・馬単・3連複・3連単・WIN5）に対する設定払戻率の同順6番目の値（75.00％）"
+        }
+      ]
+    },
+    {
+      "id": "sanrenpuku",
+      "name_ja": "3連複",
+      "facts": [
+        {
+          "key": "payout_rate",
+          "value": 0.75,
+          "unit": "ratio",
+          "source_url": "https://www.jra.go.jp/kouza/baken/index.html",
+          "excerpt": " | 3連複 | 3連単 | WIN5 | 設定払戻率 | 80.00％ | 80.00％ | 77.50％ | 77.50％ | 77.50％ | 75.00％ | 75.00％",
+          "source_type": "official",
+          "note": "投票法列の順序（単勝・複勝・枠連・馬連・ワイド・馬単・3連複・3連単・WIN5）に対する設定払戻率の同順7番目の値（75.00％）"
+        }
+      ]
+    },
+    {
+      "id": "sanrentan",
+      "name_ja": "3連単",
+      "facts": [
+        {
+          "key": "payout_rate",
+          "value": 0.725,
+          "unit": "ratio",
+          "source_url": "https://www.jra.go.jp/kouza/baken/index.html",
+          "excerpt": " | 3連単 | WIN5 | 設定払戻率 | 80.00％ | 80.00％ | 77.50％ | 77.50％ | 77.50％ | 75.00％ | 75.00％ | 72.50％",
+          "source_type": "official",
+          "note": "投票法列の順序（単勝・複勝・枠連・馬連・ワイド・馬単・3連複・3連単・WIN5）に対する設定払戻率の同順8番目の値（72.50％）"
+        }
+      ]
+    },
+    {
+      "id": "win5",
+      "name_ja": "WIN5",
+      "facts": [
+        {
+          "key": "payout_rate",
+          "value": 0.7,
+          "unit": "ratio",
+          "source_url": "https://www.jra.go.jp/kouza/baken/index.html",
+          "excerpt": " | WIN5 | 設定払戻率 | 80.00％ | 80.00％ | 77.50％ | 77.50％ | 77.50％ | 75.00％ | 75.00％ | 72.50％ | 70.00％",
+          "source_type": "official",
+          "note": "投票法列の順序（単勝・複勝・枠連・馬連・ワイド・馬単・3連複・3連単・WIN5）に対する設定払戻率の同順9番目の値（70.00％）"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "key": "max_runners",
+      "value": 18,
+      "unit": "count",
+      "source_url": "https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/yasuda2025.html",
+      "excerpt": "フルゲート18頭の戦いとなった安田記念（GⅠ）では",
+      "source_type": "official",
+      "note": "2025年安田記念（GⅠ）についてフルゲート18頭と記述（フルゲート＝最大出走頭数18頭の例示）"
+    },
+    {
+      "key": "win5_races",
+      "value": 5,
+      "unit": "count",
+      "source_url": "https://www.jra.go.jp/kouza/win5/basic/",
+      "excerpt": "JRAが指定する5つのレースそれぞれで1着になると思う馬を選び、5レース全ての1着馬を当てる馬券です。",
+      "source_type": "official",
+      "note": ""
+    }
+  ],
+  "popularity_stats": {
+    "period": "2025年",
+    "scope": "JRA中央競馬（単勝オッズ判明分のみ）",
+    "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+    "source_type": "public_statistics",
+    "rows": [
+      {
+        "rank": 1,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.329,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 1 | 3,455 | 1,138 | 32.9%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.649,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 1 | 3,455 | 1,138 | 32.9% | 52.4% | 64.9%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.776,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 1 | 3,455 | 1,138 | 32.9% | 52.4% | 64.9% | 77.6%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.212,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 2 | 3,455 | 731 | 21.2%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.531,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 2 | 3,455 | 731 | 21.2% | 39.7% | 53.1%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.854,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 2 | 3,455 | 731 | 21.2% | 39.7% | 53.1% | 85.4%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.131,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 3 | 3,455 | 451 | 13.1%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.409,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 3 | 3,455 | 451 | 13.1% | 27.5% | 40.9%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.766,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 3 | 3,455 | 451 | 13.1% | 27.5% | 40.9% | 76.6%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.081,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 4 | 3,455 | 279 | 8.1%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.336,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 4 | 3,455 | 279 | 8.1% | 20.0% | 33.6%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.654,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 4 | 3,455 | 279 | 8.1% | 20.0% | 33.6% | 65.4%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.072,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 5 | 3,455 | 248 | 7.2%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.259,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 5 | 3,455 | 248 | 7.2% | 16.4% | 25.9%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.815,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 5 | 3,455 | 248 | 7.2% | 16.4% | 25.9% | 81.5%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.045,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 6 | 3,441 | 156 | 4.5%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.214,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 6 | 3,441 | 156 | 4.5% | 12.2% | 21.4%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.684,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 6 | 3,441 | 156 | 4.5% | 12.2% | 21.4% | 68.4%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.04,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 7 | 3,413 | 135 | 4.0%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.171,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 7 | 3,413 | 135 | 4.0% | 9.2% | 17.1%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.792,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 7 | 3,413 | 135 | 4.0% | 9.2% | 17.1% | 79.2%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.031,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 8 | 3,350 | 104 | 3.1%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.124,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 8 | 3,350 | 104 | 3.1% | 6.9% | 12.4%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.878,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 8 | 3,350 | 104 | 3.1% | 6.9% | 12.4% | 87.8%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.024,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 9 | 3,233 | 78 | 2.4%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.101,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 9 | 3,233 | 78 | 2.4% | 5.1% | 10.1%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.87,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 9 | 3,233 | 78 | 2.4% | 5.1% | 10.1% | 87.0%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.016,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 10 | 3,073 | 50 | 1.6%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.083,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 10 | 3,073 | 50 | 1.6% | 4.7% | 8.3%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.693,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 10 | 3,073 | 50 | 1.6% | 4.7% | 8.3% | 69.3%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.011,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 11 | 2,892 | 31 | 1.1%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.063,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 11 | 2,892 | 31 | 1.1% | 3.2% | 6.3%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.634,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 11 | 2,892 | 31 | 1.1% | 3.2% | 6.3% | 63.4%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.009,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 12 | 2,690 | 24 | 0.9%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.051,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 12 | 2,690 | 24 | 0.9% | 2.5% | 5.1%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.57,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 12 | 2,690 | 24 | 0.9% | 2.5% | 5.1% | 57.0%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.005,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 13 | 2,415 | 12 | 0.5%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.031,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 13 | 2,415 | 12 | 0.5% | 1.4% | 3.1%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.379,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 13 | 2,415 | 12 | 0.5% | 1.4% | 3.1% | 37.9%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.005,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 14 | 2,152 | 10 | 0.5%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.025,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 14 | 2,152 | 10 | 0.5% | 1.3% | 2.5%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.511,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 14 | 2,152 | 10 | 0.5% | 1.3% | 2.5% | 51.1%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.005,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 15 | 1,790 | 9 | 0.5%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.019,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 15 | 1,790 | 9 | 0.5% | 0.9% | 1.9%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.787,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 15 | 1,790 | 9 | 0.5% | 0.9% | 1.9% | 78.7%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 16,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.003,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 16 | 1,439 | 5 | 0.3%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.015,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 16 | 1,439 | 5 | 0.3% | 1.0% | 1.5%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.827,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 16 | 1,439 | 5 | 0.3% | 1.0% | 1.5% | 82.7%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 17,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.0,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 17 | 312 | 0 | 0.0%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.006,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 17 | 312 | 0 | 0.0% | 0.6% | 0.6%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.0,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 17 | 312 | 0 | 0.0% | 0.6% | 0.6% | 0.0%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      },
+      {
+        "rank": 18,
+        "facts": [
+          {
+            "key": "win_rate",
+            "value": 0.0,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 18 | 240 | 0 | 0.0%",
+            "source_type": "public_statistics",
+            "note": "表の列順: 人気|件数|1着|勝率|連対率|複勝率|単勝回収率|勝率"
+          },
+          {
+            "key": "place_rate",
+            "value": 0.004,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 18 | 240 | 0 | 0.0% | 0.0% | 0.4%",
+            "source_type": "public_statistics",
+            "note": "表の複勝率列"
+          },
+          {
+            "key": "tansho_return_rate",
+            "value": 0.0,
+            "unit": "ratio",
+            "source_url": "https://hondanokeiba.com/jra/stats/ninki?year=2025",
+            "excerpt": " | 18 | 240 | 0 | 0.0% | 0.0% | 0.4% | 0.0%",
+            "source_type": "public_statistics",
+            "note": "表の単勝回収率列"
+          }
+        ]
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "item": "popularity_stats fukusho_return_rate（複勝回収率）",
+      "reason": "出典（ホンダの競馬 2025年人気別成績）の表に複勝回収率列がなく、勝率・複勝率・単勝回収率のみ掲載されていたため"
+    }
+  ]
+}

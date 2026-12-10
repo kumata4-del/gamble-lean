@@ -1,0 +1,74 @@
+{
+  "worker": "d_fgo",
+  "titles": [
+    {
+      "id": "fategrandorder",
+      "title": "Fate/Grand Order",
+      "publisher": "Aniplex / TYPE-MOON",
+      "banner": "期間限定ピックアップ召喚（確定召喚）",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.01,
+          "unit": "ratio",
+          "value_str": "1.0%",
+          "source_url": "https://webview.fate-go.jp/webview/summon/gacha-description_1after_story.html",
+          "excerpt": "聖晶石召喚 提供割合 | サーヴァント | 概念礼装 | ★★★★★ | 1.0% | ★★★★★ | 4.0%",
+          "source_type": "official",
+          "note": "公式ゲーム内Webビュー「召喚詳細」（ストーリー召喚）。★5サーヴァント提供割合1.0%",
+          "verified": true,
+          "sha256": "7b7a989556512415454b893edb6fc8ecf7274e92ec84d879bb4b1cd93a26bc1f",
+          "local_path": "raw/c_fgo_uma/fgo_story_summon_detail.html",
+          "fetched_at": "2026-12-10T18:45:03+09:00"
+        },
+        {
+          "key": "pack_price_yen",
+          "value": 10000,
+          "unit": "yen",
+          "source_url": "https://online.aniplex.co.jp/info/prepaidcards.html",
+          "excerpt": "アプリ内で10,000円で販売されている聖晶石セット(合計168個)が9,700円とお得にご購入いただけます。",
+          "source_type": "official",
+          "note": "アニプレックス オンライン公式のギフトカード案内。アプリ内価格10,000円の聖晶石セット（合計168個）",
+          "verified": true,
+          "sha256": "434bb1151189e3717b0a5b618feb6f197df5ef541ba2c25a48e8f6c6c3610c67",
+          "local_path": "raw/d_fgo/fgo_prepaid.html",
+          "fetched_at": "2026-12-10T19:02:42+09:00"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 168,
+          "unit": "count",
+          "source_url": "https://online.aniplex.co.jp/info/prepaidcards.html",
+          "excerpt": "アプリ内で10,000円で販売されている聖晶石セット(合計168個)が9,700円とお得にご購入いただけます。",
+          "source_type": "official",
+          "note": "有償86個＋おまけ82個の合計168個",
+          "verified": true,
+          "sha256": "434bb1151189e3717b0a5b618feb6f197df5ef541ba2c25a48e8f6c6c3610c67",
+          "local_path": "raw/d_fgo/fgo_prepaid.html",
+          "fetched_at": "2026-12-10T19:02:42+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.01,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": 168,
+        "yen_per_pull": null,
+        "copies_for_max": null,
+        "note": "pickup_rate調査中（日本版公式一次資料のみ）"
+      },
+      "excluded": [
+        {
+          "item": "pickup_rate",
+          "reason": "調査中"
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}

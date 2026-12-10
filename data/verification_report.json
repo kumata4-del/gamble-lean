@@ -1,0 +1,158 @@
+{
+  "jra.json": {
+    "facts": 65,
+    "verified": 65,
+    "failed": 0,
+    "failures": []
+  },
+  "lottery.json": {
+    "facts": 102,
+    "verified": 102,
+    "failed": 0,
+    "failures": []
+  },
+  "public_gamble.json": {
+    "facts": 98,
+    "verified": 98,
+    "failed": 0,
+    "failures": []
+  },
+  "gacha_a.json": {
+    "facts": 30,
+    "verified": 29,
+    "failed": 1,
+    "failures": [
+      {
+        "path": "$.titles[0].facts[7]",
+        "key": "copies_for_max",
+        "value": 7,
+        "why": "value 7 not visible in excerpt",
+        "excerpt": "★5キャラクターについて、そのキャラクターの星屑を6個獲得していない場合、いずれかの入手方法（祈願、ショップでの交換、システムからの配布など）で、同じ★5キャラクターを獲得すると、該当キャラクターの星屑1個と無主のスターラ"
+      }
+    ]
+  },
+  "gacha_b.json": {
+    "facts": 22,
+    "verified": 19,
+    "failed": 3,
+    "failures": [
+      {
+        "path": "$.titles[1].facts[5]",
+        "key": "yen_per_pull",
+        "value": 277.78,
+        "why": "value 277.78 not visible in excerpt",
+        "excerpt": "アプリ内（10,000円で180個）"
+      },
+      {
+        "path": "$.titles[3].facts[3]",
+        "key": "yen_per_pull",
+        "value": 199.19,
+        "why": "value 199.19 not visible in excerpt",
+        "excerpt": "ジュエル 12,300個 を9,800円で販売！（1人1回まで）"
+      },
+      {
+        "path": "$.titles[4].facts[3]",
+        "key": "yen_per_pull",
+        "value": 294.12,
+        "why": "value 294.12 not visible in excerpt",
+        "excerpt": "魔法石 85個 ¥5,000"
+      }
+    ]
+  },
+  "fill_hoyo.json": {
+    "facts": 8,
+    "verified": 8,
+    "failed": 0,
+    "failures": []
+  },
+  "fill_fgo_ba.json": {
+    "facts": 13,
+    "verified": 13,
+    "failed": 0,
+    "failures": []
+  },
+  "fill_uma_gbf.json": {
+    "facts": 9,
+    "verified": 9,
+    "failed": 0,
+    "failures": []
+  },
+  "fill_sekai_gm.json": {
+    "facts": 8,
+    "verified": 7,
+    "failed": 1,
+    "failures": [
+      {
+        "path": "$.titles[0].facts[1]",
+        "key": "pickup_rate",
+        "value": 0.004,
+        "why": "value 0.004 not visible in excerpt",
+        "excerpt": "次回予定しているガチャでは、3人の新しいメンバーの追加を検討しており、その場合のピックアップ出現率は合計して1.2％となる予定です。"
+      }
+    ]
+  },
+  "fill_misc.json": {
+    "facts": 12,
+    "verified": 12,
+    "failed": 0,
+    "failures": []
+  },
+  "c_fgo_uma.json": {
+    "facts": 5,
+    "verified": 5,
+    "failed": 0,
+    "failures": []
+  },
+  "c_gbf_sekai.json": {
+    "facts": 3,
+    "verified": 2,
+    "failed": 1,
+    "failures": [
+      {
+        "path": "$.titles[0].facts[0]",
+        "key": "pickup_rate",
+        "value": 0.004,
+        "why": "value 0.004 not visible in excerpt",
+        "excerpt": "次回予定しているガチャでは、3人の新しいメンバーの追加を検討しており、その場合のピックアップ出現率は合計して1.2％となる予定です。"
+      }
+    ]
+  },
+  "c_ba_genshin.json": {
+    "facts": 3,
+    "verified": 2,
+    "failed": 1,
+    "failures": [
+      {
+        "path": "$.titles[0].facts[0]",
+        "key": "currency_per_pull",
+        "value": 160,
+        "why": "value 160 not visible in excerpt",
+        "excerpt": "*【出会いの縁】はゲーム内の祈願を一回行うためのアイテムです。キャラクター/武器を引くことができます。原石\\u0026times;1600は祈願（祈願タイプを問わず）を十回行うことができます。"
+      }
+    ]
+  },
+  "c_misc2.json": {
+    "facts": 7,
+    "verified": 7,
+    "failed": 0,
+    "failures": []
+  },
+  "d_fgo.json": {
+    "facts": 3,
+    "verified": 3,
+    "failed": 0,
+    "failures": []
+  },
+  "d_uma.json": {
+    "facts": 2,
+    "verified": 2,
+    "failed": 0,
+    "failures": []
+  },
+  "d_ba.json": {
+    "facts": 2,
+    "verified": 2,
+    "failed": 0,
+    "failures": []
+  }
+}

@@ -1,0 +1,1727 @@
+{
+  "worker": "lottery",
+  "general": {
+    "facts": [
+      {
+        "key": "payout_share",
+        "value": 0.47,
+        "unit": "ratio",
+        "source_url": "https://www.soumu.go.jp/main_content/000781378.pdf",
+        "excerpt": "3,839億円（47.0％）",
+        "source_type": "official",
+        "note": "令和2年度実績（総務省「宝くじについて」資料）。宝くじ公式サイト収益金ページはIncapsulaで取得不可のため総務省公式資料で代替",
+        "verified": true,
+        "sha256": "308abcef7bee0acaec2195c5508b6056b68febf5b3d4bf0e82dab11e19ff11b5",
+        "local_path": "pdfs/lottery/soumu_outline.pdf",
+        "fetched_at": "2026-12-10T18:13:00+09:00"
+      },
+      {
+        "key": "legal_payout_cap",
+        "value": 0.5,
+        "unit": "ratio",
+        "source_url": "https://www.soumu.go.jp/main_content/000781378.pdf",
+        "excerpt": "当せん金 発売総額の５割以下 当せん金付証票法第５条",
+        "source_type": "official",
+        "note": "当せん金付証票法第5条の上限（総務省資料の記載）",
+        "verified": true,
+        "sha256": "308abcef7bee0acaec2195c5508b6056b68febf5b3d4bf0e82dab11e19ff11b5",
+        "local_path": "pdfs/lottery/soumu_outline.pdf",
+        "fetched_at": "2026-12-10T18:13:00+09:00"
+      },
+      {
+        "key": "max_prize_multiple",
+        "value": 500000,
+        "unit": "multiple",
+        "source_url": "https://www.soumu.go.jp/main_content/000781378.pdf",
+        "excerpt": "１枚あたり単価の50万倍以下",
+        "source_type": "official",
+        "note": "通常の1枚あたり当せん金最高倍率（総務省資料の記載）",
+        "verified": true,
+        "sha256": "308abcef7bee0acaec2195c5508b6056b68febf5b3d4bf0e82dab11e19ff11b5",
+        "local_path": "pdfs/lottery/soumu_outline.pdf",
+        "fetched_at": "2026-12-10T18:13:00+09:00"
+      },
+      {
+        "key": "max_prize_multiple_designated",
+        "value": 2500000,
+        "unit": "multiple",
+        "source_url": "https://www.soumu.go.jp/main_content/000781378.pdf",
+        "excerpt": "① 総務大臣が指定する当せん金付証票 → 250万倍以下",
+        "source_type": "official",
+        "note": "",
+        "verified": true,
+        "sha256": "308abcef7bee0acaec2195c5508b6056b68febf5b3d4bf0e82dab11e19ff11b5",
+        "local_path": "pdfs/lottery/soumu_outline.pdf",
+        "fetched_at": "2026-12-10T18:13:00+09:00"
+      }
+    ]
+  },
+  "games": [
+    {
+      "id": "nenmatsu_jumbo_2026",
+      "name_ja": "年末ジャンボ宝くじ",
+      "edition": "第1134回全国自治宝くじ（2026年）",
+      "facts": [
+        {
+          "key": "ticket_price_yen",
+          "value": 300,
+          "unit": "yen",
+          "source_url": "https://www.pref.fukuoka.lg.jp/contents/nenmatsu-2026.html",
+          "excerpt": "「年末ジャンボ宝くじ」及び「年末ジャンボミニ」はいずれも価格は１枚３００円で、発売期間は１１月２４日火曜日から１２月２５金曜日までとなっています。",
+          "source_type": "official",
+          "note": "福岡県（発売元）ページの価格記載",
+          "verified": true,
+          "sha256": "79fa575ebdda7be28efa784409b6d27053d07eb6dcad6a29eb4714e9043d71bc",
+          "local_path": "raw/lottery/fukuoka_jumbo2026.html",
+          "fetched_at": "2026-12-10T18:13:27+09:00"
+        },
+        {
+          "key": "tickets_per_unit",
+          "value": 20000000,
+          "unit": "tickets",
+          "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+          "excerpt": "年末ジャンボ宝くじ（発売総額：1380億円・23ユニットの場合（1ユニット2,000万枚））",
+          "source_type": "official",
+          "note": "",
+          "verified": true,
+          "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+          "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+          "fetched_at": "2026-12-10T18:13:31+09:00"
+        },
+        {
+          "key": "units",
+          "value": 23,
+          "unit": "units",
+          "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+          "excerpt": "年末ジャンボ宝くじ（発売総額：1380億円・23ユニットの場合（1ユニット2,000万枚））",
+          "source_type": "official",
+          "note": "発売予定ユニット数（鹿児島県ページの表題）",
+          "verified": true,
+          "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+          "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+          "fetched_at": "2026-12-10T18:13:31+09:00"
+        },
+        {
+          "key": "total_sale_amount_yen",
+          "value": 138000000000,
+          "unit": "yen",
+          "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+          "excerpt": "年末ジャンボ宝くじ（発売総額：1380億円・23ユニットの場合（1ユニット2,000万枚））",
+          "source_type": "official",
+          "note": "億円表記の換算（1380億円等）",
+          "verified": true,
+          "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+          "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+          "fetched_at": "2026-12-10T18:13:31+09:00"
+        }
+      ],
+      "prize_table": [
+        {
+          "tier": "1等",
+          "prize_yen": 700000000,
+          "count_per_unit": 1,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 700000000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 700,000,000円（23本）",
+              "source_type": "official",
+              "note": "23ユニット合計23本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 1,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 700,000,000円（23本）",
+              "source_type": "official",
+              "note": "23本÷23ユニット=1本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "1等の前後賞",
+          "prize_yen": 150000000,
+          "count_per_unit": 2,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 150000000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 150,000,000円（46本）",
+              "source_type": "official",
+              "note": "23ユニット合計46本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 2,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 150,000,000円（46本）",
+              "source_type": "official",
+              "note": "46本÷23ユニット=2本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "1等の組違い賞",
+          "prize_yen": 100000,
+          "count_per_unit": 199,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 100000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 100,000円（4,577本）",
+              "source_type": "official",
+              "note": "23ユニット合計4577本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 199,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 100,000円（4,577本）",
+              "source_type": "official",
+              "note": "4577本÷23ユニット=199本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "2等",
+          "prize_yen": 100000000,
+          "count_per_unit": 1,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 100000000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 100,000,000円（23本）",
+              "source_type": "official",
+              "note": "23ユニット合計23本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 1,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 100,000,000円（23本）",
+              "source_type": "official",
+              "note": "23本÷23ユニット=1本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "3等",
+          "prize_yen": 10000000,
+          "count_per_unit": 2,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 10000000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 10,000,000円（46本）",
+              "source_type": "official",
+              "note": "23ユニット合計46本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 2,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 10,000,000円（46本）",
+              "source_type": "official",
+              "note": "46本÷23ユニット=2本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "4等",
+          "prize_yen": 1000000,
+          "count_per_unit": 60,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 1000000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 1,000,000円（1,380本）",
+              "source_type": "official",
+              "note": "23ユニット合計1380本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 60,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 1,000,000円（1,380本）",
+              "source_type": "official",
+              "note": "1380本÷23ユニット=60本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "5等",
+          "prize_yen": 10000,
+          "count_per_unit": 60000,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 10000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 10,000円（1,380,000本）",
+              "source_type": "official",
+              "note": "23ユニット合計1380000本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 60000,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 10,000円（1,380,000本）",
+              "source_type": "official",
+              "note": "1380000本÷23ユニット=60000本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "6等",
+          "prize_yen": 3000,
+          "count_per_unit": 200000,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 3000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 3,000円（4,600,000本）",
+              "source_type": "official",
+              "note": "23ユニット合計4600000本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 200000,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 3,000円（4,600,000本）",
+              "source_type": "official",
+              "note": "4600000本÷23ユニット=200000本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "7等",
+          "prize_yen": 300,
+          "count_per_unit": 2000000,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 300,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 300円（46,000,000本）",
+              "source_type": "official",
+              "note": "23ユニット合計46000000本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 2000000,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 300円（46,000,000本）",
+              "source_type": "official",
+              "note": "46000000本÷23ユニット=2000000本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nenmatsu_jumbo_mini_2026",
+      "name_ja": "年末ジャンボミニ",
+      "edition": "第1135回全国自治宝くじ（2026年）",
+      "facts": [
+        {
+          "key": "ticket_price_yen",
+          "value": 300,
+          "unit": "yen",
+          "source_url": "https://www.pref.fukuoka.lg.jp/contents/nenmatsu-2026.html",
+          "excerpt": "「年末ジャンボ宝くじ」及び「年末ジャンボミニ」はいずれも価格は１枚３００円で、発売期間は１１月２４日火曜日から１２月２５金曜日までとなっています。",
+          "source_type": "official",
+          "note": "福岡県（発売元）ページの価格記載",
+          "verified": true,
+          "sha256": "79fa575ebdda7be28efa784409b6d27053d07eb6dcad6a29eb4714e9043d71bc",
+          "local_path": "raw/lottery/fukuoka_jumbo2026.html",
+          "fetched_at": "2026-12-10T18:13:27+09:00"
+        },
+        {
+          "key": "tickets_per_unit",
+          "value": 10000000,
+          "unit": "tickets",
+          "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+          "excerpt": "年末ジャンボミニ（発売総額：450億円・15ユニットの場合（1ユニット1,000万枚））",
+          "source_type": "official",
+          "note": "",
+          "verified": true,
+          "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+          "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+          "fetched_at": "2026-12-10T18:13:31+09:00"
+        },
+        {
+          "key": "units",
+          "value": 15,
+          "unit": "units",
+          "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+          "excerpt": "年末ジャンボミニ（発売総額：450億円・15ユニットの場合（1ユニット1,000万枚））",
+          "source_type": "official",
+          "note": "発売予定ユニット数（鹿児島県ページの表題）",
+          "verified": true,
+          "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+          "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+          "fetched_at": "2026-12-10T18:13:31+09:00"
+        },
+        {
+          "key": "total_sale_amount_yen",
+          "value": 45000000000,
+          "unit": "yen",
+          "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+          "excerpt": "年末ジャンボミニ（発売総額：450億円・15ユニットの場合（1ユニット1,000万枚））",
+          "source_type": "official",
+          "note": "億円表記の換算（1380億円等）",
+          "verified": true,
+          "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+          "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+          "fetched_at": "2026-12-10T18:13:31+09:00"
+        }
+      ],
+      "prize_table": [
+        {
+          "tier": "1等",
+          "prize_yen": 30000000,
+          "count_per_unit": 10,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 30000000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 30,000,000円（150本）",
+              "source_type": "official",
+              "note": "15ユニット合計150本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 10,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 30,000,000円（150本）",
+              "source_type": "official",
+              "note": "150本÷15ユニット=10本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "1等の前後賞",
+          "prize_yen": 10000000,
+          "count_per_unit": 20,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 10000000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 10,000,000円（300本）",
+              "source_type": "official",
+              "note": "15ユニット合計300本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 20,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 10,000,000円（300本）",
+              "source_type": "official",
+              "note": "300本÷15ユニット=20本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "2等",
+          "prize_yen": 1000000,
+          "count_per_unit": 10,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 1000000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 1,000,000円（150本）",
+              "source_type": "official",
+              "note": "15ユニット合計150本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 10,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 1,000,000円（150本）",
+              "source_type": "official",
+              "note": "150本÷15ユニット=10本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "3等",
+          "prize_yen": 30000,
+          "count_per_unit": 3000,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 30000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 30,000円（45,000本）",
+              "source_type": "official",
+              "note": "15ユニット合計45000本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 3000,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 30,000円（45,000本）",
+              "source_type": "official",
+              "note": "45000本÷15ユニット=3000本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "4等",
+          "prize_yen": 10000,
+          "count_per_unit": 30000,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 10000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 10,000円（450,000本）",
+              "source_type": "official",
+              "note": "15ユニット合計450000本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 30000,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 10,000円（450,000本）",
+              "source_type": "official",
+              "note": "450000本÷15ユニット=30000本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "5等",
+          "prize_yen": 3000,
+          "count_per_unit": 100000,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 3000,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 3,000円（1,500,000本）",
+              "source_type": "official",
+              "note": "15ユニット合計1500000本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 100000,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 3,000円（1,500,000本）",
+              "source_type": "official",
+              "note": "1500000本÷15ユニット=100000本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "6等",
+          "prize_yen": 300,
+          "count_per_unit": 1000000,
+          "facts": [
+            {
+              "key": "prize_yen",
+              "value": 300,
+              "unit": "yen",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 300円（15,000,000本）",
+              "source_type": "official",
+              "note": "15ユニット合計15000000本の表",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            },
+            {
+              "key": "count_per_unit",
+              "value": 1000000,
+              "unit": "tickets",
+              "source_url": "http://www.pref.kagoshima.jp/ab05/nennmatu2026.html",
+              "excerpt": " | 300円（15,000,000本）",
+              "source_type": "official",
+              "note": "15000000本÷15ユニット=1000000本/ユニット。福岡県ページの1ユニットあたり本数と一致",
+              "verify_note": "derived: national total / units",
+              "verified": true,
+              "sha256": "eee39290e193830a19e5e450080327e4423e74111f149e1fe2d71b737f1fa466",
+              "local_path": "raw/lottery/kagoshima_jumbo2026.html",
+              "fetched_at": "2026-12-10T18:13:31+09:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loto7",
+      "name_ja": "ロト7",
+      "facts": [
+        {
+          "key": "ticket_price_yen",
+          "value": 300,
+          "unit": "yen",
+          "source_url": "https://www.smbc.co.jp/kojin/takarakuji/loto/loto7.html",
+          "excerpt": " １口あたり300円で、最高10口まで購入できます。",
+          "source_type": "official",
+          "note": "三井住友銀行（受託販売）ページ",
+          "verified": true,
+          "sha256": "cb96c0c2df329f822f5aa822f7ab5c409398d14007926379bdea83219f4521a1",
+          "local_path": "raw/lottery/smbc_loto7.html",
+          "fetched_at": "2026-12-10T18:14:11+09:00"
+        },
+        {
+          "key": "carryover_max_prize_yen",
+          "value": 1200000000,
+          "unit": "yen",
+          "source_url": "https://www.smbc.co.jp/kojin/takarakuji/loto/loto7.html",
+          "excerpt": "1等の当せん金は、最高7億円※（理論値）です。キャリーオーバーが発生した場合、1等の当せん金は最高12億円です。",
+          "source_type": "official",
+          "note": "キャリーオーバー時1等最高額",
+          "verified": true,
+          "sha256": "cb96c0c2df329f822f5aa822f7ab5c409398d14007926379bdea83219f4521a1",
+          "local_path": "raw/lottery/smbc_loto7.html",
+          "fetched_at": "2026-12-10T18:14:11+09:00"
+        },
+        {
+          "key": "theoretical_max_prize_yen",
+          "value": 700000000,
+          "unit": "yen",
+          "source_url": "https://www.smbc.co.jp/kojin/takarakuji/loto/loto7.html",
+          "excerpt": "1等の当せん金は、最高7億円※（理論値）です。キャリーオーバーが発生した場合、1等の当せん金は最高12億円です。",
+          "source_type": "official",
+          "note": "キャリーオーバーなし1等最高額（理論値）",
+          "verified": true,
+          "sha256": "cb96c0c2df329f822f5aa822f7ab5c409398d14007926379bdea83219f4521a1",
+          "local_path": "raw/lottery/smbc_loto7.html",
+          "fetched_at": "2026-12-10T18:14:11+09:00"
+        }
+      ],
+      "prize_table": [
+        {
+          "tier": "1等",
+          "prob": "1/10295472",
+          "theoretical_prize_yen": 700000000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 9.713007815474609e-08,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 1/10,295,472",
+              "source_type": "official",
+              "note": "",
+              "value_str": "1/10295472",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 700000000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 7億円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "2等",
+          "prob": "14/10295472",
+          "theoretical_prize_yen": 6000000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 1.359821094166445e-06,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 14/10,295,472",
+              "source_type": "official",
+              "note": "",
+              "value_str": "14/10295472",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 6000000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 約600万円",
+              "source_type": "official",
+              "note": "約表記（SMBC表示）",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "3等",
+          "prob": "196/10295472",
+          "theoretical_prize_yen": 500000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 1.9037495318330233e-05,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 196/10,295,472",
+              "source_type": "official",
+              "note": "",
+              "value_str": "196/10295472",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 500000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 50万円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "4等",
+          "prob": "9135/10295472",
+          "theoretical_prize_yen": 6500,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.0008872832639436055,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 9,135/10,295,472",
+              "source_type": "official",
+              "note": "",
+              "value_str": "9135/10295472",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 6500,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 6,500円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "5等",
+          "prob": "142100/10295472",
+          "theoretical_prize_yen": 1400,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.01380218410578942,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 142,100/10,295,472",
+              "source_type": "official",
+              "note": "",
+              "value_str": "142100/10295472",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 1400,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 1,400円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "6等",
+          "prob": "242550/10295472",
+          "theoretical_prize_yen": 1000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.023558900456433662,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 242,550/10,295,472",
+              "source_type": "official",
+              "note": "",
+              "value_str": "242550/10295472",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 1000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 1,000円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loto6",
+      "name_ja": "ロト6",
+      "facts": [
+        {
+          "key": "ticket_price_yen",
+          "value": 200,
+          "unit": "yen",
+          "source_url": "https://www.smbc.co.jp/kojin/takarakuji/loto/loto6.html",
+          "excerpt": " 1口あたり200円で、最高10口まで購入できます。",
+          "source_type": "official",
+          "note": "三井住友銀行（受託販売）ページ",
+          "verified": true,
+          "sha256": "87fafc3f8fa9417069bbfc9bb701880a2a3f47dce21eaadd4e269877e928d701",
+          "local_path": "raw/lottery/smbc_loto6.html",
+          "fetched_at": "2026-12-10T18:14:12+09:00"
+        },
+        {
+          "key": "carryover_max_prize_yen",
+          "value": 600000000,
+          "unit": "yen",
+          "source_url": "https://www.smbc.co.jp/kojin/takarakuji/loto/loto6.html",
+          "excerpt": "1等の当せん金は、最高2億円（理論値※1）。キャリーオーバーが発生した場合、1等の当せん金は最高6億円※2です。",
+          "source_type": "official",
+          "note": "キャリーオーバー時1等最高額",
+          "verified": true,
+          "sha256": "87fafc3f8fa9417069bbfc9bb701880a2a3f47dce21eaadd4e269877e928d701",
+          "local_path": "raw/lottery/smbc_loto6.html",
+          "fetched_at": "2026-12-10T18:14:12+09:00"
+        },
+        {
+          "key": "theoretical_max_prize_yen",
+          "value": 200000000,
+          "unit": "yen",
+          "source_url": "https://www.smbc.co.jp/kojin/takarakuji/loto/loto6.html",
+          "excerpt": "1等の当せん金は、最高2億円（理論値※1）。キャリーオーバーが発生した場合、1等の当せん金は最高6億円※2です。",
+          "source_type": "official",
+          "note": "キャリーオーバーなし1等最高額（理論値）",
+          "verified": true,
+          "sha256": "87fafc3f8fa9417069bbfc9bb701880a2a3f47dce21eaadd4e269877e928d701",
+          "local_path": "raw/lottery/smbc_loto6.html",
+          "fetched_at": "2026-12-10T18:14:12+09:00"
+        }
+      ],
+      "prize_table": [
+        {
+          "tier": "1等",
+          "prob": "1/6096454",
+          "theoretical_prize_yen": 200000000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 1.6402977862213017e-07,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 1/6,096,454",
+              "source_type": "official",
+              "note": "",
+              "value_str": "1/6096454",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 200000000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 約2億円",
+              "source_type": "official",
+              "note": "約表記（SMBC表示）",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "2等",
+          "prob": "6/6096454",
+          "theoretical_prize_yen": 10000000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 9.84178671732781e-07,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 6/6,096,454",
+              "source_type": "official",
+              "note": "",
+              "value_str": "6/6096454",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 10000000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 約1,000万円",
+              "source_type": "official",
+              "note": "約表記（SMBC表示）",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "3等",
+          "prob": "216/6096454",
+          "theoretical_prize_yen": 300000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 3.543043218238012e-05,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 216/6,096,454",
+              "source_type": "official",
+              "note": "",
+              "value_str": "216/6096454",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 300000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 約30万円",
+              "source_type": "official",
+              "note": "約表記（SMBC表示）",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "4等",
+          "prob": "9990/6096454",
+          "theoretical_prize_yen": 6800,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.0016386574884350805,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 9,990/6,096,454",
+              "source_type": "official",
+              "note": "",
+              "value_str": "9990/6096454",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 6800,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 約6,800円",
+              "source_type": "official",
+              "note": "約表記（SMBC表示）",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "5等",
+          "prob": "155400/6096454",
+          "theoretical_prize_yen": 1000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.025490227597879028,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 155,400/6,096,454",
+              "source_type": "official",
+              "note": "",
+              "value_str": "155400/6096454",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 1000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 1,000円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miniloto",
+      "name_ja": "ミニロト",
+      "facts": [
+        {
+          "key": "ticket_price_yen",
+          "value": 200,
+          "unit": "yen",
+          "source_url": "https://www.smbc.co.jp/kojin/takarakuji/loto/miniloto.html",
+          "excerpt": " 1口あたり200円で、最高10口まで購入できます。",
+          "source_type": "official",
+          "note": "三井住友銀行（受託販売）ページ",
+          "verified": true,
+          "sha256": "52b09b0f2e1df8c359e114ad2cca45ea929bca2bbafae90371eb457fece81d5f",
+          "local_path": "raw/lottery/smbc_miniloto.html",
+          "fetched_at": "2026-12-10T18:14:13+09:00"
+        },
+        {
+          "key": "theoretical_max_prize_yen",
+          "value": 10000000,
+          "unit": "yen",
+          "source_url": "https://www.smbc.co.jp/kojin/takarakuji/loto/miniloto.html",
+          "excerpt": "1等当せん金は、約1,000万円*、2等約15万円*、3等1万円*、4等1,000円*です。（*理論値）",
+          "source_type": "official",
+          "note": "約表記（理論値）",
+          "verified": true,
+          "sha256": "52b09b0f2e1df8c359e114ad2cca45ea929bca2bbafae90371eb457fece81d5f",
+          "local_path": "raw/lottery/smbc_miniloto.html",
+          "fetched_at": "2026-12-10T18:14:13+09:00"
+        }
+      ],
+      "prize_table": [
+        {
+          "tier": "1等",
+          "prob": "1/169911",
+          "theoretical_prize_yen": 10000000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 5.885434139049267e-06,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 1/169,911",
+              "source_type": "official",
+              "note": "",
+              "value_str": "1/169911",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 10000000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 約1,000万円",
+              "source_type": "official",
+              "note": "約表記（SMBC表示）",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "2等",
+          "prob": "5/169911",
+          "theoretical_prize_yen": 150000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 2.9427170695246333e-05,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 5/169,911",
+              "source_type": "official",
+              "note": "",
+              "value_str": "5/169911",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 150000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 約15万円",
+              "source_type": "official",
+              "note": "約表記（SMBC表示）",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "3等",
+          "prob": "125/169911",
+          "theoretical_prize_yen": 10000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.0007356792673811584,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 125/169,911",
+              "source_type": "official",
+              "note": "",
+              "value_str": "125/169911",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 10000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 約1万円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "tier": "4等",
+          "prob": "3250/169911",
+          "theoretical_prize_yen": 1000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.019127660951910118,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 3,250/169,911",
+              "source_type": "official",
+              "note": "",
+              "value_str": "3250/169911",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 1000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 約1,000円",
+              "source_type": "official",
+              "note": "約表記（SMBC表示）",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers3",
+      "name_ja": "ナンバーズ3",
+      "facts": [
+        {
+          "key": "ticket_price_yen",
+          "value": 200,
+          "unit": "yen",
+          "source_url": "https://www.smbc.co.jp/kojin/takarakuji/numbers/numbers3.html",
+          "excerpt": " 1口あたり200円で、最高10口まで購入することができます。",
+          "source_type": "official",
+          "note": "三井住友銀行（受託販売）ページ",
+          "verified": true,
+          "sha256": "d2280b5a2ab33bf8904c59e2b0e7ff7b9e20ac52198228e024ad89b547861a3b",
+          "local_path": "raw/lottery/smbc_numbers3.html",
+          "fetched_at": "2026-12-10T18:13:14+09:00"
+        }
+      ],
+      "types": [
+        {
+          "type": "ストレート",
+          "prob": "1/1000",
+          "theoretical_prize_yen": 90000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.001,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 1/1,000",
+              "source_type": "official",
+              "note": "",
+              "value_str": "1/1000",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 90000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 90,000円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "type": "ボックス",
+          "prob": "6/1000",
+          "theoretical_prize_yen": 15000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.006,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 6/1,000",
+              "source_type": "official",
+              "note": "",
+              "value_str": "6/1000",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 15000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 15,000円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "type": "セット（ストレート当たり）",
+          "prob": "1/1000",
+          "theoretical_prize_yen": 52500,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.001,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": "1/1,000",
+              "source_type": "official",
+              "note": "",
+              "value_str": "1/1000",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 52500,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": "52,500円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "type": "セット（ボックス当たり）",
+          "prob": "5/1000",
+          "theoretical_prize_yen": 7500,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.005,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": "5/1,000",
+              "source_type": "official",
+              "note": "",
+              "value_str": "5/1000",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 7500,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": "7,500円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "type": "ミニ",
+          "prob": "1/100",
+          "theoretical_prize_yen": 9000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.01,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 1/100",
+              "source_type": "official",
+              "note": "",
+              "value_str": "1/100",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 9000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 9,000円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers4",
+      "name_ja": "ナンバーズ4",
+      "facts": [
+        {
+          "key": "ticket_price_yen",
+          "value": 200,
+          "unit": "yen",
+          "source_url": "https://www.smbc.co.jp/kojin/takarakuji/numbers/numbers4.html",
+          "excerpt": " 1口あたり200円で、最高10口まで購入することができます。",
+          "source_type": "official",
+          "note": "三井住友銀行（受託販売）ページ",
+          "verified": true,
+          "sha256": "e65bf1bd48dcbf4164cedf72dc47840bea67c63cfd72b7ac8d5838f0d4c11069",
+          "local_path": "raw/lottery/smbc_numbers4.html",
+          "fetched_at": "2026-12-10T18:14:15+09:00"
+        }
+      ],
+      "types": [
+        {
+          "type": "ストレート",
+          "prob": "1/10000",
+          "theoretical_prize_yen": 900000,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.0001,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 1/10,000",
+              "source_type": "official",
+              "note": "",
+              "value_str": "1/10000",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 900000,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 900,000円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "type": "ボックス",
+          "prob": "24/10000",
+          "theoretical_prize_yen": 37500,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.0024,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 24/10,000",
+              "source_type": "official",
+              "note": "",
+              "value_str": "24/10000",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 37500,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": " | 37,500円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "type": "セット（ストレート当たり）",
+          "prob": "1/10000",
+          "theoretical_prize_yen": 468700,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.0001,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": "1/10,000",
+              "source_type": "official",
+              "note": "",
+              "value_str": "1/10000",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 468700,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": "468,700円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        },
+        {
+          "type": "セット（ボックス当たり）",
+          "prob": "23/10000",
+          "theoretical_prize_yen": 18700,
+          "facts": [
+            {
+              "key": "prob",
+              "value": 0.0023,
+              "unit": "ratio",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": "23/10,000",
+              "source_type": "official",
+              "note": "",
+              "value_str": "23/10000",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            },
+            {
+              "key": "theoretical_prize_yen",
+              "value": 18700,
+              "unit": "yen",
+              "source_url": "https://www.smbc.co.jp/kojin/takarakuji/beginner/index01.html",
+              "excerpt": "18,700円",
+              "source_type": "official",
+              "note": "",
+              "verified": true,
+              "sha256": "21a57765e74be8aa3a819051ead19f78ad4a6a12d32c863803be68d79125ea26",
+              "local_path": "raw/lottery/smbc_beginner.html",
+              "fetched_at": "2026-12-10T18:13:13+09:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item": "宝くじ公式サイト（takarakuji-official.jp）収益金ページの令和6年度当せん金割合（46.5%）直接取得",
+      "reason": "takarakuji-official.jpはfetch_source.py（urllib）でIncapsulaのブロックページ（Request unsuccessful）を返し本文を取得できないため、発売元（福岡県・鹿児島県）、受託販売銀行（三井住友銀行）、総務省公式資料で代替した。令和2年度実績47.0%をpayout_shareとして採用"
+    },
+    {
+      "item": "ロト7・ロト6・ミニロト・ナンバーズの宝くじ公式サイトブランドページ掲載値の直接取得",
+      "reason": "同上Incapsulaブロックのため取得不可。三井住友銀行（受託金融機関）の公式販売ページの理論値・確率で代替。ロト7の2等理論値はSMBC表示「約600万円」を採用（公式ブランドページの約610万円とは丸め差がある可能性）"
+    },
+    {
+      "item": "ミニロトの1口あたり当せん金額最高額（4,000万円）",
+      "reason": "取得したSMBCページに記載がなく、宝くじ公式サイトもIncapsulaブロックで取得不可のため除外"
+    }
+  ]
+}

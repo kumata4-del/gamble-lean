@@ -1,0 +1,41 @@
+{
+  "wave": "wave4qa",
+  "started": "2026-12-10T21:10:05",
+  "wall_seconds": 130.5,
+  "parallel": 2,
+  "sum_worker_seconds": 218.5,
+  "results": [
+    {
+      "id": "qa_g1",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 130.5,
+          "validation": "pass",
+          "log": "logs/qa_g1.attempt0.log"
+        }
+      ],
+      "seconds_total": 130.5
+    },
+    {
+      "id": "qa_g2",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 88.0,
+          "validation": "pass",
+          "log": "logs/qa_g2.attempt0.log"
+        }
+      ],
+      "seconds_total": 88.0
+    }
+  ]
+}

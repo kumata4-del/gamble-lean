@@ -1,0 +1,1151 @@
+{
+  "worker": "public",
+  "games": [
+    {
+      "id": "boatrace",
+      "name_ja": "ボートレース",
+      "rules": [
+        {
+          "key": "runners",
+          "value": 6,
+          "unit": "count",
+          "source_url": "https://boatrace.jp/owsp/sp/extra/enjoy/guide/level1/l1_01_01_01.html",
+          "excerpt": "ボートレースは6艇で競われる競技で、それぞれのボートには番号（艇番）と色が決められている",
+          "source_type": "official",
+          "note": ""
+        },
+        {
+          "key": "bet_type_count",
+          "value": 7,
+          "unit": "count",
+          "source_url": "https://www.boatrace.jp/owpc/pc/extra/enjoy/guide/faq/buy_ticket/f_05_05.html",
+          "excerpt": "舟券には「単勝、複勝、2連単、2連複、3連単、3連複、拡連複」の7つの種類があり",
+          "source_type": "official",
+          "note": ""
+        }
+      ],
+      "bet_types": [
+        {
+          "id": "tansho",
+          "name_ja": "単勝",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.boatrace.jp/owpc/pc/extra/enjoy/guide/jiten/26/y_213.html",
+              "excerpt": "売上金（返還金を除く）の額の100分の75（正式には100分の75以上で施行者の定める率）に相当する金額を的中者に按分して払戻金とする",
+              "source_type": "official",
+              "note": "正式には100分の75以上で施行者の定める率"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.16666666666666666,
+              "unit": "probability",
+              "value_str": "1/6",
+              "source_url": "https://boatrace.jp/owsp/sp/extra/enjoy/guide/level1/l1_01_01_01.html",
+              "excerpt": "単勝＝1／6、複勝＝1／3、2連複＝1／15、2連単＝1／30、",
+              "source_type": "official",
+              "note": "6艇均等と仮定した理論的的中率"
+            }
+          ]
+        },
+        {
+          "id": "fukusho",
+          "name_ja": "複勝",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.boatrace.jp/owpc/pc/extra/enjoy/guide/jiten/26/y_213.html",
+              "excerpt": "売上金（返還金を除く）の額の100分の75（正式には100分の75以上で施行者の定める率）に相当する金額を的中者に按分して払戻金とする",
+              "source_type": "official",
+              "note": "正式には100分の75以上で施行者の定める率"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.3333333333333333,
+              "unit": "probability",
+              "value_str": "1/3",
+              "source_url": "https://boatrace.jp/owsp/sp/extra/enjoy/guide/level1/l1_01_01_01.html",
+              "excerpt": "単勝＝1／6、複勝＝1／3、2連複＝1／15、2連単＝1／30、",
+              "source_type": "official",
+              "note": "6艇均等と仮定した理論的的中率"
+            }
+          ]
+        },
+        {
+          "id": "niren_tan",
+          "name_ja": "2連単",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.boatrace.jp/owpc/pc/extra/enjoy/guide/jiten/26/y_213.html",
+              "excerpt": "売上金（返還金を除く）の額の100分の75（正式には100分の75以上で施行者の定める率）に相当する金額を的中者に按分して払戻金とする",
+              "source_type": "official",
+              "note": "正式には100分の75以上で施行者の定める率"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.03333333333333333,
+              "unit": "probability",
+              "value_str": "1/30",
+              "source_url": "https://boatrace.jp/owsp/sp/extra/enjoy/guide/level1/l1_01_01_01.html",
+              "excerpt": "単勝＝1／6、複勝＝1／3、2連複＝1／15、2連単＝1／30、",
+              "source_type": "official",
+              "note": "6艇均等と仮定した理論的的中率"
+            }
+          ]
+        },
+        {
+          "id": "niren_fuku",
+          "name_ja": "2連複",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.boatrace.jp/owpc/pc/extra/enjoy/guide/jiten/26/y_213.html",
+              "excerpt": "売上金（返還金を除く）の額の100分の75（正式には100分の75以上で施行者の定める率）に相当する金額を的中者に按分して払戻金とする",
+              "source_type": "official",
+              "note": "正式には100分の75以上で施行者の定める率"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.06666666666666667,
+              "unit": "probability",
+              "value_str": "1/15",
+              "source_url": "https://boatrace.jp/owsp/sp/extra/enjoy/guide/level1/l1_01_01_01.html",
+              "excerpt": "単勝＝1／6、複勝＝1／3、2連複＝1／15、2連単＝1／30、",
+              "source_type": "official",
+              "note": "6艇均等と仮定した理論的的中率"
+            }
+          ]
+        },
+        {
+          "id": "sanren_tan",
+          "name_ja": "3連単",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.boatrace.jp/owpc/pc/extra/enjoy/guide/jiten/26/y_213.html",
+              "excerpt": "売上金（返還金を除く）の額の100分の75（正式には100分の75以上で施行者の定める率）に相当する金額を的中者に按分して払戻金とする",
+              "source_type": "official",
+              "note": "正式には100分の75以上で施行者の定める率"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.008333333333333333,
+              "unit": "probability",
+              "value_str": "1/120",
+              "source_url": "https://boatrace.jp/owsp/sp/extra/enjoy/guide/level1/l1_01_01_01.html",
+              "excerpt": "3連複＝1／20、3連単＝1／120、拡連複＝3／15",
+              "source_type": "official",
+              "note": "6艇均等と仮定した理論的的中率"
+            }
+          ]
+        },
+        {
+          "id": "sanren_fuku",
+          "name_ja": "3連複",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.boatrace.jp/owpc/pc/extra/enjoy/guide/jiten/26/y_213.html",
+              "excerpt": "売上金（返還金を除く）の額の100分の75（正式には100分の75以上で施行者の定める率）に相当する金額を的中者に按分して払戻金とする",
+              "source_type": "official",
+              "note": "正式には100分の75以上で施行者の定める率"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.05,
+              "unit": "probability",
+              "value_str": "1/20",
+              "source_url": "https://boatrace.jp/owsp/sp/extra/enjoy/guide/level1/l1_01_01_01.html",
+              "excerpt": "3連複＝1／20、3連単＝1／120、拡連複＝3／15",
+              "source_type": "official",
+              "note": "6艇均等と仮定した理論的的中率"
+            }
+          ]
+        },
+        {
+          "id": "kakuren_fuku",
+          "name_ja": "拡連複",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.boatrace.jp/owpc/pc/extra/enjoy/guide/jiten/26/y_213.html",
+              "excerpt": "売上金（返還金を除く）の額の100分の75（正式には100分の75以上で施行者の定める率）に相当する金額を的中者に按分して払戻金とする",
+              "source_type": "official",
+              "note": "正式には100分の75以上で施行者の定める率"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.2,
+              "unit": "probability",
+              "value_str": "3/15",
+              "source_url": "https://boatrace.jp/owsp/sp/extra/enjoy/guide/level1/l1_01_01_01.html",
+              "excerpt": "3連複＝1／20、3連単＝1／120、拡連複＝3／15",
+              "source_type": "official",
+              "note": "6艇均等と仮定した理論的的中率"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "keirin",
+      "name_ja": "競輪",
+      "rules": [
+        {
+          "key": "runners_max",
+          "value": 9,
+          "unit": "count",
+          "source_url": "https://keirin.jp/pc/static/beginner/basics/wager-types.html",
+          "excerpt": "確率は9車立ての場合です。",
+          "source_type": "official",
+          "note": "KEIRIN.JP競輪ガイドは確率を9車立ての場合で表示。9車立てが最大立て数"
+        },
+        {
+          "key": "bet_type_count",
+          "value": 7,
+          "unit": "count",
+          "source_url": "https://keirin.jp/pc/static/beginner/basics/wager-types.html",
+          "excerpt": "競輪の賭式は全部で7種類あります。",
+          "source_type": "official",
+          "note": ""
+        }
+      ],
+      "bet_types": [
+        {
+          "id": "sanren_tan",
+          "name_ja": "3連単",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.city.hiroshima.lg.jp/tourism-culture/sports/1026899/1017431.html",
+              "excerpt": "75%は的中車券に対する払戻金となり、残りの25％が施行者の粗収入となります",
+              "source_type": "official",
+              "note": "広島市（競輪施行者）公式ページの一般説明。券種別の差異はKEIRIN.JP賭式ページに記載なし"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.001984126984126984,
+              "unit": "probability",
+              "value_str": "1/504",
+              "source_url": "https://keirin.jp/pc/static/beginner/basics/wager-types.html",
+              "excerpt": "賭け方： - - 確率：1/504",
+              "source_type": "official",
+              "note": "9車立て均等の理論値。3連単（車番3連勝単式）の行"
+            }
+          ]
+        },
+        {
+          "id": "sanren_fuku",
+          "name_ja": "3連複",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.city.hiroshima.lg.jp/tourism-culture/sports/1026899/1017431.html",
+              "excerpt": "75%は的中車券に対する払戻金となり、残りの25％が施行者の粗収入となります",
+              "source_type": "official",
+              "note": "広島市（競輪施行者）公式ページの一般説明。券種別の差異はKEIRIN.JP賭式ページに記載なし"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.011904761904761904,
+              "unit": "probability",
+              "value_str": "1/84",
+              "source_url": "https://keirin.jp/pc/static/beginner/basics/wager-types.html",
+              "excerpt": "賭け方： - - ※順不同 確率：1/84",
+              "source_type": "official",
+              "note": "9車立て均等の理論値。3連複（車番3連勝複式）の行"
+            }
+          ]
+        },
+        {
+          "id": "nisha_tan",
+          "name_ja": "2車単",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.city.hiroshima.lg.jp/tourism-culture/sports/1026899/1017431.html",
+              "excerpt": "75%は的中車券に対する払戻金となり、残りの25％が施行者の粗収入となります",
+              "source_type": "official",
+              "note": "広島市（競輪施行者）公式ページの一般説明。券種別の差異はKEIRIN.JP賭式ページに記載なし"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.013888888888888888,
+              "unit": "probability",
+              "value_str": "1/72",
+              "source_url": "https://keirin.jp/pc/static/beginner/basics/wager-types.html",
+              "excerpt": "賭け方： - 確率：1/72",
+              "source_type": "official",
+              "note": "9車立て均等の理論値。2車単（車番2連勝単式）の行"
+            }
+          ]
+        },
+        {
+          "id": "nisha_fuku",
+          "name_ja": "2車複",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.city.hiroshima.lg.jp/tourism-culture/sports/1026899/1017431.html",
+              "excerpt": "75%は的中車券に対する払戻金となり、残りの25％が施行者の粗収入となります",
+              "source_type": "official",
+              "note": "広島市（競輪施行者）公式ページの一般説明。券種別の差異はKEIRIN.JP賭式ページに記載なし"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.027777777777777776,
+              "unit": "probability",
+              "value_str": "1/36",
+              "source_url": "https://keirin.jp/pc/static/beginner/basics/wager-types.html",
+              "excerpt": "賭け方： - ※順不同 確率：1/36",
+              "source_type": "official",
+              "note": "9車立て均等の理論値。2車複（車番2連勝複式）の行"
+            }
+          ]
+        },
+        {
+          "id": "niwaku_tan",
+          "name_ja": "2枠単",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.city.hiroshima.lg.jp/tourism-culture/sports/1026899/1017431.html",
+              "excerpt": "75%は的中車券に対する払戻金となり、残りの25％が施行者の粗収入となります",
+              "source_type": "official",
+              "note": "広島市（競輪施行者）公式ページの一般説明。券種別の差異はKEIRIN.JP賭式ページに記載なし"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.030303030303030304,
+              "unit": "probability",
+              "value_str": "1/33",
+              "source_url": "https://keirin.jp/pc/static/beginner/basics/wager-types.html",
+              "excerpt": "賭け方： - 確率：1/33",
+              "source_type": "official",
+              "note": "9車立て均等の理論値。2枠単（枠番2連勝単式）の行"
+            }
+          ]
+        },
+        {
+          "id": "niwaku_fuku",
+          "name_ja": "2枠複",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.city.hiroshima.lg.jp/tourism-culture/sports/1026899/1017431.html",
+              "excerpt": "75%は的中車券に対する払戻金となり、残りの25％が施行者の粗収入となります",
+              "source_type": "official",
+              "note": "広島市（競輪施行者）公式ページの一般説明。券種別の差異はKEIRIN.JP賭式ページに記載なし"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.05555555555555555,
+              "unit": "probability",
+              "value_str": "1/18",
+              "source_url": "https://keirin.jp/pc/static/beginner/basics/wager-types.html",
+              "excerpt": "賭け方： - ※順不同 確率：1/18",
+              "source_type": "official",
+              "note": "9車立て均等の理論値。2枠複（枠番2連勝複式）の行"
+            }
+          ]
+        },
+        {
+          "id": "wide",
+          "name_ja": "ワイド",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://www.city.hiroshima.lg.jp/tourism-culture/sports/1026899/1017431.html",
+              "excerpt": "75%は的中車券に対する払戻金となり、残りの25％が施行者の粗収入となります",
+              "source_type": "official",
+              "note": "広島市（競輪施行者）公式ページの一般説明。KEIRIN.JPワイド計算例も75/100を使用"
+            },
+            {
+              "key": "uniform_prob",
+              "value": 0.08333333333333333,
+              "unit": "probability",
+              "value_str": "3/36",
+              "source_url": "https://keirin.jp/pc/static/beginner/basics/wager-types.html",
+              "excerpt": "賭け方： - 、 - 、 - 確率：3/36",
+              "source_type": "official",
+              "note": "9車立て均等の理論値。ワイド（拡大2連勝複式）の行"
+            }
+          ]
+        },
+        {
+          "id": "dokanto7",
+          "name_ja": "Dokanto! 7",
+          "facts": [
+            {
+              "key": "ticket_price_yen",
+              "value": 200,
+              "unit": "yen",
+              "source_url": "https://keirin.jp/pc/static/beginner/ways-to-bet/dokanto.html",
+              "excerpt": "1ベット（1口）200円で、払戻金額は最大12億円！",
+              "source_type": "official",
+              "note": "重勝式Dokanto!"
+            },
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://keirin.jp/pc/static/beginner/ways-to-bet/dokanto.html",
+              "excerpt": "発売金額の75%配分",
+              "source_type": "official",
+              "note": "重勝式Dokanto!の払戻率表"
+            },
+            {
+              "key": "first_prize_prob",
+              "value": 2.0907515812876897e-07,
+              "unit": "probability",
+              "value_str": "1/4782969",
+              "source_url": "https://keirin.jp/pc/static/beginner/ways-to-bet/dokanto.html",
+              "excerpt": "「Dokanto! 7」の的中確率は9車立で1/4,782,969、7車立で1/823,543。同様のサービス比較で高い的中確率となっております。",
+              "source_type": "official",
+              "note": "9車立ての理論値。キャリーオーバー時最大12億円"
+            },
+            {
+              "key": "first_prize_max_yen",
+              "value": 1200000000,
+              "unit": "yen",
+              "source_url": "https://keirin.jp/pc/static/beginner/ways-to-bet/dokanto.html",
+              "excerpt": "1ベット（1口）200円で、払戻金額は最大12億円！",
+              "source_type": "official",
+              "note": "Dokanto!全体の最高払戻金額"
+            }
+          ]
+        },
+        {
+          "id": "dokanto4two",
+          "name_ja": "Dokanto! 4 two",
+          "facts": [
+            {
+              "key": "ticket_price_yen",
+              "value": 200,
+              "unit": "yen",
+              "source_url": "https://keirin.jp/pc/static/beginner/ways-to-bet/dokanto.html",
+              "excerpt": "1ベット（1口）200円で、払戻金額は最大12億円！",
+              "source_type": "official",
+              "note": "重勝式Dokanto!"
+            },
+            {
+              "key": "payout_rate",
+              "value": 0.75,
+              "unit": "ratio",
+              "source_url": "https://keirin.jp/pc/static/beginner/ways-to-bet/dokanto.html",
+              "excerpt": "発売金額の75%配分",
+              "source_type": "official",
+              "note": "重勝式Dokanto!の払戻率表"
+            },
+            {
+              "key": "first_prize_prob",
+              "value": 5.953741807651273e-07,
+              "unit": "probability",
+              "value_str": "1/1679616",
+              "source_url": "https://keirin.jp/pc/static/beginner/ways-to-bet/dokanto.html",
+              "excerpt": "「Dokanto! 4 two」の的中確率は9車立で1/1,679,616、7車立で1/194,481。同様のサービス比較で高い的中確率となっております。",
+              "source_type": "official",
+              "note": "9車立ての理論値。キャリーオーバー時最大12億円"
+            },
+            {
+              "key": "first_prize_max_yen",
+              "value": 1200000000,
+              "unit": "yen",
+              "source_url": "https://keirin.jp/pc/static/beginner/ways-to-bet/dokanto.html",
+              "excerpt": "1ベット（1口）200円で、払戻金額は最大12億円！",
+              "source_type": "official",
+              "note": "Dokanto!全体の最高払戻金額"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autorace",
+      "name_ja": "オートレース",
+      "rules": [
+        {
+          "key": "runners_max",
+          "value": 8,
+          "unit": "count",
+          "source_url": "https://autorace.jp/autorace_guide/index.php",
+          "excerpt": "オートレースは、１周500ｍの走路を通常8車が6周回して順位を競い合います",
+          "source_type": "official",
+          "note": "通常8車"
+        }
+      ],
+      "bet_types": [
+        {
+          "id": "tansho",
+          "name_ja": "単勝",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.7,
+              "unit": "ratio",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "売上金の70%が払い戻しに充てられ、残りは開催経費や主催者である自治体の収入や補助事業の財源として公共のために役立てられる",
+              "source_type": "official",
+              "note": "オートレースモバイル公式（データ提供：公益財団法人JKA）の一般説明"
+            }
+          ]
+        },
+        {
+          "id": "fukusho",
+          "name_ja": "複勝",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.7,
+              "unit": "ratio",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "売上金の70%が払い戻しに充てられ、残りは開催経費や主催者である自治体の収入や補助事業の財源として公共のために役立てられる",
+              "source_type": "official",
+              "note": "オートレースモバイル公式（データ提供：公益財団法人JKA）の一般説明"
+            }
+          ]
+        },
+        {
+          "id": "niren_tan",
+          "name_ja": "2連単",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.7,
+              "unit": "ratio",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "売上金の70%が払い戻しに充てられ、残りは開催経費や主催者である自治体の収入や補助事業の財源として公共のために役立てられる",
+              "source_type": "official",
+              "note": "通常時の一般払戻率。グレードレース第7Rは80%（下記）"
+            },
+            {
+              "key": "payout_rate_grade7",
+              "value": 0.8,
+              "unit": "ratio",
+              "source_url": "https://autorace.jp/news/2026/04/09/037994/",
+              "excerpt": "全てのグレードレース（SG･特別GI･GI･GII）の第7Rにおいて、2連勝単式の払戻率が80%となる｢グレードレース7｣を2026年度も引き続き実施いたします！",
+              "source_type": "official",
+              "note": "2026年度も実施。対象は全グレードレース第7Rの2連勝単式のみ"
+            },
+            {
+              "key": "combinations",
+              "value": 56,
+              "unit": "count",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "1着と2着の選手の車（枠）番号を、順位どおり当てる （56通り）",
+              "source_type": "official",
+              "note": "8車立ての組合せ総数"
+            }
+          ]
+        },
+        {
+          "id": "niren_fuku",
+          "name_ja": "2連複",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.7,
+              "unit": "ratio",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "売上金の70%が払い戻しに充てられ、残りは開催経費や主催者である自治体の収入や補助事業の財源として公共のために役立てられる",
+              "source_type": "official",
+              "note": "オートレースモバイル公式（データ提供：公益財団法人JKA）の一般説明"
+            },
+            {
+              "key": "combinations",
+              "value": 28,
+              "unit": "count",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "1着と2着の選手の車（枠）番号を、順位に関らず当てる車券（28通り）",
+              "source_type": "official",
+              "note": "8車立ての組合せ総数"
+            }
+          ]
+        },
+        {
+          "id": "sanren_tan",
+          "name_ja": "3連単",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.7,
+              "unit": "ratio",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "売上金の70%が払い戻しに充てられ、残りは開催経費や主催者である自治体の収入や補助事業の財源として公共のために役立てられる",
+              "source_type": "official",
+              "note": "オートレースモバイル公式（データ提供：公益財団法人JKA）の一般説明"
+            },
+            {
+              "key": "combinations",
+              "value": 336,
+              "unit": "count",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "1着と2着、3着の選手の車（枠）番号を順番どおりに当てる車券（336通り）",
+              "source_type": "official",
+              "note": "8車立ての組合せ総数"
+            }
+          ]
+        },
+        {
+          "id": "sanren_fuku",
+          "name_ja": "3連複",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.7,
+              "unit": "ratio",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "売上金の70%が払い戻しに充てられ、残りは開催経費や主催者である自治体の収入や補助事業の財源として公共のために役立てられる",
+              "source_type": "official",
+              "note": "オートレースモバイル公式（データ提供：公益財団法人JKA）の一般説明"
+            },
+            {
+              "key": "combinations",
+              "value": 56,
+              "unit": "count",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "1着と2着、3着の選手の車（枠）番号を順位に関わらず当てる車券（56通り）",
+              "source_type": "official",
+              "note": "8車立ての組合せ総数"
+            }
+          ]
+        },
+        {
+          "id": "wide",
+          "name_ja": "ワイド",
+          "facts": [
+            {
+              "key": "payout_rate",
+              "value": 0.7,
+              "unit": "ratio",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "売上金の70%が払い戻しに充てられ、残りは開催経費や主催者である自治体の収入や補助事業の財源として公共のために役立てられる",
+              "source_type": "official",
+              "note": "オートレースモバイル公式（データ提供：公益財団法人JKA）の一般説明"
+            },
+            {
+              "key": "combinations",
+              "value": 28,
+              "unit": "count",
+              "source_url": "https://sp.atrc.jp/column/top/group_id/238/column_id/334",
+              "excerpt": "1着～3着内に入着した2車を着順に関わらず当てる車券（28通り）",
+              "source_type": "official",
+              "note": "8車立ての組合せ総数（的中組合せは3通り）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toto",
+      "name_ja": "スポーツくじ",
+      "products": [
+        {
+          "id": "big",
+          "name_ja": "BIG",
+          "facts": [
+            {
+              "key": "ticket_price_yen",
+              "value": 300,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/how/index.html",
+              "excerpt": "BIG・MEGA BIGは一口300円となります。",
+              "source_type": "official",
+              "note": ""
+            },
+            {
+              "key": "payout_rate",
+              "value": 0.5,
+              "unit": "ratio",
+              "source_url": "https://www.toto-dream.com/big/about/index.html",
+              "excerpt": "当せん金(売上金額の50％)配分割合",
+              "source_type": "official",
+              "note": "当せん金総額は売上金額の50%"
+            },
+            {
+              "key": "first_prize_prob",
+              "value": 2.0907515812876897e-07,
+              "unit": "probability",
+              "value_str": "1/4782969",
+              "source_url": "https://www.jpnsport.go.jp/sportspromotion/category/big.html",
+              "excerpt": "1等…4,782,969分の1",
+              "source_type": "official",
+              "note": "理論値"
+            },
+            {
+              "key": "first_prize_max_yen",
+              "value": 600000000,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/how/index.html",
+              "excerpt": "キャリーオーバーあり 1等最高6億円！",
+              "source_type": "official",
+              "note": "キャリーオーバー発生時の1等最高額"
+            },
+            {
+              "key": "first_prize_max_no_carryover_yen",
+              "value": 300000000,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/how/index.html",
+              "excerpt": "キャリーオーバーなし 1等最高3億円！",
+              "source_type": "official",
+              "note": "キャリーオーバーなし時の1等最高額"
+            }
+          ]
+        },
+        {
+          "id": "mega_big",
+          "name_ja": "MEGA BIG",
+          "facts": [
+            {
+              "key": "ticket_price_yen",
+              "value": 300,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/how/index.html",
+              "excerpt": "BIG・MEGA BIGは一口300円となります。",
+              "source_type": "official",
+              "note": ""
+            },
+            {
+              "key": "payout_rate",
+              "value": 0.5,
+              "unit": "ratio",
+              "source_url": "https://www.toto-dream.com/big/about/index.html",
+              "excerpt": "当せん金(売上金額の50％)配分割合",
+              "source_type": "official",
+              "note": "当せん金総額は売上金額の50%"
+            },
+            {
+              "key": "first_prize_prob",
+              "value": 5.960464477539063e-08,
+              "unit": "probability",
+              "value_str": "1/16777216",
+              "source_url": "https://www.jpnsport.go.jp/sportspromotion/category/big.html",
+              "excerpt": "1等…16,777,216分の1",
+              "source_type": "official",
+              "note": "理論値"
+            },
+            {
+              "key": "first_prize_max_yen",
+              "value": 1200000000,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/how/index.html",
+              "excerpt": "キャリーオーバーあり 1等最高12億円！",
+              "source_type": "official",
+              "note": "キャリーオーバー発生時の1等最高額"
+            },
+            {
+              "key": "first_prize_max_no_carryover_yen",
+              "value": 700000000,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/how/index.html",
+              "excerpt": "キャリーオーバーなし 1等最高7億円！",
+              "source_type": "official",
+              "note": "広告表示7億円。JSC表記は通常時1等最高7億20円"
+            }
+          ]
+        },
+        {
+          "id": "100en_big",
+          "name_ja": "100円BIG",
+          "facts": [
+            {
+              "key": "ticket_price_yen",
+              "value": 100,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/about/index.html",
+              "excerpt": "1口 100円",
+              "source_type": "official",
+              "note": ""
+            },
+            {
+              "key": "payout_rate",
+              "value": 0.5,
+              "unit": "ratio",
+              "source_url": "https://www.toto-dream.com/big/about/index.html",
+              "excerpt": "当せん金(売上金額の50％)配分割合",
+              "source_type": "official",
+              "note": "当せん金総額は売上金額の50%"
+            },
+            {
+              "key": "first_prize_prob",
+              "value": 2.0907515812876897e-07,
+              "unit": "probability",
+              "value_str": "1/4782969",
+              "source_url": "https://www.jpnsport.go.jp/sportspromotion/category/big.html",
+              "excerpt": "1等…4,782,969分の1",
+              "source_type": "official",
+              "note": "理論値"
+            },
+            {
+              "key": "first_prize_max_yen",
+              "value": 200000000,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/how/index.html",
+              "excerpt": "キャリーオーバーあり 1等最高2億円！",
+              "source_type": "official",
+              "note": "キャリーオーバー発生時の1等最高額"
+            },
+            {
+              "key": "first_prize_max_no_carryover_yen",
+              "value": 100000000,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/how/index.html",
+              "excerpt": "キャリーオーバーなし 1等最高1億円！",
+              "source_type": "official",
+              "note": "キャリーオーバーなし時の1等最高額"
+            }
+          ]
+        },
+        {
+          "id": "big1000",
+          "name_ja": "BIG1000",
+          "facts": [
+            {
+              "key": "ticket_price_yen",
+              "value": 200,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/about/index.html",
+              "excerpt": "1口 200円",
+              "source_type": "official",
+              "note": ""
+            },
+            {
+              "key": "payout_rate",
+              "value": 0.5,
+              "unit": "ratio",
+              "source_url": "https://www.toto-dream.com/big/about/index.html",
+              "excerpt": "当せん金(売上金額の50％)配分割合",
+              "source_type": "official",
+              "note": "当せん金総額は売上金額の50%"
+            },
+            {
+              "key": "first_prize_prob",
+              "value": 5.645029269476762e-06,
+              "unit": "probability",
+              "value_str": "1/177147",
+              "source_url": "https://www.jpnsport.go.jp/sportspromotion/category/big.html",
+              "excerpt": "1等…177,147分の1",
+              "source_type": "official",
+              "note": "理論値"
+            },
+            {
+              "key": "first_prize_theoretical_yen",
+              "value": 10000000,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/about/index.html",
+              "excerpt": "1等 約1,000万円※4",
+              "source_type": "official",
+              "note": "当せん金は理論値であり売上金額や当せん口数によって変動"
+            }
+          ]
+        },
+        {
+          "id": "mini_big",
+          "name_ja": "mini BIG",
+          "facts": [
+            {
+              "key": "ticket_price_yen",
+              "value": 200,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/about/index.html",
+              "excerpt": "1口 200円",
+              "source_type": "official",
+              "note": ""
+            },
+            {
+              "key": "payout_rate",
+              "value": 0.5,
+              "unit": "ratio",
+              "source_url": "https://www.toto-dream.com/big/about/index.html",
+              "excerpt": "当せん金(売上金額の50％)配分割合",
+              "source_type": "official",
+              "note": "当せん金総額は売上金額の50%"
+            },
+            {
+              "key": "first_prize_prob",
+              "value": 5.080526342529086e-05,
+              "unit": "probability",
+              "value_str": "1/19683",
+              "source_url": "https://www.jpnsport.go.jp/sportspromotion/category/big.html",
+              "excerpt": "1等…19,683分の1",
+              "source_type": "official",
+              "note": "理論値"
+            },
+            {
+              "key": "first_prize_theoretical_yen",
+              "value": 1000000,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/big/about/index.html",
+              "excerpt": "1等 約100万円※4",
+              "source_type": "official",
+              "note": "当せん金は理論値であり売上金額や当せん口数によって変動"
+            }
+          ]
+        },
+        {
+          "id": "toto",
+          "name_ja": "toto",
+          "facts": [
+            {
+              "key": "ticket_price_yen",
+              "value": 100,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/toto/buy/shop/index.html",
+              "excerpt": "1口100円で、全試合を1通りで予想するシンプルな買い方",
+              "source_type": "official",
+              "note": "totoシングルの1口価格"
+            },
+            {
+              "key": "payout_rate",
+              "value": 0.5,
+              "unit": "ratio",
+              "source_url": "https://www.toto-dream.com/toto/about/index.html",
+              "excerpt": "当せん金(売上金額の50％)配分割合",
+              "source_type": "official",
+              "note": "当せん金総額は売上金額の50%"
+            },
+            {
+              "key": "first_prize_prob",
+              "value": 6.272254743863069e-07,
+              "unit": "probability",
+              "value_str": "1/1594323",
+              "source_url": "https://www.toto-dream.com/toto/about/index.html",
+              "excerpt": "1等…･1/1,594,323",
+              "source_type": "official",
+              "note": "理論値。13試合全的中"
+            },
+            {
+              "key": "first_prize_max_yen",
+              "value": 500000000,
+              "unit": "yen",
+              "source_url": "https://www.jpnsport.go.jp/sportspromotion/category/toto.html",
+              "excerpt": "1億円（キャリーオーバー発生時は5億円）",
+              "source_type": "official",
+              "note": "当せん金上限。キャリーオーバー発生時は5億円"
+            },
+            {
+              "key": "first_prize_max_no_carryover_yen",
+              "value": 100000000,
+              "unit": "yen",
+              "source_url": "https://www.jpnsport.go.jp/sportspromotion/category/toto.html",
+              "excerpt": "1億円（キャリーオーバー発生時は5億円）",
+              "source_type": "official",
+              "note": "通常時の上限1億円"
+            }
+          ]
+        },
+        {
+          "id": "mini_toto",
+          "name_ja": "mini toto",
+          "facts": [
+            {
+              "key": "ticket_price_yen",
+              "value": 100,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/toto/about/index.html",
+              "excerpt": "1口 100円",
+              "source_type": "official",
+              "note": ""
+            },
+            {
+              "key": "payout_rate",
+              "value": 0.5,
+              "unit": "ratio",
+              "source_url": "https://www.toto-dream.com/toto/about/index.html",
+              "excerpt": "当せん金(売上金額の50％)配分割合",
+              "source_type": "official",
+              "note": "当せん金総額は売上金額の50%"
+            },
+            {
+              "key": "first_prize_prob",
+              "value": 0.00411522633744856,
+              "unit": "probability",
+              "value_str": "1/243",
+              "source_url": "https://sp.toto-dream.com/toto/about/mini.html",
+              "excerpt": "当せん確率1/243※１",
+              "source_type": "official",
+              "note": "理論値。5試合全的中"
+            },
+            {
+              "key": "first_prize_max_yen",
+              "value": 200000000,
+              "unit": "yen",
+              "source_url": "https://www.jpnsport.go.jp/sportspromotion/category/toto.html",
+              "excerpt": "1億円（キャリーオーバー発生時は2億円）",
+              "source_type": "official",
+              "note": "当せん金上限。キャリーオーバー発生時は2億円"
+            },
+            {
+              "key": "first_prize_theoretical_yen",
+              "value": 10000,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/toto/about/index.html",
+              "excerpt": "1等 約 1万円※3",
+              "source_type": "official",
+              "note": "当せん金は理論値であり売上金額や当せん口数によって変動"
+            }
+          ]
+        },
+        {
+          "id": "toto_goal3",
+          "name_ja": "totoGOAL3",
+          "facts": [
+            {
+              "key": "ticket_price_yen",
+              "value": 100,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/toto/about/index.html",
+              "excerpt": "1口 100円",
+              "source_type": "official",
+              "note": ""
+            },
+            {
+              "key": "payout_rate",
+              "value": 0.5,
+              "unit": "ratio",
+              "source_url": "https://www.toto-dream.com/toto/about/index.html",
+              "excerpt": "当せん金(売上金額の50％)配分割合",
+              "source_type": "official",
+              "note": "当せん金総額は売上金額の50%"
+            },
+            {
+              "key": "first_prize_prob",
+              "value": 0.000244140625,
+              "unit": "probability",
+              "value_str": "1/4096",
+              "source_url": "https://www.jpnsport.go.jp/sportspromotion/category/toto.html",
+              "excerpt": "1等…4,096分の1",
+              "source_type": "official",
+              "note": "理論値"
+            },
+            {
+              "key": "first_prize_max_yen",
+              "value": 200000000,
+              "unit": "yen",
+              "source_url": "https://www.jpnsport.go.jp/sportspromotion/category/toto.html",
+              "excerpt": "1億円（キャリーオーバー発生時は2億円）",
+              "source_type": "official",
+              "note": "当せん金上限。キャリーオーバー発生時は2億円"
+            },
+            {
+              "key": "first_prize_theoretical_yen",
+              "value": 100000,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/toto/about/index.html",
+              "excerpt": "1等 約10万円※3",
+              "source_type": "official",
+              "note": "当せん金は理論値であり売上金額や当せん口数によって変動"
+            }
+          ]
+        },
+        {
+          "id": "toto_goal2",
+          "name_ja": "totoGOAL2",
+          "facts": [
+            {
+              "key": "ticket_price_yen",
+              "value": 100,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/toto/about/goal2.html",
+              "excerpt": " | 1口 100円",
+              "source_type": "official",
+              "note": ""
+            },
+            {
+              "key": "payout_rate",
+              "value": 0.5,
+              "unit": "ratio",
+              "source_url": "https://www.toto-dream.com/toto/about/goal2.html",
+              "excerpt": "(販売金額の50％)",
+              "source_type": "official",
+              "note": "当せん金総額は販売金額の50%"
+            },
+            {
+              "key": "first_prize_prob",
+              "value": 0.00390625,
+              "unit": "probability",
+              "value_str": "1/256",
+              "source_url": "https://www.toto-dream.com/toto/about/goal2.html",
+              "excerpt": " | 1等…1/256",
+              "source_type": "official",
+              "note": "理論値"
+            },
+            {
+              "key": "first_prize_theoretical_yen",
+              "value": 10000,
+              "unit": "yen",
+              "source_url": "https://www.toto-dream.com/toto/about/goal2.html",
+              "excerpt": " | 1等 約1万円",
+              "source_type": "official",
+              "note": "当せん金は理論値であり売上金額や当せん口数によって変動"
+            },
+            {
+              "key": "first_prize_max_yen",
+              "value": 200000000,
+              "unit": "yen",
+              "source_url": "https://www.jpnsport.go.jp/sportspromotion/category/toto.html",
+              "excerpt": "1億円（キャリーオーバー発生時は2億円）",
+              "source_type": "official",
+              "note": "当せん金上限。キャリーオーバー発生時は2億円"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chiho_keiba",
+      "name_ja": "地方競馬",
+      "rules": [
+        {
+          "key": "payout_rate_setting",
+          "value_str": "各競馬場、賭式ごとに定められた払戻率",
+          "unit": "text",
+          "source_url": "https://www.keiba.go.jp/beginner/step2.html",
+          "excerpt": "各競馬場、賭式ごとに定められた払戻率",
+          "source_type": "official",
+          "note": "数値一覧はkeiba.go.jpに掲載なし。主催者ごとに設定（下記excluded参照）"
+        }
+      ],
+      "bet_types": []
+    }
+  ],
+  "excluded": [
+    {
+      "item": "keirin 券種別払戻率の公式な券種別表",
+      "reason": "KEIRIN.JP「賭式を知る」ページに券種別払戻率の記載がなく、自転車競技法上は施行者が定める率（100分の70以上）。広島市（施行者）公式ページの一般説明75%を一律として記録したが、券種別に異なる率の公式表は取得できなかった"
+    },
+    {
+      "item": "地方競馬 券種別払戻率の数値一覧",
+      "reason": "keiba.go.jp公式（地方競馬の払戻率の設定について）では「主催者ごとに設定を行っています」「各主催者の公式サイトをご確認ください」とあり、全国共通の数値一覧は掲載されていない。主催者別の数値は今回取得対象外のため除外"
+    }
+  ]
+}

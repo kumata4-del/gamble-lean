@@ -1,0 +1,479 @@
+{
+ "meta": {
+  "trials_per_scenario": 1000000,
+  "total_trials": 18000000,
+  "runtime_seconds": 3.206,
+  "check": {
+   "analytic_scenarios": 15,
+   "max_rel_error": 0.001462204999999841,
+   "all_within_1pct": true,
+   "p99_with_le_without_violations": 0,
+   "scenarios": [
+    {
+     "title": "genshin",
+     "copies": 1,
+     "pity": "with",
+     "analytic_mean_pulls": 101.064715,
+     "mean_pulls": 101.107759,
+     "rel_error": 0.0004259006170588089
+    },
+    {
+     "title": "genshin",
+     "copies": 1,
+     "pity": "without",
+     "analytic_mean_pulls": 303.030303,
+     "mean_pulls": 302.719757,
+     "rel_error": 0.001024801899999858
+    },
+    {
+     "title": "genshin",
+     "copies": 7,
+     "pity": "without",
+     "analytic_mean_pulls": 2121.212121,
+     "mean_pulls": 2120.795938,
+     "rel_error": 0.00019620065714266927
+    },
+    {
+     "title": "starrail",
+     "copies": 1,
+     "pity": "with",
+     "analytic_mean_pulls": 104.549706,
+     "mean_pulls": 104.583446,
+     "rel_error": 0.0003227205248017993
+    },
+    {
+     "title": "starrail",
+     "copies": 1,
+     "pity": "without",
+     "analytic_mean_pulls": 333.333333,
+     "mean_pulls": 333.034576,
+     "rel_error": 0.0008962719999998967
+    },
+    {
+     "title": "starrail",
+     "copies": 7,
+     "pity": "without",
+     "analytic_mean_pulls": 2333.333333,
+     "mean_pulls": 2332.598444,
+     "rel_error": 0.0003149525714285508
+    },
+    {
+     "title": "zenless",
+     "copies": 1,
+     "pity": "with",
+     "analytic_mean_pulls": 104.549706,
+     "mean_pulls": 104.528061,
+     "rel_error": 0.00020702749933834306
+    },
+    {
+     "title": "zenless",
+     "copies": 1,
+     "pity": "without",
+     "analytic_mean_pulls": 333.333333,
+     "mean_pulls": 333.598048,
+     "rel_error": 0.0007941440000000739
+    },
+    {
+     "title": "zenless",
+     "copies": 7,
+     "pity": "without",
+     "analytic_mean_pulls": 2333.333333,
+     "mean_pulls": 2333.72019,
+     "rel_error": 0.00016579571428565032
+    },
+    {
+     "title": "monster_strike",
+     "copies": 1,
+     "pity": "with",
+     "analytic_mean_pulls": 166.666667,
+     "mean_pulls": 166.453311,
+     "rel_error": 0.001280133999999862
+    },
+    {
+     "title": "monster_strike",
+     "copies": 1,
+     "pity": "without",
+     "analytic_mean_pulls": 166.666667,
+     "mean_pulls": 166.453311,
+     "rel_error": 0.001280133999999862
+    },
+    {
+     "title": "puzzle_and_dragons",
+     "copies": 1,
+     "pity": "with",
+     "analytic_mean_pulls": 66.666667,
+     "mean_pulls": 66.764147,
+     "rel_error": 0.001462204999999841
+    },
+    {
+     "title": "puzzle_and_dragons",
+     "copies": 1,
+     "pity": "without",
+     "analytic_mean_pulls": 66.666667,
+     "mean_pulls": 66.764147,
+     "rel_error": 0.001462204999999841
+    },
+    {
+     "title": "nikke",
+     "copies": 1,
+     "pity": "with",
+     "analytic_mean_pulls": 49.120603,
+     "mean_pulls": 49.094043,
+     "rel_error": 0.0005407032542436953
+    },
+    {
+     "title": "nikke",
+     "copies": 1,
+     "pity": "without",
+     "analytic_mean_pulls": 50.0,
+     "mean_pulls": 49.943474,
+     "rel_error": 0.0011305199999999615
+    }
+   ]
+  }
+ },
+ "titles": [
+  {
+   "id": "genshin",
+   "title": "原神",
+   "yen_per_pull": null,
+   "target_rate": 0.0033000000000000004,
+   "hard_pity": 90,
+   "exchange_pulls": null,
+   "copies_for_max": 7,
+   "target_pity": null,
+   "soft_pity_start": null,
+   "soft_pity_step": null,
+   "model_type": "top_pity",
+   "scenarios": [
+    {
+     "copies": 1,
+     "pity": "with",
+     "mean_pulls": 101.107759,
+     "median_pulls": 90.0,
+     "p95_pulls": 180.0,
+     "p99_pulls": 180.0,
+     "max_pulls": 180,
+     "mean_yen": null,
+     "median_yen": null,
+     "p95_yen": null,
+     "p99_yen": null,
+     "analytic_mean_pulls": 101.06471547531619
+    },
+    {
+     "copies": 1,
+     "pity": "without",
+     "mean_pulls": 302.719757,
+     "median_pulls": 210.0,
+     "p95_pulls": 905.0,
+     "p99_pulls": 1390.0,
+     "max_pulls": 4712,
+     "mean_yen": null,
+     "median_yen": null,
+     "p95_yen": null,
+     "p99_yen": null,
+     "analytic_mean_pulls": 303.030303030303
+    },
+    {
+     "copies": 7,
+     "pity": "with",
+     "mean_pulls": 707.399517,
+     "median_pulls": 707.0,
+     "p95_pulls": 924.0,
+     "p99_pulls": 1011.0,
+     "max_pulls": 1260,
+     "mean_yen": null,
+     "median_yen": null,
+     "p95_yen": null,
+     "p99_yen": null,
+     "analytic_mean_pulls": null
+    },
+    {
+     "copies": 7,
+     "pity": "without",
+     "mean_pulls": 2120.795938,
+     "median_pulls": 2021.0,
+     "p95_pulls": 3584.0,
+     "p99_pulls": 4411.0,
+     "max_pulls": 8552,
+     "mean_yen": null,
+     "median_yen": null,
+     "p95_yen": null,
+     "p99_yen": null,
+     "analytic_mean_pulls": 2121.212121212121
+    }
+   ]
+  },
+  {
+   "id": "starrail",
+   "title": "崩壊：スターレイル",
+   "yen_per_pull": 297.9753,
+   "target_rate": 0.003,
+   "hard_pity": 90,
+   "exchange_pulls": null,
+   "copies_for_max": 7,
+   "target_pity": null,
+   "soft_pity_start": null,
+   "soft_pity_step": null,
+   "model_type": "top_pity",
+   "scenarios": [
+    {
+     "copies": 1,
+     "pity": "with",
+     "mean_pulls": 104.583446,
+     "median_pulls": 90.0,
+     "p95_pulls": 180.0,
+     "p99_pulls": 180.0,
+     "max_pulls": 180,
+     "mean_yen": 31163.2836968838,
+     "median_yen": 26817.777000000002,
+     "p95_yen": 53635.554000000004,
+     "p99_yen": 53635.554000000004,
+     "analytic_mean_pulls": 104.5497056641202
+    },
+    {
+     "copies": 1,
+     "pity": "without",
+     "mean_pulls": 333.034576,
+     "median_pulls": 231.0,
+     "p95_pulls": 995.0,
+     "p99_pulls": 1533.0,
+     "max_pulls": 4981,
+     "mean_yen": 99236.07769397281,
+     "median_yen": 68832.2943,
+     "p95_yen": 296485.4235,
+     "p99_yen": 456796.1349,
+     "analytic_mean_pulls": 333.3333333333333
+    },
+    {
+     "copies": 7,
+     "pity": "with",
+     "mean_pulls": 731.868997,
+     "median_pulls": 732.0,
+     "p95_pulls": 950.0,
+     "p99_pulls": 1037.0,
+     "max_pulls": 1260,
+     "mean_yen": 218078.8839417741,
+     "median_yen": 218117.9196,
+     "p95_yen": 283076.53500000003,
+     "p99_yen": 309000.3861,
+     "analytic_mean_pulls": null
+    },
+    {
+     "copies": 7,
+     "pity": "without",
+     "mean_pulls": 2332.598444,
+     "median_pulls": 2224.0,
+     "p95_pulls": 3943.0,
+     "p99_pulls": 4857.0,
+     "max_pulls": 9492,
+     "mean_yen": 695056.7211304333,
+     "median_yen": 662697.0672,
+     "p95_yen": 1174916.6079,
+     "p99_yen": 1447266.0321,
+     "analytic_mean_pulls": 2333.3333333333335
+    }
+   ]
+  },
+  {
+   "id": "zenless",
+   "title": "ゼンレスゾーンゼロ",
+   "yen_per_pull": 297.9753,
+   "target_rate": 0.003,
+   "hard_pity": 90,
+   "exchange_pulls": null,
+   "copies_for_max": 7,
+   "target_pity": null,
+   "soft_pity_start": null,
+   "soft_pity_step": null,
+   "model_type": "top_pity",
+   "scenarios": [
+    {
+     "copies": 1,
+     "pity": "with",
+     "mean_pulls": 104.528061,
+     "median_pulls": 90.0,
+     "p95_pulls": 180.0,
+     "p99_pulls": 180.0,
+     "max_pulls": 180,
+     "mean_yen": 31146.780334893298,
+     "median_yen": 26817.777000000002,
+     "p95_yen": 53635.554000000004,
+     "p99_yen": 53635.554000000004,
+     "analytic_mean_pulls": 104.5497056641202
+    },
+    {
+     "copies": 1,
+     "pity": "without",
+     "mean_pulls": 333.598048,
+     "median_pulls": 231.0,
+     "p95_pulls": 1000.0,
+     "p99_pulls": 1534.0,
+     "max_pulls": 5029,
+     "mean_yen": 99403.9784322144,
+     "median_yen": 68832.2943,
+     "p95_yen": 297975.3,
+     "p99_yen": 457094.1102,
+     "analytic_mean_pulls": 333.3333333333333
+    },
+    {
+     "copies": 7,
+     "pity": "with",
+     "mean_pulls": 731.952962,
+     "median_pulls": 731.0,
+     "p95_pulls": 950.0,
+     "p99_pulls": 1037.0,
+     "max_pulls": 1260,
+     "mean_yen": 218103.9034378386,
+     "median_yen": 217819.9443,
+     "p95_yen": 283076.53500000003,
+     "p99_yen": 309000.3861,
+     "analytic_mean_pulls": null
+    },
+    {
+     "copies": 7,
+     "pity": "without",
+     "mean_pulls": 2333.72019,
+     "median_pulls": 2223.0,
+     "p95_pulls": 3947.0,
+     "p99_pulls": 4856.0,
+     "max_pulls": 9071,
+     "mean_yen": 695390.973731307,
+     "median_yen": 662399.0919,
+     "p95_yen": 1176108.5091,
+     "p99_yen": 1446968.0568000001,
+     "analytic_mean_pulls": 2333.3333333333335
+    }
+   ]
+  },
+  {
+   "id": "monster_strike",
+   "title": "モンスターストライク",
+   "yen_per_pull": 277.7778,
+   "target_rate": 0.006,
+   "hard_pity": null,
+   "exchange_pulls": null,
+   "copies_for_max": null,
+   "target_pity": null,
+   "soft_pity_start": null,
+   "soft_pity_step": null,
+   "model_type": "none",
+   "scenarios": [
+    {
+     "copies": 1,
+     "pity": "with",
+     "mean_pulls": 166.453311,
+     "median_pulls": 116.0,
+     "p95_pulls": 498.0,
+     "p99_pulls": 763.0,
+     "max_pulls": 2419,
+     "mean_yen": 46237.03453229581,
+     "median_yen": 32222.2248,
+     "p95_yen": 138333.3444,
+     "p99_yen": 211944.4614,
+     "analytic_mean_pulls": 166.66666666666666
+    },
+    {
+     "copies": 1,
+     "pity": "without",
+     "mean_pulls": 166.453311,
+     "median_pulls": 116.0,
+     "p95_pulls": 498.0,
+     "p99_pulls": 763.0,
+     "max_pulls": 2419,
+     "mean_yen": 46237.03453229581,
+     "median_yen": 32222.2248,
+     "p95_yen": 138333.3444,
+     "p99_yen": 211944.4614,
+     "analytic_mean_pulls": 166.66666666666666
+    }
+   ]
+  },
+  {
+   "id": "puzzle_and_dragons",
+   "title": "パズル＆ドラゴンズ",
+   "yen_per_pull": 588.2353,
+   "target_rate": 0.015,
+   "hard_pity": null,
+   "exchange_pulls": null,
+   "copies_for_max": null,
+   "target_pity": null,
+   "soft_pity_start": null,
+   "soft_pity_step": null,
+   "model_type": "none",
+   "scenarios": [
+    {
+     "copies": 1,
+     "pity": "with",
+     "mean_pulls": 66.764147,
+     "median_pulls": 46.0,
+     "p95_pulls": 199.0,
+     "p99_pulls": 306.0,
+     "max_pulls": 959,
+     "mean_yen": 39273.0280397891,
+     "median_yen": 27058.823800000002,
+     "p95_yen": 117058.82470000001,
+     "p99_yen": 180000.00180000003,
+     "analytic_mean_pulls": 66.66666666666667
+    },
+    {
+     "copies": 1,
+     "pity": "without",
+     "mean_pulls": 66.764147,
+     "median_pulls": 46.0,
+     "p95_pulls": 199.0,
+     "p99_pulls": 306.0,
+     "max_pulls": 959,
+     "mean_yen": 39273.0280397891,
+     "median_yen": 27058.823800000002,
+     "p95_yen": 117058.82470000001,
+     "p99_yen": 180000.00180000003,
+     "analytic_mean_pulls": 66.66666666666667
+    }
+   ]
+  },
+  {
+   "id": "nikke",
+   "title": "勝利の女神：NIKKE",
+   "yen_per_pull": null,
+   "target_rate": 0.02,
+   "hard_pity": null,
+   "exchange_pulls": 200,
+   "copies_for_max": null,
+   "target_pity": null,
+   "soft_pity_start": null,
+   "soft_pity_step": null,
+   "model_type": "exchange",
+   "scenarios": [
+    {
+     "copies": 1,
+     "pity": "with",
+     "mean_pulls": 49.094043,
+     "median_pulls": 35.0,
+     "p95_pulls": 148.0,
+     "p99_pulls": 200.0,
+     "max_pulls": 200,
+     "mean_yen": null,
+     "median_yen": null,
+     "p95_yen": null,
+     "p99_yen": null,
+     "analytic_mean_pulls": 49.120602669713925
+    },
+    {
+     "copies": 1,
+     "pity": "without",
+     "mean_pulls": 49.943474,
+     "median_pulls": 35.0,
+     "p95_pulls": 149.0,
+     "p99_pulls": 228.0,
+     "max_pulls": 682,
+     "mean_yen": null,
+     "median_yen": null,
+     "p95_yen": null,
+     "p99_yen": null,
+     "analytic_mean_pulls": 50.0
+    }
+   ]
+  }
+ ]
+}

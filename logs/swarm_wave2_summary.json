@@ -1,0 +1,73 @@
+{
+  "wave": "wave2",
+  "started": "2026-12-10T18:30:53",
+  "wall_seconds": 1503.2,
+  "parallel": 4,
+  "sum_worker_seconds": 2574.8,
+  "results": [
+    {
+      "id": "lean_data",
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 175.2,
+          "validation": "pass",
+          "log": "logs/lean_data.attempt0.log"
+        }
+      ],
+      "seconds_total": 175.2
+    },
+    {
+      "id": "sim_a",
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "timeout",
+          "returncode": null,
+          "seconds": 1503.2,
+          "validation": "pass",
+          "log": "logs/sim_a.attempt0.log"
+        }
+      ],
+      "seconds_total": 1503.2
+    },
+    {
+      "id": "sim_b",
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 566.3,
+          "validation": "pass",
+          "log": "logs/sim_b.attempt0.log"
+        }
+      ],
+      "seconds_total": 566.3
+    },
+    {
+      "id": "sim_c",
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 330.1,
+          "validation": "pass",
+          "log": "logs/sim_c.attempt0.log"
+        }
+      ],
+      "seconds_total": 330.1
+    }
+  ]
+}

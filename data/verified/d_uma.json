@@ -1,0 +1,63 @@
+{
+  "worker": "d_uma",
+  "titles": [
+    {
+      "id": "umamusume",
+      "title": "ウマ娘 プリティーダービー",
+      "banner": "ピックアップ プリティーダービーガチャ",
+      "facts": [
+        {
+          "key": "pack_price_yen",
+          "value": 10000,
+          "unit": "yen",
+          "source_url": "https://apps.apple.com/jp/app/%E3%82%A6%E3%83%9E%E5%A8%98-%E3%83%97%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%83%BC%E3%83%93%E3%83%BC/id1325457827",
+          "excerpt": "ジュエル 5000個 ¥10,000 ",
+          "source_type": "store_listing",
+          "note": "日本版App Store（Cygames, Inc.開発）掲載のアプリ内購入「ジュエル 5000個」の価格¥10,000（最高額帯の常設ジュエルパック）",
+          "verified": true,
+          "sha256": "157af289f4726bd91a06a155d42415fb3d1ce7870ff0e97995987a132182bf90",
+          "local_path": "raw/d_uma/uma_appstore.html",
+          "fetched_at": "2026-12-10T18:58:33+09:00"
+        },
+        {
+          "key": "pack_currency_amount",
+          "value": 5000,
+          "unit": "currency",
+          "source_url": "https://apps.apple.com/jp/app/%E3%82%A6%E3%83%9E%E5%A8%98-%E3%83%97%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%83%BC%E3%83%93%E3%83%BC/id1325457827",
+          "excerpt": "ジュエル 5000個 ¥10,000 ",
+          "source_type": "store_listing",
+          "note": "同パック「ジュエル 5000個 ¥10,000」のジュエル個数5000個",
+          "verified": true,
+          "sha256": "157af289f4726bd91a06a155d42415fb3d1ce7870ff0e97995987a132182bf90",
+          "local_path": "raw/d_uma/uma_appstore.html",
+          "fetched_at": "2026-12-10T18:58:33+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": null,
+        "pickup_share": null,
+        "pickup_rate": null,
+        "hard_pity": null,
+        "guarantee_after_lost": null,
+        "exchange_pulls": null,
+        "currency_per_pull": null,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": 5000,
+        "yen_per_pull": null,
+        "copies_for_max": null,
+        "note": "top_rate/pickup_rateは日本版公式Web（umamusume.jpニュースAPI・公式ヘルプ）に数値表がなく、ゲーム内「ガチャ詳細＞提供割合」表示のみのためnull（下記excluded参照）。yen_per_pullはcurrency_per_pull未取得のためnull。"
+      },
+      "excluded": [
+        {
+          "item": "top_rarity_rate",
+          "reason": "日本版公式（umamusume.jp）ニュースAPI announce_id=3567の注意事項3は「ガチャの詳細、提供割合およびその他の注意事項は、ガチャ画面上部の[ガチャ詳細]からご確認ください」と案内し数値表を含まない。公式ヘルプ（support.umamusume.jp/faq/）も「プリティーダービーガチャから出現するウマ娘を教えてほしい。ガチャから出現する内容は、「提供割合」からご確認ください」＋ゲーム内手順（フッター［ガチャ］→［プリティーダービーガチャ］→画面上部［ガチャ詳細］→［提供割合］）のみで、★3育成ウマ娘3%の数値はWeb上に掲載されていない。韓国版・グローバル版は指示により不可のため除外"
+        },
+        {
+          "item": "pickup_rate",
+          "reason": "同上。日本版公式のニュースAPI・ヘルプ・ゲーム内Webビュー公開ページにピックアップ★3 1人の個別提供割合（0.75%相当）の数値表はなく、公式ヘルプとお知らせはいずれもゲーム内［ガチャ詳細］＞［提供割合］タブでの確認を案内するのみ。韓国版/繁体字版は指示により不可のため除外"
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}

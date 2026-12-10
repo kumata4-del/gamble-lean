@@ -1,0 +1,121 @@
+{
+  "worker": "c_fgo_uma",
+  "titles": [
+    {
+      "id": "fategrandorder",
+      "title": "Fate/Grand Order",
+      "publisher": "Aniplex / TYPE-MOON",
+      "banner": "期間限定ピックアップ召喚（確定召喚）",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.01,
+          "unit": "ratio",
+          "value_str": "1.0%",
+          "source_url": "https://webview.fate-go.jp/webview/summon/gacha-description_1after_story.html",
+          "excerpt": "聖晶石召喚 提供割合 | サーヴァント | 概念礼装 | ★★★★★ | 1.0% | ★★★★★ | 4.0%",
+          "source_type": "official",
+          "note": "公式ゲーム内Webビュー「召喚詳細」（ストーリー召喚）。★5サーヴァント提供割合1.0%",
+          "verified": true,
+          "sha256": "7b7a989556512415454b893edb6fc8ecf7274e92ec84d879bb4b1cd93a26bc1f",
+          "local_path": "raw/c_fgo_uma/fgo_story_summon_detail.html",
+          "fetched_at": "2026-12-10T18:45:03+09:00"
+        },
+        {
+          "key": "pickup_rate",
+          "value": 0.008004,
+          "unit": "ratio",
+          "value_str": "0.8004%",
+          "source_url": "https://guide.netmarble.com/fgok/1830",
+          "excerpt": "| ★★★★★ | 프리텐더 | 레이디 아발론 | 0.8004% | ★★★★ | 세이버 | 가레스 | 2.1025%",
+          "source_type": "official",
+          "note": "韓国版公式（Netmarble）ゲームガイド「소환 확률 안내」の9周年記念レディ・アバロン単独ピックアップ表。登場確率0.8004%（日本版ゲーム内表示の公称0.8%と同一仕様の単独ピックアップ★5 1騎分。韓国開示の正確値0.8004%を採用）",
+          "verified": true,
+          "sha256": "3a2b8b0599b3dac7dfd8fa37cab2c09514dfce3777dc29ec44d2cfe9925dd759",
+          "local_path": "raw/c_fgo_uma/fgo_kr_guide1830.html",
+          "fetched_at": "2026-12-10T18:49:14+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.01,
+        "pickup_share": null,
+        "pickup_rate": 0.008004,
+        "hard_pity": 330,
+        "guarantee_after_lost": false,
+        "exchange_pulls": null,
+        "currency_per_pull": 3,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": 168,
+        "yen_per_pull": 178.57,
+        "copies_for_max": 5,
+        "note": "pickup_rateは韓国公式開示の正確値0.8004%（公称0.8%）。hard_pity等は既存調査（fill_fgo_ba.json）の値を転記"
+      },
+      "excluded": []
+    },
+    {
+      "id": "umamusume",
+      "title": "ウマ娘 プリティーダービー",
+      "publisher": "Cygames",
+      "banner": "ピックアップ プリティーダービーガチャ",
+      "facts": [
+        {
+          "key": "top_rarity_rate",
+          "value": 0.03,
+          "unit": "ratio",
+          "value_str": "3.00000%",
+          "source_url": "https://m.cafe.daum.net/umamusume-kor/bvq6/330",
+          "excerpt": "| ★★★ | 3.00000% | 3.00000% | ★★ | 18.00000% | 97.00000%",
+          "source_type": "official",
+          "note": "韓国版公式（Kakao Games / Daum Cafe「확률 정보」）のピックアップ プリティーダービーガチャ確率告知。★3育成ウマ娘の提供割合は3.00000%（日本版と同一仕様）",
+          "verified": true,
+          "sha256": "5ed49b3191589035bc965a9adb0151e1dae500ccba395f35fd2b7416e3c2ff14",
+          "local_path": "raw/c_fgo_uma/uma_kr_bvq6_330.html",
+          "fetched_at": "2026-12-10T18:52:19+09:00"
+        },
+        {
+          "key": "pickup_rate",
+          "value": 0.0075,
+          "unit": "ratio",
+          "value_str": "0.75000%",
+          "source_url": "https://m.cafe.daum.net/umamusume-kor/bvq6/330",
+          "excerpt": "| ★★★ | [Éclat d'été] 비블로스 | 0.75000% | 0.75000%",
+          "source_type": "official",
+          "note": "同告知の個別提供割合表。単独ピックアップ対象★3 [Éclat d'été]ビブロスの提供割合は0.75000%",
+          "verified": true,
+          "sha256": "5ed49b3191589035bc965a9adb0151e1dae500ccba395f35fd2b7416e3c2ff14",
+          "local_path": "raw/c_fgo_uma/uma_kr_bvq6_330.html",
+          "fetched_at": "2026-12-10T18:52:19+09:00"
+        },
+        {
+          "key": "copies_for_max",
+          "value": 5,
+          "unit": "copies",
+          "source_url": "https://umamusume.jp/api/ajax/pr_info_detail?format=json&announce_id=3415",
+          "excerpt": "\\u300c5.5th Anniversary\\u8a18\\u5ff5\\u30ed\\u30b0\\u30a4\\u30f3\\u30dc\\u30fc\\u30ca\\u30b9\\u300d\\u3068\\u5408\\u308f\\u305b\\u308b\\u30685\\u679a\\u306a\\u306e\\u3067\\u3001\\u3059\\u3079\\u3066\\u7372\\u5f97\\u3059\\u308b\\u3068\\u6700\\u5927\\u307e\\u3067\\u6027\\u80fd\\u89e3\\u653e\\u304c\\u3067\\u304d\\u307e\\u3059\\uff01",
+          "source_type": "official",
+          "note": "公式お知らせAPI本文（ユニコードエスケープJSON内の抜粋）。合計5枚で最大まで性能解放できる旨を根拠とし、完凸に必要な同一サポートカードは5枚と解釈（本体+性能解放4段階）",
+          "verified": true,
+          "sha256": "37a4cf151bb210c5759356132db59e7d5d3fc54c49a53731c6138826d5fe49d8",
+          "local_path": "raw/c_fgo_uma/uma3415_api.json",
+          "fetched_at": "2026-12-10T18:48:22+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.03,
+        "pickup_share": 0.25,
+        "pickup_rate": 0.0075,
+        "hard_pity": null,
+        "guarantee_after_lost": false,
+        "exchange_pulls": 200,
+        "currency_per_pull": 150,
+        "pack_price_yen": 10000,
+        "pack_currency_amount": 5000,
+        "yen_per_pull": 300,
+        "copies_for_max": 5,
+        "note": "pickup_shareは計算値0.0075÷0.03=0.25（ファクトには含めない）。exchange等は既存調査（fill_uma_gbf.json）の値を転記"
+      },
+      "excluded": []
+    }
+  ],
+  "excluded": []
+}

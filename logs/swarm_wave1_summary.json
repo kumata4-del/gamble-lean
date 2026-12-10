@@ -1,0 +1,89 @@
+{
+  "wave": "wave1",
+  "started": "2026-12-10T18:12:06",
+  "wall_seconds": 774.0,
+  "parallel": 5,
+  "sum_worker_seconds": 2397.5,
+  "results": [
+    {
+      "id": "gacha_a",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 774.0,
+          "validation": "pass",
+          "log": "logs/gacha_a.attempt0.log"
+        }
+      ],
+      "seconds_total": 774.0
+    },
+    {
+      "id": "gacha_b",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 771.5,
+          "validation": "pass",
+          "log": "logs/gacha_b.attempt0.log"
+        }
+      ],
+      "seconds_total": 771.5
+    },
+    {
+      "id": "jra",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 189.7,
+          "validation": "pass",
+          "log": "logs/jra.attempt0.log"
+        }
+      ],
+      "seconds_total": 189.7
+    },
+    {
+      "id": "lottery",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 232.7,
+          "validation": "pass",
+          "log": "logs/lottery.attempt0.log"
+        }
+      ],
+      "seconds_total": 232.7
+    },
+    {
+      "id": "public",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 429.6,
+          "validation": "pass",
+          "log": "logs/public.attempt0.log"
+        }
+      ],
+      "seconds_total": 429.6
+    }
+  ]
+}

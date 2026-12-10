@@ -1,0 +1,179 @@
+{
+  "worker": "fill_hoyo",
+  "titles": [
+    {
+      "id": "genshin",
+      "title": "原神",
+      "banner": "イベント祈願・キャラクター",
+      "facts": [
+        {
+          "key": "currency_per_pull",
+          "value": 160,
+          "unit": "count",
+          "source_url": "https://prtimes.jp/main/html/rd/p/000000352.000096124.html",
+          "excerpt": "イベント参加で原石×1,600、紡がれた運命×10、聖啓の塵、祈聖のエリクシル、記念便利アイテムなどを獲得できます。",
+          "source_type": "official",
+          "note": "運営会社COGNOSPHEREのPR TIMESプレスリリース。同記事見出し「最大20連分獲得できる！」イベントで原石×1,600と紡がれた運命×10（祈願1回分/個）を配布＝原石1,600個は祈願10回分。1600÷10=160個/回。",
+          "verify_note": "derived ratio: 1600/10",
+          "verified": true,
+          "sha256": "f4a0c4d8501a7398cbf33bf3480df7dee15f5bdf24a72bff53a55a76830591a1",
+          "local_path": "raw/fill_hoyo/genshin_prtimes352.html",
+          "fetched_at": "2026-12-10T18:29:20+09:00"
+        },
+        {
+          "key": "pickup_share",
+          "value": 0.55,
+          "unit": "ratio",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hk4e/os_asia/63b9ded06306324b49d66968ca2f4b17d87f9b6a/ja-jp.json",
+          "excerpt": "「掴みし明光」が発動した場合を含め、★5キャラクターを獲得する際に、今期のピックアップ★5キャラクター「隙を過ぐ仙駒、幽隠の泉·兹白(岩)」が出現する総合確率は55.000%となります。",
+          "source_type": "official",
+          "note": "「掴みし明光」発動を含む総合値。基礎確率は50.000%（同資料に明記）。",
+          "verified": true,
+          "sha256": "6103fe64737d48488ef9521f8cba78222898dcde3e7f51f04cc32113c3ca7148",
+          "local_path": "raw/c_ba_genshin/genshin_gacha.json",
+          "fetched_at": "2026-12-10T18:45:47+09:00"
+        },
+        {
+          "key": "pickup_rate",
+          "value": 0.5,
+          "unit": "ratio",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hk4e/os_asia/63b9ded06306324b49d66968ca2f4b17d87f9b6a/ja-jp.json",
+          "excerpt": "祈願で★5キャラクターが出現した時、50.000%の基礎確率で（すなわち「掴みし明光」の発動を含まない場合）、今期のピックアップ★5キャラクター「隙を過ぐ仙駒、幽隠の泉·兹白(岩)」を獲得できます。",
+          "source_type": "official",
+          "note": "掴みし明光を含まない基礎確率。",
+          "verified": true,
+          "sha256": "6103fe64737d48488ef9521f8cba78222898dcde3e7f51f04cc32113c3ca7148",
+          "local_path": "raw/c_ba_genshin/genshin_gacha.json",
+          "fetched_at": "2026-12-10T18:45:47+09:00"
+        },
+        {
+          "key": "copies_for_max",
+          "value": 7,
+          "unit": "copies",
+          "source_url": "https://support.hoyoverse.com/hc/ja/articles/52089402385945",
+          "excerpt": "The 2nd – 7th time you obtain the character, it will be converted into that character's Stella Fortuna ×1",
+          "source_type": "official",
+          "note": "HoYoverse公式Help Center記事「duplicate character near or at C6」。2回目〜7回目の獲得がStella Fortuna（命ノ星座）×1に変換されるため、本体1体＋命ノ星座6個分＝7体。公式ガチャJSONにも「星屑を6個獲得していない場合…星屑1個に変換」「6個獲得済みの場合…無主の星屑に変換」と明記。",
+          "verified": true,
+          "sha256": "78136c309dcaa26a00da28abc263bb2aa8ba92444916658cd2e796cbf5b5d707",
+          "local_path": "raw/fill_hoyo/genshin_support_c6_ja.html",
+          "fetched_at": "2026-12-10T18:29:05+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.006,
+        "pickup_share": 0.55,
+        "pickup_rate": 0.5,
+        "hard_pity": 90,
+        "guarantee_after_lost": true,
+        "exchange_pulls": null,
+        "currency_per_pull": 160,
+        "pack_price_yen": 12000,
+        "pack_currency_amount": 6480,
+        "yen_per_pull": 296.3,
+        "copies_for_max": 7,
+        "note": "currency_per_pull: 原石1600個=祈願10回分（原石×1600＋紡がれた運命×10で最大20連分と運営発表）。yen_per_pull=12000/6480×160。pickup_share 0.55は掴みし明光を含む総合値、基礎は0.5。copies_for_max: 本体1＋命ノ星座6=7。既知値（★5 0.6%・天井90・12000円=6480創世結晶）は前回調査gacha_aで取得済みのため本ファイルではファクトを重複させない。"
+      },
+      "excluded": []
+    },
+    {
+      "id": "starrail",
+      "title": "崩壊：スターレイル",
+      "banner": "イベント跳躍・キャラクター",
+      "facts": [
+        {
+          "key": "currency_per_pull",
+          "value": 160,
+          "unit": "count",
+          "source_url": "https://prtimes.jp/main/html/rd/p/000000071.000096124.html",
+          "excerpt": "「星軌チケット」×40（ガチャ40回分）と星玉×1600（ガチャ10回分）を受け取ることができます。",
+          "source_type": "official",
+          "note": "運営会社COGNOSPHEREのPR TIMESプレスリリース。星玉×1600＝ガチャ10回分と明記。1600÷10=160個/回（星軌専用チケット1枚分）。",
+          "verify_note": "derived ratio: 1600/10",
+          "verified": true,
+          "sha256": "c73a88301a6a531aba79a4ab932de1ba8f68f92eb6b5d569694c603b4042f4bd",
+          "local_path": "raw/fill_hoyo/starrail_prtimes071.html",
+          "fetched_at": "2026-12-10T18:28:46+09:00"
+        },
+        {
+          "key": "copies_for_max",
+          "value": 7,
+          "unit": "copies",
+          "source_url": "https://operation-webstatic.hoyoverse.com/gacha_info/hkrpg/prod_official_asia/92d9ade0ec396252823b0ac911fd9e583ec162d0/ja-jp.json",
+          "excerpt": "開拓者様が★5キャラクターを2～7回重複して獲得した時、該当キャラクターの「星魂」×1と、「消えない星芒」×40に変換されます。",
+          "source_type": "official",
+          "note": "2回目〜7回目の獲得が星魂×1に変換されるため本体1体＋星魂6＝7体。8回目以降は銀の伴星に変換。",
+          "verified": true,
+          "sha256": "1d6d9454206306d6a26a0c3418c8fd3f4e61494fc123a39bec1b3a0ef421b82e",
+          "local_path": "raw/fill_hoyo/starrail_char.json",
+          "fetched_at": "2026-12-10T18:29:21+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.006,
+        "pickup_share": 0.5,
+        "pickup_rate": null,
+        "hard_pity": 90,
+        "guarantee_after_lost": true,
+        "exchange_pulls": null,
+        "currency_per_pull": 160,
+        "pack_price_yen": 12068,
+        "pack_currency_amount": 6480,
+        "yen_per_pull": 297.98,
+        "copies_for_max": 7,
+        "note": "currency_per_pull: 星玉1600個=ガチャ10回分（運営発表）→160個/回。yen_per_pull=12068/6480×160。copies_for_max: 本体1＋星魂6=7（2〜7回目の重複が星魂×1に変換）。パック価格・個数・確率等の既知値は前回gacha_aで取得済み。"
+      },
+      "excluded": []
+    },
+    {
+      "id": "zenless",
+      "title": "ゼンレスゾーンゼロ",
+      "banner": "独占チャンネル",
+      "facts": [
+        {
+          "key": "currency_per_pull",
+          "value": 160,
+          "unit": "count",
+          "source_url": "https://prtimes.jp/main/html/rd/p/000000424.000096124.html",
+          "excerpt": "バージョンログイン報酬は合計ポリクローム1600枚、後半の「『ンナナ』がお届け！」ログインイベントでは暗号化マスターテープが追加で10枚配布され、合計でガチャ20回分となります。",
+          "source_type": "official",
+          "note": "運営会社COGNOSPHEREのPR TIMESプレスリリース。ポリクローム1600枚＋暗号化マスターテープ10枚（変調1回分/枚）で合計ガチャ20回分＝ポリクローム1600枚は10回分。1600÷10=160個/回。",
+          "verify_note": "derived ratio: 1600/10",
+          "verified": true,
+          "sha256": "76494cef53c39cbe81fe25292bb84ac1a729102f12aec9edcb7ce00f85f7cea7",
+          "local_path": "raw/fill_hoyo/zzz_prtimes424.html",
+          "fetched_at": "2026-12-10T18:29:06+09:00"
+        },
+        {
+          "key": "copies_for_max",
+          "value": 7,
+          "unit": "copies",
+          "source_url": "https://operation-webstatic.mihoyo.com/gacha_info/nap/prod_gf_cn/658a4de1f8a8d6c8204c0989e107e621c1ac0b17/ja-jp.json",
+          "excerpt": "同じS級エージェントを2～7回重複して招集した時、該当エージェントの[クローズアップ]×1と[余波シグナル]×40に変換されます。",
+          "source_type": "official",
+          "note": "2回目〜7回目の招集がクローズアップ×1（意志解放素材）に変換されるため本体1体＋意志6＝7体。8回目以降は特別招待状に変換。",
+          "verified": true,
+          "sha256": "75e24c35358a53dcdf93c24d688ab749fb103d66d3f16117fcfd2ce752295723",
+          "local_path": "raw/fill_hoyo/zzz_exclusive.json",
+          "fetched_at": "2026-12-10T18:29:21+09:00"
+        }
+      ],
+      "model": {
+        "top_rate": 0.006,
+        "pickup_share": 0.5,
+        "pickup_rate": null,
+        "hard_pity": 90,
+        "guarantee_after_lost": true,
+        "exchange_pulls": null,
+        "currency_per_pull": 160,
+        "pack_price_yen": 12068,
+        "pack_currency_amount": 6480,
+        "yen_per_pull": 297.98,
+        "copies_for_max": 7,
+        "note": "currency_per_pull: ポリクローム1600枚＋暗号化マスターテープ10枚でガチャ20回分（運営発表）→ポリクローム1600枚=10回分→160個/回。yen_per_pull=12068/6480×160。copies_for_max: 本体1＋クローズアップ（意志）6=7（2〜7回目の重複がクローズアップ×1に変換）。既知値は前回gacha_aで取得済み。"
+      },
+      "excluded": []
+    }
+  ],
+  "excluded": []
+}

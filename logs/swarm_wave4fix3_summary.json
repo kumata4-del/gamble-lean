@@ -1,0 +1,41 @@
+{
+  "wave": "wave4fix3",
+  "started": "2026-12-10T19:54:42",
+  "wall_seconds": 1500.5,
+  "parallel": 2,
+  "sum_worker_seconds": 2471.5,
+  "results": [
+    {
+      "id": "fix3_g1",
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "timeout",
+          "returncode": null,
+          "seconds": 1500.5,
+          "validation": "pass",
+          "log": "logs/fix3_g1.attempt0.log"
+        }
+      ],
+      "seconds_total": 1500.5
+    },
+    {
+      "id": "fix3_g2",
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 971.0,
+          "validation": "pass",
+          "log": "logs/fix3_g2.attempt0.log"
+        }
+      ],
+      "seconds_total": 971.0
+    }
+  ]
+}
