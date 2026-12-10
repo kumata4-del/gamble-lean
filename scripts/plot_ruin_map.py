@@ -202,7 +202,7 @@ for y, (gid, nm) in zip(ys, C_ROWS):
     axC.barh(y, rate, height=0.62, color=GROUP_COLOR[group_of(gid)], zorder=2)
     axC.text(rate + 1.5, y, f"{rate:.1f}%", va="center", ha="left", fontsize=17, color=INK)
     half = math.log(0.5) / math.log(rate / 100)
-    # 0.99997 must not print as "1.0" (Lean: jumbo halves in < 1 round)
+    # 0.99995 must not print as "1.0" (Lean: jumbo halves in < 1 round)
     htxt = f"{half:.5f} 回" if half < 1 <= round(half, 1) else f"{half:.1f} 回"
     fig.text(0.835, y, htxt, ha="left", va="center",
              fontsize=18, color=INK, transform=blended_transform_factory(fig.transFigure, axC.transData))

@@ -27,5 +27,5 @@
 1. すべての数値は公式一次資料から取得し、`sources_list.md` にURL・取得日・抜粋・ローカル保存ファイルのSHA256を記録する。推測・記憶による補完は禁止。
 2. `.gitattributes` で `raw/**` と `pdfs/**` を `-text` にし、改行変換によるハッシュ変化を防ぐ。
 3. コミットは必ず2つに分ける：
-   - 公開可能なコード・証明・検証済みJSON・`sources_list.md`・グラフ・`x_post_draft.md`
+   - 公開可能なコード・証明・検証済みJSON・`sources_list.md`・グラフ（`x_post_draft.md` は GitHub に上げない。`.gitignore` 済みで手元のみ）
    - 第三者著作物のスナップショット（`raw/`・`pdfs/`）は別コミットにし、公開リモートへpushしない。
