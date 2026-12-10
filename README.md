@@ -114,6 +114,10 @@ python scripts/plot_martingale_gacha.py   # -> output/03, 04
 
 全体設計・主要な証明・図版の仕上げは Claude（Opus）が担当しました。資料調査と画像検品は Muse Ember、シミュレーションと定型コードの生成は DeepSeek が担当し、[OpenCode](https://opencode.ai/) を通して並列実行しています。並列実行のスクリプトは [`scripts/run_swarm.py`](scripts/run_swarm.py) です。各ワーカーへの指示は [`prompts/`](prompts/)、実行記録の要約は [`logs/`](logs/)、プロジェクトの規約は [`CLAUDE.md`](CLAUDE.md) にあります。
 
+## ライセンス
+
+コード・証明・図版・文章は [MIT License](LICENSE) で公開しています。ただし、`sources_list.md` と `data/` に含まれる一次資料からの抜粋の権利は、各出典元に帰属します。
+
 ---
 
 このリポジトリはギャンブルや課金を勧めるものでも、禁止するものでもありません。楽しむ場合は、失ってもよい上限を先に決めてください。のめり込みが心配な方は、お住まいの地域の精神保健福祉センターなどの相談窓口にご相談ください。
