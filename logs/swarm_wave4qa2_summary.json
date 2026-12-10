@@ -1,0 +1,73 @@
+{
+  "wave": "wave4qa2",
+  "started": "2026-12-10T21:48:20",
+  "wall_seconds": 170.8,
+  "parallel": 4,
+  "sum_worker_seconds": 428.9,
+  "results": [
+    {
+      "id": "qa_f1",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 80.2,
+          "validation": "pass",
+          "log": "logs/qa_f1.attempt0.log"
+        }
+      ],
+      "seconds_total": 80.2
+    },
+    {
+      "id": "qa_f2",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 92.9,
+          "validation": "pass",
+          "log": "logs/qa_f2.attempt0.log"
+        }
+      ],
+      "seconds_total": 92.9
+    },
+    {
+      "id": "qa_f3",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 170.8,
+          "validation": "pass",
+          "log": "logs/qa_f3.attempt0.log"
+        }
+      ],
+      "seconds_total": 170.8
+    },
+    {
+      "id": "qa_f4",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 85.0,
+          "validation": "pass",
+          "log": "logs/qa_f4.attempt0.log"
+        }
+      ],
+      "seconds_total": 85.0
+    }
+  ]
+}

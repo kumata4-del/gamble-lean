@@ -1,0 +1,25 @@
+{
+  "wave": "wave4qa2",
+  "started": "2026-12-10T21:51:56",
+  "wall_seconds": 53.3,
+  "parallel": 1,
+  "sum_worker_seconds": 53.3,
+  "results": [
+    {
+      "id": "qa_f3",
+      "model": "opencode-go/muse-ember-1.1-free",
+      "ok": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "status": "ok",
+          "returncode": 0,
+          "seconds": 53.3,
+          "validation": "pass",
+          "log": "logs/qa_f3.attempt0.log"
+        }
+      ],
+      "seconds_total": 53.3
+    }
+  ]
+}

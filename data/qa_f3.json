@@ -1,0 +1,1 @@
+{"image": "output/03_martingale_trap.png", "pass": true, "issues": [], "summary": "文字化け・重なり・見切れ・欠落は見当たらず、1920px表示でも各ラベルが判読でき、軸目盛・単位・凡例の対応も適切であるため合格とする。"}
